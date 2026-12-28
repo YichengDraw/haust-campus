@@ -1,0 +1,90 @@
+[
+  {
+    "shot": "01_gate",
+    "name": "雾晨 · 校门",
+    "weather": "fog",
+    "indoor": false,
+    "start_frame": 1,
+    "end_frame": 96,
+    "start": 0.0,
+    "duration": 4.0,
+    "end": 4.0
+  },
+  {
+    "shot": "02_willow",
+    "name": "骤雨 · 柳荫道",
+    "weather": "rain",
+    "indoor": false,
+    "start_frame": 97,
+    "end_frame": 204,
+    "start": 4.0,
+    "duration": 4.5,
+    "end": 8.5
+  },
+  {
+    "shot": "03_impact",
+    "name": "雨点 · 球场地面",
+    "weather": "rain",
+    "indoor": false,
+    "start_frame": 205,
+    "end_frame": 276,
+    "start": 8.5,
+    "duration": 3.0,
+    "end": 11.5
+  },
+  {
+    "shot": "04_court",
+    "name": "雨幕 · 篮架",
+    "weather": "rain",
+    "indoor": false,
+    "start_frame": 277,
+    "end_frame": 360,
+    "start": 11.5,
+    "duration": 3.5,
+    "end": 15.0
+  },
+  {
+    "shot": "05_rack",
+    "name": "窗外 · 从水滴到操场",
+    "weather": "rain",
+    "indoor": true,
+    "start_frame": 361,
+    "end_frame": 456,
+    "start": 15.0,
+    "duration": 4.0,
+    "end": 19.0
+  },
+  {
+    "shot": "06_glass",
+    "name": "初雪 · 同一扇窗",
+    "weather": "snow",
+    "indoor": true,
+    "start_frame": 457,
+    "end_frame": 534,
+    "start": 19.0,
+    "duration": 3.25,
+    "end": 22.25
+  },
+  {
+    "shot": "07_powder",
+    "name": "雪霁 · 垂枝与庭院",
+    "weather": "snow",
+    "indoor": false,
+    "start_frame": 535,
+    "end_frame": 636,
+    "start": 22.25,
+    "duration": 4.25,
+    "end": 26.5
+  },
+  {
+    "shot": "08_aerial",
+    "name": "落雪 · 教学楼与操场",
+    "weather": "snow",
+    "indoor": false,
+    "start_frame": 637,
+    "end_frame": 768,
+    "start": 26.5,
+    "duration": 5.5,
+    "end": 32.0
+  }
+]

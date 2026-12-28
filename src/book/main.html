@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>柳荫深处 · 洛阳科大附小</title><meta name="theme-color" content="#142e25">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23142e25'/%3E%3Cpath d='M9 30Q8 10 31 9Q29 28 9 30Z' fill='%23d9ecbb'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:brush;src:url('data:font/ttf;base64,%%FONT%%') format('truetype')}
+:root{--dark:#142e25;--ink:#152a22;--paper:#f6f4ed;--sage:#d5e6ad;--font:"Songti SC","Noto Serif CJK SC","Noto Serif CJK JP","SimSun",serif;--space:clamp(24px,5.1vw,130px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.7 -apple-system,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-weight:400;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer;background:none;border:none;padding:0}button:focus-visible,a:focus-visible{outline:3px solid #b4813a;outline-offset:5px}
+button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}svg{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.6;flex:none;vertical-align:middle}
+h1,h2,h3,p,figure{margin:0}img{display:block}h2{font:600 clamp(33px,3.5vw,64px)/1.3 var(--font);letter-spacing:.06em}
+small,.en{font:500 11px/1.5 "Helvetica Neue",Arial,sans-serif;letter-spacing:.21em}
+.wrap{padding:0 var(--space);max-width:2140px;margin:auto}
+#top{isolation:isolate;display:flex;flex-direction:column;min-height:min(1080px,max(665px,100svh));position:relative;overflow:hidden;background:var(--dark);color:white}
+.background{position:absolute;inset:0;z-index:-2;background:url('%%FIRST%%') center/cover;transition:opacity .68s ease;opacity:0}
+#top:before{background:linear-gradient(90deg,rgba(4,21,16,.7),rgba(4,21,16,.21) 55%,rgba(5,21,16,.09)),linear-gradient(0deg,rgba(7,22,17,.77),rgba(7,22,17,0) 42%,rgba(9,22,18,0) 66%,rgba(7,22,17,.42));content:"";position:absolute;inset:0;z-index:-1}
+#top .wrap{width:100%}.background.show{opacity:1}
+nav{height:96px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #ffffff38}
+.brand{display:flex;align-items:center;gap:16px;font:600 19px/1.3 var(--font);letter-spacing:.105em}
+.brand svg{width:43px;height:43px;stroke-width:1.6}
+nav .links{display:flex;gap:clamp(18px,3.1vw,65px);align-items:center;font-size:14px;font-weight:500;letter-spacing:.07em}
+nav .links a:hover,nav button:hover,.direct:hover{color:var(--sage)}
+nav a svg{width:14px;height:14px;margin-left:5px}
+.intro{display:flex;flex-direction:column;justify-content:center;align-items:start;flex:auto;padding-top:45px!important;padding-bottom:48px!important}
+.overline{display:flex;gap:16px;align-items:center;font-size:14px;font-weight:500;letter-spacing:.24em;color:#edf1d9;margin-left:5px}
+.overline:before{content:"";width:34px;height:1px;background:currentColor}
+h1{font:400 clamp(89px,10.1vw,192px)/1.14 brush,var(--font);letter-spacing:.046em;margin:22px 0 10px -.038em;color:#fffdf4}
+.intro .en{margin-left:6px;letter-spacing:.36em;color:#fffdf1;font-size:clamp(11px,1vw,16px)}
+.actions,.direct,.solid,.line,.arrows,.bottom,.cap,.toolrow,.chapter,.pnav{display:flex;align-items:center}
+.actions{margin-top:clamp(42px,6vh,86px);gap:clamp(17px,2.1vw,45px);flex-wrap:wrap;font-size:16px}
+.solid,.line{height:55px;gap:13px;padding:0 24px;border-radius:28px;justify-content:center;transition:.24s ease;font-weight:540}
+.solid{color:#11291d;background:#f5f6e9}
+.solid:hover{background:var(--sage);transform:translateY(-2px)}
+.solid span{font-size:12px;color:#486050;font-variant-numeric:tabular-nums;border-left:1px solid #b8c0aa;padding-left:12px}
+.solid svg{width:19px}
+.line{border:1px solid #ffffff9c;background:#162d242e;backdrop-filter:blur(14px)}
+.line:hover{background:#e5f2dc29;border-color:#fff}
+.direct{gap:10px;color:#fff;font-weight:500}
+.direct svg{width:19px;height:19px}
+.bottom{justify-content:space-between;align-items:flex-end;padding-bottom:38px!important;gap:18px}
+.bottom .down{display:flex;align-items:center;gap:13px;font-size:13px;letter-spacing:.12em}
+.down span{border-bottom:1px solid #ffffff6b;padding-bottom:4px}
+.down svg{height:28px;width:20px}
+.scene{display:grid;grid-template-columns:auto auto;gap:13px 24px;align-items:center}
+.scene small{color:#dddfd0;margin-right:19px;letter-spacing:.14em;font-variant-numeric:tabular-nums}
+#caption{font:500 19px var(--font);letter-spacing:.08em}
+.arrows{gap:9px}
+.round{width:43px;height:43px;border:1px solid #ffffff77;border-radius:100%;display:grid;place-items:center;color:inherit}
+.round svg{width:18px;height:18px}
+.round:hover{background:#ecf5e024;border-color:#fff}
+.bars{display:flex;gap:6px;grid-column:1/-1}.bars i{width:58px;height:2px;background:#ffffff42;flex:1}.bars i.on{background:var(--sage)}
+main{padding:90px 0 0}.eyebrow{color:#59705c;display:flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.14em;font-weight:600}
+.eyebrow:before{content:"";background:currentColor;width:25px;height:1px}
+.introgrid{display:grid;grid-template-columns:1.06fr .94fr;gap:5vw;align-items:end;margin:21px 0 37px}
+.introgrid p{color:#56675e;font-size:16px;max-width:36em}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.feature a{width:100%;min-width:0;position:relative;overflow:hidden;aspect-ratio:1.96;min-height:240px;background:#214430;border-radius:5px;color:white;display:flex;align-items:end}
+.feature img{position:absolute;inset:0;object-fit:cover;width:100%;height:100%;transition:transform .8s cubic-bezier(.24,.76,.3,.97)}
+.feature a:hover img,.item:hover img{transform:scale(1.04)}.feature .label{position:relative;display:flex;align-items:end;justify-content:space-between;width:100%;padding:36px 32px 29px;background:linear-gradient(0deg,#071a14d9,#0c211b91 47%,transparent);padding-top:70px}
+.label strong{font:600 clamp(22px,2vw,36px)/1.6 var(--font);letter-spacing:.04em;display:block}
+.label span{font-size:13px;opacity:.92}
+.activity{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,60px);margin:36px 0}
+.activity a{border-top:1px solid #c7cfc2;padding:21px 0 8px}
+.activity a:hover strong{color:#507c35}
+.activity strong{display:flex;align-items:center;justify-content:space-between;font-weight:600;font-size:19px;letter-spacing:.05em;gap:10px}
+.activity svg{width:17px;height:17px}
+.activity p{font-size:14px;line-height:1.85;color:#52665c;margin-top:9px}
+kbd{font:500 12px/1 monospace;padding:3px 5px;border-radius:4px;box-shadow:0 0 0 1px #68847442;margin:0 2px;white-space:nowrap}
+.timewarp{display:flex;flex-wrap:wrap;flex-direction:column;align-items:flex-start;justify-content:center;padding:24px 76px 24px 26px;margin:0 0 30px;color:#fcfbf4;position:relative;overflow:hidden;min-height:148px;border-radius:5px;background-image:linear-gradient(90deg,#12251eee 0%,#14231bc9 35%,#12251e16 88%),url("影集/42-暮色中的教室.jpg");background-size:cover;background-position:center 45%}
+.timewarp strong{font:600 clamp(21px,2.1vw,32px)/1.45 var(--font);letter-spacing:.04em}
+.timewarp span{font-size:14px;line-height:1.8;margin-top:7px}
+.timewarp .round{position:absolute;right:23px;bottom:calc(50% - 21px)}
+.timewarp:hover .round{background:#fdf9e8;color:#14231b}
+#seeMore{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0 0 30px}
+#seeMore .timewarp{margin:0}
+#seeMore .flowmovie{background-image:linear-gradient(90deg,#092b30f7 0%,#082725bd 52%,#12251e15 99%),url("影集/10-美术室清洗池.jpg");background-position:center 58%}
+@media(max-width:980px){#seeMore{grid-template-columns:1fr}}
+@media(max-width:650px){.timewarp{padding:18px 48px 18px 16px;min-height:140px}.timewarp .round{right:9px}.timewarp span{font-size:12px}}
+details{font-size:14px;color:#435b4e;margin:0;padding:17px 0;border-top:1px solid #d2d9ce;border-bottom:1px solid #d2d9ce}
+summary{cursor:pointer;list-style:none;font-weight:550;display:flex;align-items:center;justify-content:space-between}
+summary::-webkit-details-marker{display:none}summary::after{content:"＋";font-size:18px}details[open] summary::after{content:"−"}
+details p{margin:13px 0 8px;line-height:2}
+#album{margin:105px auto 92px}.toolrow{justify-content:space-between;gap:25px;margin:20px 0 34px}
+#filters{display:flex;align-items:center;gap:6px;overflow:auto;scrollbar-width:none}
+#filters button{padding:8px 18px;white-space:nowrap;font-size:14px;border-radius:22px}
+#filters [aria-pressed="true"]{background:var(--dark);color:var(--paper)}
+#filters [aria-pressed="false"]:hover{background:#dfe5d9}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 20px}
+.item{display:block;text-align:left}.item figure{aspect-ratio:1.68;overflow:hidden;background:#e8e8df;border-radius:3px}
+.item img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.cap{justify-content:space-between;gap:9px;margin-top:10px;font-size:15px}
+.cap b{font-weight:540;letter-spacing:.04em}
+.cap small{letter-spacing:.1em;color:#607364;font-size:11px}
+#more{height:44px;padding:0 30px;margin:35px auto 0;border:1px solid #a9b8ac;border-radius:30px;font-size:14px;display:block}
+#more:hover{background:#e2e8d9}#more[hidden]{display:none}
+footer{background:var(--dark);color:#edf0e5;padding:66px 0 42px}
+.foot{display:grid;grid-template-columns:1.15fr 1fr;gap:8vw;align-items:start}
+footer h3{font:500 26px/1.45 var(--font);margin-bottom:15px}
+.foot p{color:#c0cfc4;font-size:14px;max-width:46em;line-height:2}
+.ref{display:flex;flex-wrap:wrap;gap:12px 25px;font-size:14px}
+.ref a,.ref button{border-bottom:1px solid #ffffff4d;padding:6px 0}.ref a:hover{color:var(--sage)}
+.end{border-top:1px solid #ffffff35;margin-top:38px;padding-top:23px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:12px;color:#c4d1c5}
+dialog{border:none;background:#080e0c;color:#fff;width:100%;height:100%;max-width:none;max-height:none;padding:0;inset:0;margin:0;overscroll-behavior:contain}
+dialog::backdrop{background:#070f0c}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+body:has(dialog[open]){overflow:hidden}
+.pnav{justify-content:space-between;gap:20px;height:74px;padding:0 max(18px,3vw)}
+.pnav b{font:500 21px/1.2 var(--font);letter-spacing:.12em}.pnav a{font-size:14px;color:#ccdec7}
+.pnav .direct{margin-left:auto;font-size:14px}
+dialog video,.photo{display:block;width:100%;height:100%;object-fit:contain;background:#070c0a}
+.photo{position:absolute;inset:0;cursor:zoom-in}
+#photoBox{position:relative;overflow:hidden;min-height:0}
+#photoBox.zoomed{overflow:auto;display:block}
+#photoBox.zoomed img{width:max-content;height:max-content;min-width:100%;cursor:zoom-out;position:relative}
+.chapter{justify-content:center;gap:7px 21px;padding:20px 24px 29px;flex-wrap:wrap}
+.chapter button{font-size:14px;color:#bacac1;padding:3px 4px;border-bottom:1px solid transparent}
+.chapter button.active{color:#e0f0ba;border-color:currentColor}.chapter time{font-size:11px;font-variant-numeric:tabular-nums;margin-right:7px}
+.lightBar{display:flex;align-items:center;justify-content:center;gap:25px;padding:18px 20px 25px;font-size:15px}.lightBar .links{display:flex;gap:25px;align-items:center}
+.lightBar a:hover{color:#c4ec9d}
+@media(max-width:920px){nav{height:81px}.brand{font-size:17px;gap:11px}.brand svg{width:38px;height:38px}nav .links{gap:18px;font-size:13px}.introgrid{grid-template-columns:1fr;gap:18px}.activity{grid-template-columns:1fr 1fr;gap:13px 30px}.toolrow{align-items:stretch;flex-direction:column;gap:20px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.feature .label{padding:75px 20px 23px}.foot{grid-template-columns:1fr;gap:24px}#filters button:first-child{margin-left:0}.chapter{gap:7px 14px}.chapter button{font-size:12px}}
+@media(max-width:680px){#top{min-height:max(640px,100svh)}nav{height:72px;gap:6px}.brand{font-size:14px;letter-spacing:.035em;gap:9px}.brand svg{width:31px;height:31px}nav .links{font-size:12px;gap:13px}nav .desk{display:none}.intro{justify-content:flex-end;padding-bottom:12vh!important}
+#top:before{background:linear-gradient(0deg,rgba(3,19,14,.92),rgba(3,19,14,.42) 57%,rgba(5,25,16,.11) 78%,rgba(3,19,14,.55))}.overline{font-size:12px;gap:10px;margin-left:1px}.overline:before{width:22px}
+h1{font-size:min(20vw,115px);margin:17px 0 12px -.034em;letter-spacing:.019em}.intro .en{font-size:10px;letter-spacing:.275em;margin-left:3px}
+.actions{gap:17px 22px;margin-top:36px;font-size:15px}.solid,.line{height:49px;gap:9px;padding:0 18px}.solid span{display:none}.direct{font-size:14px;gap:7px}
+.bottom .down span{display:none}.scene{gap:9px 17px}.scene small{font-size:10px;margin-right:13px}.round{width:38px;height:38px}
+#caption{font-size:16px}.bottom{padding-bottom:27px!important}.actions .direct{flex-basis:100%;padding-left:6px}.bars i{height:1px;width:0}.scene{width:min(305px,calc(100% - 38px));min-width:0;grid-template-columns:minmax(0,1fr) auto}.scene .arrows{justify-self:end}.feature .round{flex:none}
+main{padding-top:67px}.feature{grid-template-columns:1fr;gap:14px}.feature a{min-height:185px}.feature .label{padding:68px 18px 18px}.label strong{font-size:21px}.label span{font-size:12px}
+.introgrid{margin:14px 0 25px}.introgrid p{font-size:14px}.activity{margin:26px 0;gap:12px 16px}.activity strong{font-size:16px}.activity a{padding:16px 0 9px}.activity p{font-size:13px}.eyebrow{font-size:12px}#album{margin:72px auto 65px}
+#filters button{font-size:13px;padding:7px 12px}.toolrow{gap:14px;margin:15px 0 21px}.grid{gap:19px 12px}.cap{font-size:13px;gap:4px;line-height:1.45;margin-top:8px}.cap small{display:none}.item figure{aspect-ratio:1.33}.foot p{font-size:13px}.end{align-items:flex-start;flex-direction:column}
+footer{padding:46px 0 28px}.pnav{gap:10px;height:64px}.pnav b{font-size:16px;letter-spacing:.04em}.pnav .direct,.lightBar{font-size:12px}.lightBar{gap:12px}.lightBar .links{gap:18px}.chapter{gap:8px 20px;padding:16px 16px 28px}.chapter time{font-size:10px}.chapter button{flex:1 0 38%}
+}
+@media(max-width:378px){.bottom{gap:10px}.scene{gap:8px 4px}.scene small{font-size:9px;letter-spacing:.06em;margin-right:6px}#caption{font-size:14px}.arrows{gap:6px}.round{width:35px;height:35px}.feature .label{padding-left:12px;padding-right:12px}.solid,.line{padding:0 14px}.actions{column-gap:14px}.activity strong{font-size:15px}}
+@media(max-height:580px) and (orientation:landscape){.pnav{height:52px}.chapter{display:none}.lightBar{padding:9px 16px}.round{width:34px;height:34px}#top{min-height:100svh}nav{height:57px}.intro{padding:22px 0!important}h1{font-size:73px;margin:6px 0}.actions{margin-top:20px}.actions .direct{flex-basis:auto}.bottom{padding-bottom:12px!important}.overline{display:none}.scene{gap:9px}.intro .en{font-size:10px}}
+
+#trailOpen{display:inline-flex;align-items:center;gap:8px;margin-left:auto;font-size:14px;color:#eff9ea;letter-spacing:.04em;border-radius:25px;padding:7px 16px;border:1px solid #bed0b05e;background:#64835c28}
+#trailOpen:hover,#trailOpen:focus-visible{background:#93a9824d}
+#screen .pnav .direct{margin-left:0}
+#trail{width:min(415px,100vw);height:100%;margin:0 0 0 auto;inset:0;overflow:hidden;background:#10211b;color:#edf3e6;box-shadow:-20px 0 80px #0003}
+#trail[open]{display:flex;flex-direction:column}
+#trail::backdrop{background:linear-gradient(90deg,#03080538,#03080599)}
+#trail .caprow{display:flex;align-items:center;justify-content:space-between;padding:18px 24px 16px;border-bottom:1px solid #ffffff26;gap:10px}
+#trail .caprow b{font:500 19px/1.2 var(--font);letter-spacing:.08em}
+#place{padding:23px 25px 21px;background:linear-gradient(20deg,#12251d,#1e3629);border-bottom:1px solid #fff2}
+#place small{font-size:11px;letter-spacing:.16em;color:#cfdfad;font-variant-numeric:tabular-nums}
+#place h3{margin:6px 0 9px;font:500 30px/1.3 var(--font);letter-spacing:.04em}
+#place p{font-size:14px;line-height:1.7;color:#d5e0d7;margin-bottom:18px;min-height:3.4em}
+#place div{display:flex;gap:10px}
+#place a{display:flex;flex:1;gap:6px;align-items:center;justify-content:center;color:#11281a;background:#dce9bc;font-size:14px;font-weight:500;border-radius:25px;padding:9px 3px}
+#place a:first-of-type{color:white;border:1px solid #9eb99e8c;background:transparent}
+#place a:hover,#place a:focus-visible{background:white;color:#19291b}
+#place a svg{width:15px;height:15px}
+#places{overflow-y:auto;overscroll-behavior:contain;flex:1;scrollbar-color:#778779 #10211b;padding:0 18px 10px}
+#places button{font-size:14px;width:100%;display:grid;text-align:left;align-items:center;grid-template-columns:54px minmax(0,1fr) 19px;padding:13px 10px;gap:10px;color:#dbe5dd;border-bottom:1px solid #ffffff14;line-height:1.45}
+#places button[aria-current=true]{color:#ecf6cc;background:#a4cd8530;border-radius:4px}
+#places button:hover{background:#91b28425}
+#places button time{font-size:12px;font-variant-numeric:tabular-nums;color:#b8c9b7}
+#places button svg{height:12px;width:12px;opacity:.66}
+#trail .routehdr{padding:17px 26px 12px;color:#aec1b0;font-size:12px;letter-spacing:.04em}
+#resume{width:100%;height:58px;font-size:14px;background:#23372d;display:flex;gap:9px;justify-content:center;align-items:center;flex-shrink:0;padding-bottom:env(safe-area-inset-bottom)}
+#resume svg{height:15px;width:15px}
+@media(max-width:680px){#trailOpen{padding:7px 12px;gap:5px;font-size:12px}#trailOpen svg{width:13px}#screen .pnav{padding:0 12px}#trail .caprow{padding:13px 20px}#place{padding:20px}#place h3{font-size:26px}}
+@media(max-width:400px){#screen .pnav b{font-size:14px;letter-spacing:0}#trailOpen svg,#screen .pnav .direct svg{display:none}#screen .pnav{gap:8px}}
+@media(max-height:570px){#trail[open]{display:grid;grid-template-columns:minmax(230px,1.25fr) minmax(200px,1fr);grid-template-rows:auto minmax(0,1fr) auto;width:min(680px,100vw)}#trail .caprow{grid-area:1/1/2/2;padding:8px 15px}#place{grid-area:2/1/3/2;padding:12px 15px;overflow:auto}#place h3{font-size:23px;margin:4px 0}#place p{margin-bottom:8px;font-size:12px}#place a{font-size:12px;padding:7px 2px}#resume{grid-area:3/1/4/2;height:46px}#trail .routehdr{grid-area:1/2/2/3}#places{grid-area:2/2/4/3}}
+@media(max-height:570px) and (max-width:449px){#trail[open]{display:flex;overflow:auto}#places{min-height:100px}#place{flex-shrink:0}#place p{min-height:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head>
+<body>
+<svg aria-hidden="true" style="display:none"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5H6m13 0v13"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4 20 12 6 20Z"/></symbol>
+<symbol id="pano" viewBox="0 0 24 24"><path d="M2 6q10 4 20 0v12q-10-4-20 0ZM8 3h8m-8 18h8"/></symbol>
+<symbol id="exit" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="leaf" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22"/><path d="M9 29C13 15 27 10 39 15M16 19Q9 34 20 39M19 17C21 23 14 26 20 33M27 14C30 22 20 31 28 40M35 14Q39 26 32 34M35 18q-6 4-4 9M11 30q3-5 1-8m13 5q-5-2-2-9"/><path d="M11 35Q23 30 37 37"/></symbol>
+</defs></svg>
+<header id="top">
+<div class="background show" id="bg1"></div><div class="background" id="bg2"></div>
+<div class="wrap"><nav><a href="#top" class="brand"><svg><use href="#leaf"/></svg>河南科技大学附属小学</a>
+<div class="links"><button class="desk" data-watch>影片</button><a href="#visit">漫游</a><a href="#album">影集</a><a class="desk" href="使用与制作说明.html">光影对照</a><a class="desk" href="复原依据.html">复原依据<svg><use href="#out"/></svg></a></div></nav></div>
+<div class="wrap intro">
+<div class="overline">洛阳 · 西苑</div>
+<h1>柳荫深处</h1><div class="en">BENEATH THE WILLOWS</div>
+<div class="actions"><button class="solid" data-watch><svg><use href="#play"/></svg>播放影片<span>02:50</span></button>
+<a class="line" href="Campus.html"><svg><use href="#out"/></svg>自由漫游</a>
+<a class="direct" href="Panorama.html#path"><svg><use href="#pano"/></svg>8K 全景</a></div></div>
+<div class="wrap bottom"><a class="down" href="#visit" aria-label="向下查看漫游地点"><svg style="transform:rotate(90deg)"><use href="#arrow"/></svg><span>探索校园</span></a>
+<div class="scene"><div aria-live="polite"><small id="pageNo">01 / 05</small><span id="caption">柳荫道</span></div>
+<div class="arrows"><button class="round" id="back" aria-label="上一景"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button><button class="round" id="forward" aria-label="下一景"><svg><use href="#arrow"/></svg></button></div>
+<div class="bars" id="marks"><i class="on"></i><i></i><i></i><i></i><i></i></div></div></div></header>
+<main><section id="visit" class="wrap">
+<div class="eyebrow">校园漫游</div>
+<div class="introgrid"><h2>沿着柳荫道，走进教室</h2>
+<p>想看清桌角的磨痕、墙上的小画，可以打开全景慢慢看。想坐到课桌前，听风穿过窗户，或是亲手接一杯水，就从自由漫游开始。</p></div>
+<div class="feature">
+<a href="Panorama.html#sky"><img data-img="05" alt="俯瞰西苑附小校园"><div class="label"><div><strong>从上空俯瞰</strong><span>8K 全景 · 70 个视点与 6 组光照对照</span></div><div class="round"><svg><use href="#out"/></svg></div></div></a>
+<a href="Campus.html#r104"><img data-img="06" alt="阳光下的教室"><div class="label"><div><strong>到教室里坐坐</strong><span>自由漫游 · 两层教学楼与 26 间室内空间</span></div><div class="round"><svg><use href="#out"/></svg></div></div></a>
+</div>
+<div class="activity">
+<a href="Campus.html#fountain"><strong>接一杯水<svg><use href="#out"/></svg></strong><p>点水嘴和杯身。往后走几步，按住 Q 倾倒，按 Z 扶正。</p></a>
+<a href="Campus.html#chalk"><strong>在黑板上写字<svg><use href="#out"/></svg></strong><p>点幕布收起投影。再点黑板，选一支喜欢的粉笔。</p></a>
+<a href="Campus.html#piano"><strong>试试琴键<svg><use href="#out"/></svg></strong><p>按 N 开启声音，点击琴键。用滚轮放大可以看清黑键。</p></a>
+<a href="Campus.html#pitch"><strong>去球场等一场雨<svg><use href="#out"/></svg></strong><p>按 B 选雷雨，调节风向与风级。按住 F 蓄力，松开踢球。</p></a>
+</div>
+<div id="seeMore"><a class="timewarp" href="使用与制作说明.html"><strong>同一扇窗，不同的光</strong><span>拖动分界线，对比校园晴雨、教室投影和琴房的窗光。</span><i class="round"><svg><use href="#out"/></svg></i></a>
+<a class="timewarp flowmovie" href="水流慢镜.html"><strong>一滴水落下时</strong><span>慢放两座水槽的水流，看水珠溅起、水膜铺开。</span><i class="round"><svg><use href="#out"/></svg></i></a></div>
+<details><summary>移动、飞行与拍照</summary>
+<p><kbd>W A S D</kbd> 移动，拖动画面转头。<kbd>Shift</kbd> 跑步，<kbd>空格</kbd> 跳跃，<kbd>C</kbd> 蹲下。按 <kbd>V</kbd> 切换飞行，用空格和 C 升降。点击物品或按 <kbd>E</kbd> 互动。<kbd>M</kbd> 打开地点册，<kbd>P</kbd> 拍照，<kbd>H</kbd> 调节画质，<kbd>J</kbd> 隐藏界面。</p>
+<p>手机用左摇杆走路，右侧拖动转头，双指缩放。建议用电脑上的 Chrome 或 Edge 打开自由漫游，浏览器需要支持 WebGL 2。全景可以直接拖动浏览，按空格自动环顾，按 I 查看场景依据。</p></details>
+</section>
+<section class="wrap" id="album"><div class="eyebrow">光影集 · <span id="total"></span></div>
+<div class="toolrow"><h2>从清晨到晚灯</h2><div id="filters" role="group" aria-label="按场景筛选"></div></div>
+<div class="grid" id="grid"></div>
+<button id="more"></button>
+</section></main>
+<footer><div class="wrap"><div class="foot"><div><h3>关于这座数字校园</h3><p>模型取材于校方资料、公开活动照片和卫星影像。校门、白柱外廊和蓝色墙裙依照照片制作。房号、部分开间与陈设按比例推演。影片、影集和全景均为三维渲染。</p></div>
+<div class="ref"><a href="柳荫深处·4K.mp4">4K 影片</a><a href="水流慢镜.html">水流慢镜</a><a href="制作工程/原声/柳荫深处.mp3">原创配乐</a><a href="复原依据.html">复原依据</a><a href="使用与制作说明.html">操作与技术说明</a><a href="制作工程/Campus.blend">Blender 工程</a></div></div>
+<div class="end"><span>洛阳 · 西苑校区　&ensp; 三维复原影像</span><a href="#top">回到顶部 ↑</a></div></div></footer>
+<dialog id="screen" aria-label="播放影片"><div class="pnav"><b>柳荫深处</b><button id="trailOpen" aria-haspopup="dialog" aria-controls="trail"><svg viewBox="0 0 24 24"><path d="M12 22C9 18 4 14 4 9a8 8 0 1 1 16 0c0 5-5 9-8 13Z"/><circle cx="12" cy="9" r="2.7"/></svg>走进镜头</button><a class="direct" href="柳荫深处·4K.mp4">打开 4K 版 <svg><use href="#out"/></svg></a><button class="round" data-dismiss aria-label="关闭影片"><svg><use href="#exit"/></svg></button></div>
+<div style="min-height:0"><video id="film" preload="none" controls playsinline poster="%%FIRST%%" src="柳荫深处.mp4"></video></div><div class="chapter" id="chapters"></div></dialog>
+
+<dialog id="trail" aria-labelledby="trailTitle">
+ <div class="caprow"><b id="trailTitle">走进镜头</b><button class="round" data-dismiss aria-label="收起地点列表"><svg><use href="#exit"/></svg></button></div>
+ <div id="place"><small id="placeTime"></small><h3 id="placeName"></h3><p id="placeInfo"></p>
+ <div><a id="placeSee" target="_blank" rel="noopener" title="在新标签页打开附近的全景">附近全景<svg><use href="#out"/></svg></a><a id="placeGo" target="_blank" rel="noopener" title="在新标签页进入场景">去这里漫游<svg><use href="#out"/></svg></a></div></div>
+ <p class="routehdr">选择地点，跳到相应画面</p><div id="places"></div>
+ <button id="resume"><svg><use href="#play"/></svg>继续播放</button>
+</dialog>
+<dialog id="viewer" aria-label="看大图"><div class="pnav"><b id="photoname"></b><a href="#" class="direct" id="original">打开原图<svg><use href="#out"/></svg></a><button class="round" data-dismiss aria-label="关闭大图"><svg><use href="#exit"/></svg></button></div>
+<div id="photoBox"><img class="photo" id="detail" alt=""></div>
+<div class="lightBar"><button class="round" id="prev" aria-label="上一张"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button><div class="links"><a id="see">附近全景</a><a id="go">去这里漫游</a></div><button class="round" id="nxt" aria-label="下一张"><svg><use href="#arrow"/></svg></button></div></dialog>
+<script>
+const album=%%ALBUM%%,el=s=>document.getElementById(s),img=a=>'影集/'+a.name,byNo=n=>album.find(a=>a.no==n)||album[0],small=a=>'data:image/jpeg;base64,'+a.small
+const views=[[2,'柳荫道'],[5,'飞越西苑'],[6,'蓝墙教室'],[11,'校门阵雨'],[4,'西苑日落']]
+let v=0,side=0
+const bg=[el('bg1'),el('bg2')]
+function change(p){
+ v=(v+p+views.length)%views.length
+ const a=byNo(views[v][0]);side=1-side
+ bg[side].style.backgroundImage='url("'+img(a)+'"),url("'+small(a)+'")'
+ bg[side].classList.add('show');bg[1-side].classList.remove('show')
+ el('caption').textContent=views[v][1];el('pageNo').textContent='0'+(1+v)+' / 05';[...el('marks').children].forEach((k,i)=>k.classList.toggle('on',i===v))
+}
+el('back').onclick=()=>change(-1);el('forward').onclick=()=>change(1)
+document.querySelectorAll('[data-img]').forEach(x=>x.src=small(byNo(x.dataset.img)))
+let category='全部',set=[],at=0,limit=12
+const picks=[5,19,6,11,42,8,13,4,7,28,72,70]
+const all=[...album].sort((a,b)=>(picks.includes(a.no)?picks.indexOf(a.no):a.no+20)-(picks.includes(b.no)?picks.indexOf(b.no):b.no+20))
+function show(pos){
+ at=(pos+set.length)%set.length;const a=set[at]
+ el('photoBox').classList.remove('zoomed')
+ el('photoname').textContent=a.title; el('detail').alt=a.title;el('detail').src=img(a)
+ el('original').href=img(a);el('go').href='Campus.html#'+a.play;el('see').href='Panorama.html#'+a.pano
+ if(!el('viewer').open)el('viewer').showModal()
+}
+el('detail').onclick=()=>{const f=el('photoBox');if(f.classList.toggle('zoomed')){f.scrollLeft=(f.scrollWidth-f.clientWidth)/2;f.scrollTop=(f.scrollHeight-f.clientHeight)/2}}
+function list(){
+ set=category==='全部'?all:album.filter(a=>a.group===category)
+ Array.from(el('filters').children).forEach(b=>b.setAttribute('aria-pressed',b.textContent===category))
+ const stack=set.slice(0,limit)
+ el('grid').innerHTML=stack.map((a,j)=>'<button class="item" data-ix="'+j+'"><figure><img loading="lazy" alt="'+a.title+'" src="'+small(a)+'"></figure><span class="cap"><b>'+a.title+'</b><small>'+a.group+'　'+String(a.no).padStart(2,'0')+'</small></span></button>').join('')
+ el('more').hidden=set.length<=limit
+ el('more').textContent='再看 '+Math.min(12,set.length-limit)+' 张　↓'
+}
+el('total').textContent=album.length+' 张'
+for(const key of ['全部','校园','一层','二层','天光','水流']){
+ const b=document.createElement('button');b.textContent=key;b.onclick=()=>{category=key;limit=12;list()};el('filters').append(b)
+}
+list();el('more').onclick=()=>{limit+=12;list()};el('grid').onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.ix)}
+el('prev').onclick=()=>show(at-1);el('nxt').onclick=()=>show(at+1)
+const film=el('film'),watch=el('screen'),stops=[[0,'西苑上空'],[33,'走过球场'],[60.5,'走进教室'],[90.75,'楼梯转角'],[111,'水的去向'],[136.25,'雨来'],[146.75,'晚琴']]
+const goodMP4=film.canPlayType('video/mp4; codecs="avc1.640029, mp4a.40.2"')
+if(!goodMP4&&film.canPlayType('video/webm; codecs="av01.0.08M.08, opus"'))film.src='制作工程/兼容播放/film.webm'
+const clock=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(Math.floor(s%60)).padStart(2,'0')
+for(const [t,k] of stops){
+ const b=document.createElement('button');b.innerHTML='<time>'+clock(t)+'</time>'+k;b.onclick=()=>{film.currentTime=t;film.play().catch(()=>{})};el('chapters').append(b)
+}
+film.ontimeupdate=()=>[...el('chapters').children].forEach((b,i)=>b.classList.toggle('active',film.currentTime>=stops[i][0]&&(i===stops.length-1||film.currentTime<stops[i+1][0])))
+document.querySelectorAll('[data-watch]').forEach(b=>b.onclick=()=>{watch.showModal();film.play().catch(()=>{})})
+const pathbook=%%ROUTE%%,trail=el('trail'),places=el('places')
+function pinpoint(i,go=false){
+ const k=pathbook[i]
+ el('placeTime').textContent=clock(k.at/24)+'　·　'+String(k.n).padStart(2,'0')+' / 33'
+ el('placeName').textContent=k.name
+ el('placeInfo').textContent=k.hint
+ el('placeSee').href='Panorama.html#'+k.pano
+ el('placeGo').href='Campus.html#'+k.play
+ for(const [j,b] of [...places.children].entries())b.setAttribute('aria-current',String(i===j))
+ if(go)film.currentTime=(k.at+(i===0?43:4))/24
+}
+pathbook.forEach((k,i)=>{
+ const b=document.createElement('button')
+ b.innerHTML='<time>'+clock(k.at/24)+'</time><span>'+k.name+'</span><svg><use href="#arrow"/></svg>'
+ b.onclick=()=>pinpoint(i,true)
+ places.append(b)
+})
+el('trailOpen').onclick=()=>{
+ film.pause()
+ const last=Math.floor(film.currentTime*24+.0001)
+ let i=0;while(i+1<pathbook.length&&pathbook[i+1].at<=last)i++
+ pinpoint(i);trail.showModal()
+ const c=places.children[i]
+ places.scrollTop+=c.getBoundingClientRect().top-places.getBoundingClientRect().top-(places.clientHeight-c.offsetHeight)/2
+}
+el('resume').onclick=()=>{trail.close();film.play().catch(()=>{})}
+function closeSheet(dialog){if(dialog===watch)film.pause();dialog.close()}
+document.querySelectorAll('[data-dismiss]').forEach(b=>b.onclick=()=>closeSheet(b.closest('dialog')))
+watch.oncancel=watch.onclose=()=>film.pause()
+window.addEventListener('pagehide',()=>film.pause())
+document.onkeydown=e=>{
+ if(watch.open)return
+ const j=e.key==='ArrowLeft'?-1:e.key==='ArrowRight'?1:0
+ if(!j)return
+ if(el('viewer').open){if(!el('photoBox').classList.contains('zoomed'))show(at+j)}
+ else if(scrollY<200)change(j)
+}
+let down
+el('photoBox').ontouchstart=e=>{down=e.touches[0].clientX}
+el('photoBox').ontouchend=e=>{if(el('photoBox').classList.contains('zoomed'))return;let dx=e.changedTouches[0].clientX-down;if(Math.abs(dx)>60)show(at+(dx<0?1:-1))}
+</script>
+<!-- Font licence
+%%OFL%%
+--></body></html>

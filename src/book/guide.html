@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>光影与操作 · 柳荫深处</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23294136'/%3E%3Ccircle cx='14' cy='17' r='8' fill='%23f4d384'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#192f26;--sub:#50635a;--p:#236047;--paper:#f6f5ee;--b:#ced4c9;--serif:"Songti SC","Source Han Serif CN","Noto Serif CJK SC",STSong,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:32px}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.85 "PingFang SC","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased}
+main,nav,footer{width:min(1180px,90%);margin:auto}
+nav,footer,.bar,.row,.lead,.links{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+nav{height:82px;border-bottom:1px solid var(--b)}
+nav b{font:600 19px var(--serif);letter-spacing:.09em}
+nav b span{margin-right:12px;font:20px sans-serif}
+a{color:var(--p);text-decoration-color:#87a696;text-underline-offset:5px}
+nav a,.bar a,footer a,.jump a,.list a{text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:6px}
+nav a{font-size:14px}
+nav p{margin:0;display:flex;align-items:center;gap:26px}
+header{margin:54px 0 31px}
+label.mini,small.num{font:500 13px/1.4 "PingFang SC",sans-serif;color:#617149;letter-spacing:.17em}
+h1,h2,h3,h4{font-family:var(--serif);color:var(--ink);font-weight:600;margin:0;line-height:1.34}
+h1{font-size:clamp(38px,5vw,70px);letter-spacing:.025em}
+h2{font-size:clamp(30px,3.7vw,46px);margin:10px 0 20px}
+h3{font-size:26px;margin:0 0 15px}
+h4{font-size:21px;margin:0}
+p{margin:8px 0 18px;color:var(--sub)}
+.lead{align-items:flex-end}
+.lead p{max-width:490px;margin:0 0 6px}
+.bar{margin-bottom:15px}
+.bar a{font-weight:550;font-size:15px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid transparent;background:transparent;padding:6px 12px}
+button:hover{color:var(--p);background:#e6ede3}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #b78d22;outline-offset:4px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button{border-radius:999px;font-size:15px;line-height:1.5}
+.tabs button[aria-pressed=true]{background:#193f31;color:#fff}
+.tabs button:not([aria-pressed=true]){border-color:#b9c4b8}
+#stage{--v:55%;position:relative;display:block;aspect-ratio:16/9;width:100%;overflow:hidden;user-select:none;background:#15261f;border-radius:4px;isolation:isolate}
+#stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+#stage .half{clip-path:inset(0 calc(100% - var(--v)) 0 0)}
+#stage.single .half,#stage.single input,#stage.single .stick,#stage.single .right{display:none}
+#stage .chip{position:absolute;bottom:18px;font-size:14px;border:1px solid #ffffff52;color:white;background:#13201abe;padding:4px 15px;border-radius:28px;pointer-events:none;backdrop-filter:blur(14px)}
+.left{left:18px}.right{right:18px}
+.stick{position:absolute;left:var(--v);top:0;bottom:0;border-left:2px solid #fff;pointer-events:none;filter:drop-shadow(0 1px 4px #0005)}
+.stick b{position:absolute;top:50%;left:-1px;transform:translate(-50%,-50%);background:#fff;color:#193b2e;font:20px/1 sans-serif;border-radius:50%;width:46px;height:46px;display:grid;place-items:center}
+input#slide{appearance:none;position:absolute;left:0;top:0;opacity:0;display:block;width:100%;height:100%;margin:0;cursor:ew-resize;touch-action:pan-y}
+input#slide::-webkit-slider-thumb{appearance:none;width:2px;height:40px}
+#stage:focus-within{outline:3px solid #658a69;outline-offset:5px}
+.controls{display:grid;grid-template-columns:auto minmax(0,1fr);gap:32px;margin-top:22px}
+.control{display:flex;align-items:center;gap:15px;margin-bottom:10px}
+.control span,.help{font-size:14px;color:var(--sub);white-space:nowrap}
+.control select{font:inherit;background:transparent;border:none;border-bottom:1px solid #90a48e;padding:5px 20px 5px 0;color:var(--ink);min-width:120px}
+#dual{border:1px solid var(--b);border-radius:4px;font-size:14px;padding:5px 14px;white-space:nowrap}
+#pair[hidden]{display:none}
+#capt p{font-size:15px;line-height:1.68;margin:0 0 8px}
+#capt b{color:var(--ink);margin-right:9px}
+#pair{display:flex;align-items:center;gap:6px}
+section{margin-top:70px;padding-top:45px;border-top:1px solid var(--b)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:6.5%}
+.split summary{cursor:pointer}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:15px}
+td,th{padding:10px 0;border-bottom:1px solid var(--b);vertical-align:top}
+th{width:38%;font-weight:500;white-space:nowrap}
+kbd{display:inline-block;border:1px solid #bdcbbf;border-bottom-width:2px;border-radius:5px;font:500 13px/24px -apple-system,sans-serif;text-align:center;min-width:25px;padding:0 5px;background:#fbfbf7;margin-right:4px}
+td{color:var(--sub)}
+ul{color:var(--sub);padding-left:1.45em;margin-top:.55em}
+li{padding-left:.2em;margin-bottom:.5em}
+li::marker{color:#819569}
+.jump{display:flex;align-items:start;gap:10px;flex-wrap:wrap;margin:16px 0 22px}
+.jump a,.list a{border-bottom:1px solid #91a993;font-weight:500}
+.jump a{margin-right:13px}
+.demo{margin:34px 0;display:grid;grid-template-columns:1.13fr 1fr;gap:40px;align-items:center}
+.demo img{width:100%;border-radius:4px;display:block;aspect-ratio:2/1;object-fit:cover}
+.demo p{margin-bottom:8px}
+.note{background:#e8ede2;border-left:3px solid #728b60;padding:16px 24px;margin:20px 0 4px;color:#283f30}
+.list{display:grid;grid-template-columns:30% 1fr;gap:28px;padding:18px 0;border-bottom:1px solid var(--b)}
+.list>div p{margin:0}
+.list>div p+p{margin-top:5px}
+.list h4{font-size:19px}
+.list>div{min-width:0}
+.more{margin-top:28px}
+details{border-bottom:1px solid var(--b);padding:12px 0}
+summary{cursor:pointer;font-weight:550}
+details p{font-size:15px}
+.source{font-size:14px;margin:25px 0}
+.source a{display:inline-block;margin-right:14px}
+footer{font-size:14px;padding:28px 0 55px;margin-top:64px;border-top:1px solid var(--b)}
+@media(max-width:915px){.lead p{max-width:none}.controls{grid-template-columns:1fr;gap:8px}.control{flex-wrap:wrap}.demo{gap:26px}.bar{gap:10px}.split{grid-template-columns:1fr;gap:25px}.demo{grid-template-columns:1fr}.list{grid-template-columns:1fr;gap:8px}.help{display:none}#stage{border-radius:3px}.tabs button{font-size:14px}}
+@media(max-width:620px){body{font-size:15px}.tabs{gap:4px}.tabs button{padding:6px 8px;font-size:13px}.desk{display:none}nav{height:63px;gap:5px}nav b{font-size:16px}nav b span{margin-right:6px}nav p{gap:16px}nav p a{font-size:13px}header{margin:35px 0 14px}.lead{gap:12px}.lead p{font-size:14px}section{margin-top:40px;padding-top:30px}.bar{align-items:center}.bar a{font-size:14px}.control{gap:8px}.control select{font-size:14px;min-width:91px;padding-right:4px}.control span{font-size:12px}#dual{font-size:13px;padding:5px 8px}.stick b{width:32px;height:32px;font-size:16px}#stage .chip{bottom:9px;padding:2px 10px;font-size:12px}.left{left:9px}.right{right:9px}.controls{margin-top:14px}#capt p{font-size:14px}th{width:39%;white-space:normal}td,th{padding:8px 5px 8px 0}kbd{font-size:12px;min-width:18px;padding:0 4px;margin:2px 2px 2px 0}.note{padding:14px 16px}h3{font-size:23px}footer{margin-top:36px}}
+</style></head>
+<body><nav id="top"><a href="打开校园.html"><b><span>←</span>柳荫深处</b></a><p><a href="#how">操作</a><a href="#phys">水与风</a><a class="desk" href="#film">影像制作</a><a href="#source">工程</a></p></nav>
+<main>
+<header><label class="mini">洛阳 · 河南科技大学附属小学</label><div class="lead"><h1>看光线走过校园</h1><p>拖动白线，看看同一地点在不同光照下的样子。这十二张图取自自由漫游，机位和视角在每组内保持一致。</p></div></header>
+<div class="bar"><div class="tabs" id="tabs" aria-label="地点"></div><a id="goto" href="Campus.html#willow">去这里漫游 ↗</a></div>
+<div id="stage">
+<img id="b" alt=""><img class="half" id="a" alt="">
+<div class="chip left" id="la"></div><div class="chip right" id="lb"></div>
+<div class="stick"><b>↔</b></div><input id="slide" type="range" min="0" max="100" value="52" aria-label="左右画面分界线"></div>
+<div class="controls"><div><div class="control"><label><span id="side">左图</span> <select id="lhs" aria-label="左图"></select></label>
+<label id="pair"><span>右图</span><select id="rhs" aria-label="右图"></select></label><button id="dual">看单图</button></div><small class="help">用下拉菜单换图，键盘方向键也可移动分界线。</small></div><div id="capt" aria-live="polite"></div></div>
+<section id="how">
+<small class="num">01　自由漫游</small><h2>先从校门出发</h2>
+<div class="split"><div><h3>行走与飞行</h3><table>
+<tr><th><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></th><td>前进、左移、后退、右移。按住 Shift 跑步。</td></tr>
+<tr><th>拖动 / 方向键</th><td>转头。按 L 锁定鼠标，按 Esc 退出。</td></tr>
+<tr><th><kbd>空格</kbd> <kbd>C</kbd></th><td>跳跃和蹲下。按 V 启用飞行后，改为上升和下降。</td></tr>
+<tr><th>点击 / <kbd>E</kbd></th><td>与眼前的物体互动。移动或按空格可从课凳起身。</td></tr>
+<tr><th><kbd>M</kbd> <kbd>B</kbd> <kbd>H</kbd></th><td>打开地点册、天气面板或玩法与设置。</td></tr>
+<tr><th><kbd>N</kbd> <kbd>J</kbd> <kbd>P</kbd></th><td>开关声音、隐藏界面、打开摄影面板。</td></tr>
+</table></div><div><h3>可以亲手试的几件事</h3><ul>
+<li>到<a href="Campus.html#chalk">五年级教室</a>，点幕布收起投影，再点绿板。选粉笔颜色写几行字，擦掉或撤销。</li>
+<li>在<a href="Campus.html#piano">音乐舞蹈室</a>按 N 开启声音。用滚轮放大，点弹 88 个琴键，屏幕会显示音名和频率。</li>
+<li>到<a href="Campus.html#ball">篮球场</a>拿球，瞄准篮筐，按住 F 蓄力，松手投篮。同一个键也能在<a href="Campus.html#pitch">足球场</a>射门、在<a href="Campus.html#pong">乒乓球台</a>回球。</li>
+<li>点击<a href="Campus.html#flagpole">旗杆</a>升降旗帜。打开天气面板，把风从 0 级调到 5 级，观察旗面、树梢和影子。</li>
+</ul><p>触屏上用左摇杆移动，右侧拖动转头，双指缩放。直接点物体或用右侧的互动键。电脑上推荐使用支持 WebGL 2 的 Chrome 或 Edge。</p></div></div>
+<div class="note">只想看清细节，可以从<a href="Panorama.html#sky">空中全景</a>开始。拖动环顾，点箭头前往下一处。空格自动转动，按 I 查看这一处的复原依据。六处机位可以点太阳图标切换光线。</div>
+</section>
+<section id="phys"><small class="num">02　模拟与测量</small>
+<h2>一杯水倒出去以后</h2>
+<div class="demo"><img src="%%CUP%%" alt="水杯边缘倾出的水和接水槽"><div><h3>从水嘴到地面</h3><p>在<a href="Campus.html#fountain">饮水处</a>，点水嘴放水，再点一次关闭。点杯身拿起来，用滚轮调距离。后退几步，按住 Q 让杯子倾斜，松开保持角度。按 Z 扶正，再点杯子放手。</p>
+<p>玩法与设置里的「水流实验」可调流量、半速或四分之一速度。去<a href="Campus.html#lab">实验台</a>按 R 转水嘴，也可以看<a href="Campus.html#wash">美术室</a>水滴打在不锈钢水槽上的变化。</p><p><a href="水流慢镜.html">打开水流慢镜 ↗</a>　拖动分界线看两种精度的水流，逐帧查看水膜、飞滴和排水量。</p></div></div>
+<div class="split"><div><h3>杯中水和积水</h3><p>空杯重 138 克。接进来的水会改变杯子的质量与转动惯量。近景用粒子跟随水团运动，再把速度传回三维网格，计算压力与表面张力。距离较远的水嘴会暂停计算。</p>
+<p>在一次走廊测试里，洒到地面的水约为 187.47 毫升，取样时地表剩余 187.46 毫升，湿痕约 0.123 平方米。户外另用半米网格计算雨水和融雪，考虑屋檐、树冠、落水管、地面渗透与排水。</p></div>
+<div><h3>风吹进教室</h3><p>按 B 打开「天气与风」。15 种预设涵盖晴日、浓雾、雷雨、雨夹雪和雪后等状态。风力从 0 级到 12 级可调，也可以改变风向、降水量和温度。风级取 10 米高处的参考风速，北风从北向南吹。</p>
+<p>在 <a href="Campus.html#r204">204 教室</a>打开气流显示，关闭门窗，然后依次打开外窗、走廊侧的窗和吊扇。无风且门窗关闭时，吊扇仍会使室内空气循环。面板中的地表时间倍率只影响积水、融雪与排水。</p></div></div>
+<details><summary>水、气流和物体怎样计算</summary>
+<p>近场水流使用稀疏交错网格，在时间和空间内采样粒子速度，结合压力投影、黏性和表面张力。杯中网格间距 7.5 毫米，每秒计算 120 步。洗手池和实验槽等使用 6.8–7.4 毫米，每秒 144 步。走廊水膜局部加密至 14 毫米。水温由各出水口设定。</p>
+<p>室外风用三维格子玻尔兹曼法预计算，网格间距 0.625 米，分别模拟夏冬两种树冠与每季 16 个来风方向。漫游按 1.25 米的采样间距与相邻风向插值。室内模型读取 172 扇窗和 44 扇门的压差，再根据开度、室温与风扇估算局部流速。阵风、树叶和帘布采用简化动力学。</p>
+<p>场景登记了 789 个交互对象，包括 99 件动态道具、102 幅窗帘和 54 个可写板面。Rapier 处理刚体与碰撞。模型按照可见轮廓和物体用途设置质量、摩擦与碰撞形状。极快的移动仍可能穿透薄物体。</p>
+</details>
+</section>
+<section id="film"><small class="num">03　灯光、摄影与影片</small>
+<h2>从窗外的天光到桌面的反射</h2>
+<div class="demo"><img src="%%ROOM%%" alt="暮色中亮着顶灯的教室"><div><h3>让光线落在不同位置</h3>
+<p>在天气面板打开「时刻与灯光」，按洛阳位置、日期和北京时间设置日照。到 213 室，试试 9 月 24 日 14:40。先关灯看窗框投影，再把时间推到晚上，打开顶灯。灯光色温可以在 2700–7200 K 之间调整。</p>
+<p>按 P 选择广角或特写，调整曝光和景深。对着桌面选中心对焦，再用快门保存无界面的 PNG，长边可选 1920、2560 或 3840 像素。</p></div></div>
+<p>漫游预先计算了天空、太阳和 272 个场景光源对表面的照明贡献，配合阴影、反射环境图与自动测光。全景和影片使用 Blender Cycles 路径追踪，镜头中的灯具功率与墙面反射率按模型设定。</p>
+<div class="list"><h4>《柳荫深处》</h4><div><p>片长 2 分 50.5 秒，24 帧每秒，2∶1 画幅。镜头从住宅区上空降到校门，沿柳荫道进入教学楼，穿插了水流微距与雨景，最后从琴房退向夕阳。</p><p>在首页播放影片时，点「走进镜头」可以暂停，跳进附近的全景或自由漫游。37 个地点随画面切换，也可以直接选地点跳转。</p><p><a href="柳荫深处·4K.mp4">3840 × 1920 · HEVC 10 位</a>　<a href="柳荫深处.mp4">1920 × 960 · H.264</a></p></div></div>
+<div class="list"><h4>画面来源</h4><div><p>全片 4092 帧。%%COVERAGE%% 视频采用三维场景中的虚拟摄影机，航拍为数字运镜。</p><p><a href="制作工程/镜头表.csv">33 段镜头的起止时间</a>　<a href="制作工程/逐帧来源.json">各段画面来源</a></p></div></div>
+<div class="list"><h4>微距</h4><div><p>水流特写共 330 帧。美术室和实验室的水槽共 168 帧，采用 1.4 毫米网格，每秒计算 1,056 步。水杯接水和倾倒共 162 帧，采用 2.5 毫米网格，每秒计算 552 步。影集中的四幅水流特写均采用 1.4 毫米版本。</p></div></div>
+<div class="list"><h4>声音</h4><div><p>配乐使用 Sound 原创生成。鸟鸣、远处的街声、纸张、水声与雨声按镜头分别制作和混合。电影混音为 48 kHz 立体声。</p><p><a href="制作工程/原声/柳荫深处.mp3">试听配乐</a>　<a href="制作工程/原声/柳荫深处.wav">无损配乐</a>　<a href="制作工程/原声/电影混音.wav">电影混音</a>　<a href="制作工程/原声/校园环境声.wav">环境声</a></p></div></div>
+</section>
+<section id="source"><small class="num">04　资料与工程</small><h2>哪些细节有照片可对照</h2>
+<p>校方资料确认了学校所在的西苑北家属区、教学楼、功能室和三类球场。楼体轮廓依据卫星影像估算，校门、外廊、墙裙、桌椅和部分教室布置有公开活动照供比对。模型安排了 12 间普通教室在内的 26 个房间。具体房号、楼层分配、内部尺寸、遮挡区域和周边住宅为推演。学校公开网页中出现过 8 班和 12 班两种说法。</p>
+<p>水量、速度和光照测试反映模型在指定条件下的表现。校内的材质参数、管网、渗水率、风压与实测照度仍缺少现场数据。使用这些画面和数字时，请按三维复原作品理解。</p>
+<div class="jump"><a href="复原依据.html">查看原始出处与对景图 ↗</a><a href="https://fuxiao.haust.edu.cn/fxgk.htm">校方概况 ↗</a></div>
+<div class="list"><h4>编辑场景</h4><div><p><a href="制作工程/Campus.blend">Campus.blend</a> 已打包所用贴图。在 Blender 5.3.1 中重开验证。下方是四份带贴图的水流特写工程。</p><p><a href="制作工程/水流特写/08-饮水处.blend">接水</a>　<a href="制作工程/水流特写/09-倾倒.blend">倾倒</a>　<a href="制作工程/水流特写/10-美术室清洗池.blend">美术室清洗池</a>　<a href="制作工程/水流特写/15-实验水槽.blend">实验室水槽</a></p><p><a href="制作工程/镜头与剪辑.blend">镜头与剪辑.blend</a> 可以修改 33 段运镜。切换到「影片剪辑」场景，再切换到视频序列编辑器，能在时间线上重新排列镜头。请保留它与校园工程、4K 影片和电影混音的相对位置。</p></div></div>
+<div class="list"><h4>修改程序</h4><div><p>把<a href="制作工程/三维校园源码.zip">三维校园源码</a>与<a href="制作工程/漫游数据.zip">漫游数据</a>解压到同一目录，可重建离线网页。加入<a href="制作工程/场景数据.zip">场景数据</a>可从网格直接渲染。详见<a href="制作工程/工程指南.md">工程指南</a>。</p><p><a href="制作工程/全景源码.zip">全景源码</a>内含拆出 76 幅球面原图、修改点位和重组页面的方法。</p></div></div>
+<details><summary>加载、画面与声音</summary>
+<p>请保留整套文件的相对位置。影片和影集从同级目录读取。三维漫游和全景页则各自内嵌资源，第一次打开可能需要几秒钟。浏览器若无法打开 HEVC 版影片，可用 QuickTime 播放，或直接点首页的播放按钮观看 H.264 版。缺少 H.264 解码器的浏览器会尝试播放「制作工程」中的 AV1 兼容版。</p>
+<p>自由漫游卡顿时，按 H 改为「均衡」或「轻量」，开启自动调节分辨率。按 N 开关环境声和琴音。用「校园复位」可恢复物品和水源，当前天气保留。全景页的地点册支持直接搜索。</p></details>
+<div class="source"><b>方法与素材</b><br>
+<a href="https://ge.in.tum.de/publications/spatiotemporal-flip/">时空 FLIP</a><a href="https://iapws.org/technical-guidance/release/LiquidWater">水的物性</a><a href="https://energyplus.readthedocs.io/en/v26.2.0/guides/engineering-reference/airflownetwork-model.html">气流网络</a><a href="https://weather.metoffice.gov.uk/guides/coast-and-sea/beaufort-scale">风级</a><a href="https://gml.noaa.gov/grad/solcalc/solareqns.PDF">日照估算</a><a href="https://www.pbr-book.org/4ed/Light_Sources/Area_Lights">面光源</a><a href="https://polyhaven.com/license">Poly Haven</a><a href="https://docs.ambientcg.com/license/">ambientCG</a><a href="制作工程/许可与出处.txt">素材与开源许可</a></div>
+</section></main>
+<footer><a href="打开校园.html">← 返回校园</a><a href="#top">回到光影对比 ↑</a></footer>
+<script>
+const sets=%%SETS%%,get=n=>document.getElementById(n),tab=get('tabs'),left=get('lhs'),right=get('rhs')
+let k=0,split=true
+function picture(){
+ const s=sets[k],a=s.shots[left.selectedIndex],b=split?s.shots[right.selectedIndex]:a
+ for(const [name,item] of [['a',a],['b',b]]){
+  get(name).src=item.image
+  get(name).alt=s.title+' · '+item.label
+  get('l'+name).textContent=item.label
+ }
+ get('capt').innerHTML=(split?[a,b]:[a]).map(o=>'<p><b>'+o.label+'</b>'+o.caption+'</p>').join('')
+ get('goto').href='Campus.html#'+s.play
+}
+function move(){get('stage').style.setProperty('--v',get('slide').value+'%')}
+function choose(i){
+ k=i
+ const s=sets[k]
+ for(let b of [left,right])b.innerHTML=s.shots.map((o,j)=>'<option value="'+j+'">'+o.label+'</option>').join('')
+ left.selectedIndex=0
+ right.selectedIndex=[1,2,3][k]
+ for(let j=0;j<tab.children.length;j++)tab.children[j].setAttribute('aria-pressed',j===k)
+ picture()
+}
+for(let i=0;i<sets.length;i++){
+ let b=document.createElement('button');b.textContent=sets[i].title;b.onclick=()=>choose(i);tab.append(b)
+}
+left.onchange=right.onchange=e=>{
+ if(left.selectedIndex===right.selectedIndex){
+  let other=e.target===left?right:left
+  other.selectedIndex=(e.target.selectedIndex+1)%sets[k].shots.length
+ }
+ picture()
+}
+get('slide').oninput=move
+get('dual').onclick=()=>{
+ split=!split
+ get('side').textContent=split?'左图':'画面'
+ get('pair').hidden=!split
+ get('stage').classList.toggle('single',!split)
+ get('dual').textContent=split?'看单图':'左右对照'
+ picture()
+}
+move();choose(0)
+</script></body></html>

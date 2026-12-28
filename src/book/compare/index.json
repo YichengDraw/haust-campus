@@ -1,0 +1,80 @@
+[
+  {
+    "title": "柳荫道",
+    "play": "willow",
+    "shots": [
+      {
+        "file": "willow_sun.jpg",
+        "label": "晴日",
+        "caption": "从校门向北看，柳叶的影子落在路面上，两边是球场。"
+      },
+      {
+        "file": "willow_rain.jpg",
+        "label": "阵雨",
+        "caption": "降雨强度设为每小时 23 毫米。路面积起一层水，树影向脚边延伸。"
+      },
+      {
+        "file": "willow_snow.jpg",
+        "label": "落雪",
+        "caption": "气温降到零下 4 度，落叶后的柳枝露了出来，雪盖住了路面。"
+      },
+      {
+        "file": "willow_gold.jpg",
+        "label": "雨后夕照",
+        "caption": "雨停后，夕阳照亮教学楼。路面仍有积水，能看见校舍和旗杆的倒影。"
+      }
+    ]
+  },
+  {
+    "title": "213 音乐舞蹈室",
+    "play": "r213",
+    "shots": [
+      {
+        "file": "music_sun.jpg",
+        "label": "午后",
+        "caption": "把时间调到 9 月 24 日下午 2 点 40 分，阳光穿过南窗，落在琴谱和木地板上。"
+      },
+      {
+        "file": "music_gold.jpg",
+        "label": "黄昏",
+        "caption": "顶灯保持关闭。夕阳把靠窗的墙面和木地板染成暖色。"
+      },
+      {
+        "file": "music_on.jpg",
+        "label": "夜间开灯",
+        "caption": "夜间开启顶灯，色温设为 4100 K。绿板、琴凳和窗下的收纳箱都能看清。"
+      },
+      {
+        "file": "music_off.jpg",
+        "label": "夜间关灯",
+        "caption": "关掉室内顶灯，钢琴和窗帘只剩轮廓，窗外仍有微光。"
+      }
+    ]
+  },
+  {
+    "title": "204 五年级一班",
+    "play": "r204",
+    "shots": [
+      {
+        "file": "room_sun.jpg",
+        "label": "晨光",
+        "caption": "6 月 21 日早上 7 点 43 分，幕布卷起。教室靠窗的一侧更亮，能看见整块绿板。"
+      },
+      {
+        "file": "room_lit.jpg",
+        "label": "打开顶灯",
+        "caption": "保持相同的时间和机位，打开顶灯，比较课桌与绿板的亮度。"
+      },
+      {
+        "file": "room_film.jpg",
+        "label": "放下幕布",
+        "caption": "关掉顶灯，放下幕布并开启投影。课件占据绿板左侧，右侧仍能板书。"
+      },
+      {
+        "file": "room_night.jpg",
+        "label": "夜间投影",
+        "caption": "入夜后，幕布上仍是同一页课件。窗边和课桌暗了下来，投影格外明亮。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "album": "08-饮水处.jpg",
+    "camera": {
+      "id": "w0125",
+      "index": 125,
+      "time": 5.208333333333333,
+      "folder": "fill14",
+      "frame": 41,
+      "p": [
+        18.255152259388275,
+        56.08018209727061,
+        1.3632525376564715
+      ],
+      "look": [
+        18.045737311717645,
+        55.755494924687056,
+        1.1665050753129425
+      ],
+      "lens": 59.98984937411495,
+      "aperture": 14.0,
+      "ev": 1.02,
+      "focus": 0.42457345892802584
+    },
+    "shot": "w0125",
+    "render_s": 384.77,
+    "width": 3840,
+    "height": 1920,
+    "jpg_bytes": 1724770,
+    "blend_bytes": 158615432,
+    "blend": "stills/fill14_w0125.blend",
+    "renderer": "Cycles CPU",
+    "verification": {
+      "file": "fill14_w0125.blend",
+      "shot": "w0125",
+      "frame": 41,
+      "packed": 137,
+      "vertices": 875313,
+      "faces": 1744858,
+      "particles": 1138149,
+      "camera": "水面微距",
+      "shutter": 0.008999999612569809,
+      "focus": 0.42457345128059387,
+      "samples": 128
+    }
+  },
+  {
+    "album": "09-倾倒.jpg",
+    "camera": {
+      "id": "w0212",
+      "index": 212,
+      "time": 8.833333333333334,
+      "folder": "pour14",
+      "frame": 34,
+      "p": [
+        18.49436010770716,
+        56.04157465833461,
+        1.218045165879185
+      ],
+      "look": [
+        18.243520703144846,
+        55.767,
+        1.1529912106894276
+      ],
+      "lens": 81.6072753137225,
+      "aperture": 16.0,
+      "ev": 1.08,
+      "focus": 0.36080155564345917
+    },
+    "shot": "w0212",
+    "render_s": 468.21,
+    "width": 3840,
+    "height": 1920,
+    "jpg_bytes": 1634945,
+    "blend_bytes": 166058872,
+    "blend": "stills/pour14_w0212.blend",
+    "renderer": "Cycles CPU",
+    "verification": {
+      "file": "pour14_w0212.blend",
+      "shot": "w0212",
+      "frame": 34,
+      "packed": 137,
+      "vertices": 972411,
+      "faces": 1943510,
+      "particles": 801678,
+      "camera": "水面微距",
+      "shutter": 0.008999999612569809,
+      "focus": 0.3608015477657318,
+      "samples": 128
+    }
+  },
+  {
+    "album": "10-美术室清洗池.jpg",
+    "camera": {
+      "id": "w0057",
+      "index": 57,
+      "time": 2.375,
+      "folder": "art14",
+      "frame": 57,
+      "p": [
+        36.94315509401228,
+        64.6867925319743,
+        5.0476135235673425
+      ],
+      "look": [
+        37.364487588280255,
+        64.82248758828024,
+        4.837546115668947
+      ],
+      "lens": 55.41311796175849,
+      "aperture": 12.6,
+      "ev": 1.28,
+      "focus": 0.5236634127700659
+    },
+    "shot": "w0057",
+    "render_s": 55.22,
+    "width": 3840,
+    "height": 1920,
+    "jpg_bytes": 2190287,
+    "blend_bytes": 239986826,
+    "blend": "stills/art14_w0057.blend",
+    "renderer": "Cycles OptiX",
+    "verification": {
+      "file": "art14_w0057.blend",
+      "shot": "w0057",
+      "frame": 57,
+      "packed": 137,
+      "vertices": 2331475,
+      "faces": 4648552,
+      "particles": 564334,
+      "camera": "水面微距",
+      "shutter": 0.008999999612569809,
+      "focus": 0.5236634016036987,
+      "samples": 128
+    }
+  },
+  {
+    "album": "15-实验水槽.jpg",
+    "camera": {
+      "id": "w0303",
+      "index": 303,
+      "time": 12.625,
+      "folder": "lab14",
+      "frame": 57,
+      "p": [
+        -36.377419271337054,
+        52.36857184815325,
+        5.097572757198048
+      ],
+      "look": [
+        -36.69274379414013,
+        52.144429969936354,
+        4.774207468025681
+      ],
+      "lens": 57.929515413956594,
+      "aperture": 13.0,
+      "ev": 1.15,
+      "focus": 0.5275683713805068
+    },
+    "shot": "w0303",
+    "render_s": 45.71,
+    "width": 3840,
+    "height": 1920,
+    "jpg_bytes": 1877219,
+    "blend_bytes": 244485658,
+    "blend": "stills/lab14_w0303.blend",
+    "renderer": "Cycles OptiX",
+    "verification": {
+      "file": "lab14_w0303.blend",
+      "shot": "w0303",
+      "frame": 57,
+      "packed": 137,
+      "vertices": 2268282,
+      "faces": 4520912,
+      "particles": 804723,
+      "camera": "水面微距",
+      "shutter": 0.008999999612569809,
+      "focus": 0.5275683999061584,
+      "samples": 128
+    }
+  }
+]

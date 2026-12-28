@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#11231e"><meta name="color-scheme" content="dark">
+<title>西苑附小 · 自由行走</title>
+<style>/*STYLE*/</style></head>
+<body>
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-mark" viewBox="0 0 44 44">
+ <path d="M4 15 22 5l18 10M5 20c6 0 12 2 17 6 5-4 11-6 17-6v14c-6 0-12 2-17 5-5-3-11-5-17-5zM22 26v13M10 25l7 2.5m-7 2 7 2.5m17-7-7 2.5m7 2L27 32" stroke-width="1.9"/>
+ <circle cx="22" cy="16" r="3.7" fill="currentColor" stroke="none"/>
+</symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-walk" viewBox="0 0 24 24"><circle cx="14.45" cy="3.87" r="1.75"/><path d="m5 13 1.55-4.03L12 7l3.7 4.3L20 12M12 7l-1.95 7 4.49 2.44L16 22m-6.89-5.72L5.05 22"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="m2.7 5 6-2.4 6.4 2.6 6.2-2.3v16.2l-6 2.35-6.5-2.5-6.1 2.3zM8.8 3v15.7M15.2 5.5v15.6"/></symbol>
+<symbol id="i-pano" viewBox="0 0 24 24"><path d="M4.6 9.4a7.7 7.7 0 1 1 14.8 0M4 13.3c-4 2 .2 5.4 7.6 5.4 8.15 0 13.2-3.3 8.2-5.6m-9.3 2.9 2.6 2.6-2.6 2.8"/></symbol>
+<symbol id="i-photo" viewBox="0 0 24 24"><path d="M2 8c0-1 .7-1.8 1.8-1.8H7L9.1 3h5.8L17 6.2h3.2c1.12 0 1.8.8 1.8 1.8v10.5c0 1-.7 1.8-1.8 1.8H3.8c-1.1 0-1.8-.8-1.8-1.8z"/><circle cx="12" cy="13" r="4.55"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.35"/><path d="M12 1.7v2.1M12 20v2.2M1.8 12H4m16 0h2.2M4.8 4.8l1.5 1.5m11.4 11.4 1.5 1.5M4.8 19.2l1.5-1.5M17.7 6.3l1.5-1.5"/></symbol>
+<symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20m-8.6-5 17.2-10M3.4 7l17.2 10M9 4l3 2.7L15 4M9 20l3-2.7 3 2.7M4 11l3.7-1.6L7 5.5m10 13-.7-3.9L20 13M4 13l3.7 1.6L7 18.5m10-13-.7 3.9L20 11"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24"><path d="M6.3 18.6a4.65 4.65 0 0 1-.44-9.28A6.5 6.5 0 0 1 18.5 10a4.3 4.3 0 0 1-.7 8.6z"/></symbol>
+<symbol id="i-rain" viewBox="0 0 24 24"><path d="M5 15c-4.5-.74-3.76-7.8.6-7.8A6.65 6.65 0 0 1 18.25 8c4.2.4 4.85 6.06.48 7.03M9 14l-2.4 5.4M13.5 15l-2.8 6.6M18 14l-2.6 5.4"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.7 15.7A9.33 9.33 0 0 1 8.3 3.3a9.31 9.31 0 1 0 12.4 12.4Z"/></symbol>
+<symbol id="i-wind" viewBox="0 0 24 24"><path d="M2 8h10a3 3 0 1 0-3-3m-6 7h15.9a2.75 2.75 0 1 0-2.68-3.4M2 16h10.2a2.8 2.8 0 1 1-2.7 3.45"/></symbol>
+<symbol id="i-volume" viewBox="0 0 24 24"><path d="M3 9h4l5-4.4v14.8L7 15H3zM15.6 8.7a4.8 4.8 0 0 1 0 6.6m3-9.4a8.5 8.5 0 0 1 0 12.2"/></symbol>
+<symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4.4v14.8L7 15H3zM16 9.6l5 5m-5 0 5-5"/></symbol>
+<symbol id="i-full" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="i-tools" viewBox="0 0 24 24"><path d="M3 5h7m4 0h7M3 12h11m4 0h3M3 19h3m4 0h11"/><circle cx="12" cy="5" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="8" cy="19" r="2"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><path d="M8.5 8.6c.65-4.4 7.02-4.3 7.02-.23 0 2.6-3.52 2.88-3.52 5.41m0 3.56v.1"/><circle cx="12" cy="12" r="9.62"/></symbol>
+<symbol id="i-hide" viewBox="0 0 24 24"><path d="M3 3l18 18M9.4 5.6C15 4.1 19.7 7.2 22.2 12a13.4 13.4 0 0 1-3 3.6M14.6 18.45C8.8 19.9 4.3 16.9 1.8 12a14 14 0 0 1 3-3.8M9.5 9.5a3.52 3.52 0 0 0 5 5"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="m10 5-7 7 7 7M3 12h18"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2S4.7 10.44 4.7 14.15a7.3 7.3 0 1 0 14.6 0C19.3 10.45 12 2 12 2ZM8 15c.26 1.8 1.4 2.77 2.7 3"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z"/></symbol>
+<symbol id="i-jump" viewBox="0 0 24 24"><path d="M12 20V3m-7 7 7-7 7 7M4 21h16"/></symbol>
+<symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 6v6h6M3.34 12A8.68 8.68 0 1 1 5.1 18"/></symbol>
+<symbol id="i-fly" viewBox="0 0 24 24"><path d="m2.2 9 19.2-6.5-6.77 19-3.82-8.55zm8.61 3.95L21.3 2.6"/></symbol>
+<symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.15"/><circle cx="12" cy="12" r="1.15"/><circle cx="19" cy="12" r="1.15"/></symbol>
+<symbol id="i-undo" viewBox="0 0 24 24"><path d="M3 10h11a6 6 0 0 1 0 12h-3M9 4l-6 6 6 6"/></symbol>
+</svg>
+<canvas id="render" tabindex="-1" aria-label="三维校园视口"></canvas>
+<section id="cover" aria-label="进入校园">
+ <img src="data:image/jpeg;base64,%%POSTER%%" alt="柳荫道通向教学楼，晨光落在树枝上">
+ <header><svg class="mark"><use href="#i-mark"/></svg><span>河南科技大学附属小学</span></header>
+ <div class="entry">
+  <div class="locator"><i></i>河南 · 洛阳</div>
+  <h1>柳荫下的西苑</h1>
+  <p>走进科大附小，听一场雨，或回教室坐坐。</p>
+  <div class="entryActions"><button id="enter" class="primary" disabled><svg><use href="#i-walk"/></svg><span id="percent">准备校园</span><svg><use href="#i-arrow"/></svg></button><a class="glass" id="panoramaCover" href="Panorama.html#gate"><svg><use href="#i-pano"/></svg>全景漫游</a></div>
+  <div class="track"><i id="progress"></i></div><div id="error" hidden></div>
+ </div>
+ <footer><span>西苑校区</span><b></b><span>依据公开影像重建，部分空间按比例估建</span></footer>
+</section>
+<main id="hud" hidden>
+ <div id="top">
+  <button class="glass location" data-open="places" title="地点册（M）" aria-label="地点册"><svg><use href="#i-map"/></svg><span id="here">校门</span><svg class="chev"><use href="#i-down"/></svg></button>
+  <div id="tools">
+   <button class="glass" id="climateBtn" data-open="weather" title="天气与风（B）"><svg><use id="skyIcon" href="#i-sun"/></svg><span id="skyName">晴日</span><b></b><span id="windLabel">3 级</span></button>
+   <div id="utility" class="glass">
+    <button id="photoBtn" data-open="camera" title="摄影（P）" aria-label="摄影"><svg><use href="#i-photo"/></svg></button>
+    <button id="soundBtn" title="环境声（N）" aria-label="环境声"><svg><use id="soundUse" href="#i-mute"/></svg></button>
+    <button id="fullscreen" title="全屏" aria-label="全屏"><svg><use href="#i-full"/></svg></button>
+    <button id="helpBtn" data-open="options" title="玩法与设置（H）" aria-label="玩法与设置"><svg><use href="#i-tools"/></svg></button>
+   </div>
+  </div>
+ </div>
+ <div id="mark" aria-hidden="true"><div></div></div>
+ <div id="context" hidden></div>
+ <div id="message" hidden role="status"></div>
+ <div id="gauge" hidden><i></i></div>
+ <div class="glass" id="readout" hidden></div>
+ <div id="guide" class="glass">
+  <span id="instructions"></span><button data-open="options" aria-label="操作说明"><svg><use href="#i-help"/></svg></button>
+ </div>
+ <div id="bottom">
+  <a id="panorama" class="glass" title="在此地打开全景漫游" href="Panorama.html#gate"><svg><use href="#i-pano"/></svg><span>全景漫游</span></a>
+  <div class="glass roundbar">
+   <button id="flight" title="切换飞行（V）" aria-label="切换飞行"><svg><use href="#i-fly"/></svg></button>
+   <button id="clean" title="隐藏界面（J）" aria-label="隐藏界面"><svg><use href="#i-hide"/></svg></button>
+  </div>
+ </div>
+ <div id="touch"><div id="stick"><i></i></div><div id="touchActions">
+  <button id="aux" hidden>旋转</button><button id="shoot" hidden>投掷</button><button id="interact">互动</button>
+  <button id="jump" aria-label="跳跃"><svg><use href="#i-jump"/></svg></button><button id="kneel">蹲</button>
+ </div></div>
+ <div id="retake" hidden><button id="focusBtn">中心对焦</button><button id="shutter" title="拍照并保存（回车）" aria-label="拍照并保存"></button><button id="photoBack">返回</button></div>
+ <div id="hudStats" hidden></div>
+ <div id="tourRibbon" hidden><span></span><button class="chip" id="nextStop">下一站</button><button id="leaveTour" aria-label="停止导览"><svg><use href="#i-close"/></svg></button></div>
+</main>
+<button id="restoreHud" class="glass" hidden aria-label="显示界面">显示界面</button>
+<section id="dock" hidden aria-label="校园工具">
+ <header><h2></h2><button id="closeDock" title="关闭（Esc）" aria-label="关闭"><svg><use href="#i-close"/></svg></button></header>
+ <div id="content"></div>
+</section>
+<section id="slate" hidden aria-label="书写板"></section>
+<noscript>请在开启 JavaScript 的浏览器里打开此页。</noscript>
+<!--CAPSULE--></body></html>

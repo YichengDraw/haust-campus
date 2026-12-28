@@ -1,0 +1,3022 @@
+[
+ {
+  "id": "gate",
+  "label": "校门",
+  "title": "校名牌前",
+  "p": [
+   0.11,
+   -7.27,
+   1.59
+  ],
+  "yaw": -0.28,
+  "pitch": 0.57,
+  "ev": 1.72,
+  "sky": "overcast",
+  "floor": 0,
+  "room": "",
+  "fov": 72,
+  "focus": "白底竖牌在右，进门便是两排垂柳。",
+  "source": "gate",
+  "tier": 2,
+  "links": [
+   {
+    "id": "path",
+    "label": "柳荫道",
+    "yaw": -1.7,
+    "pitch": -12
+   }
+  ],
+  "campus": "gate",
+  "alt": [
+   {
+    "id": "gate_evening",
+    "sky": "evening"
+   }
+  ]
+ },
+ {
+  "id": "path",
+  "label": "柳荫道",
+  "title": "入校小路",
+  "p": [
+   -0.34,
+   7.91,
+   1.58
+  ],
+  "yaw": 0.54,
+  "pitch": 0.73,
+  "ev": 0.65,
+  "sky": "day",
+  "floor": 0,
+  "room": "",
+  "fov": 84,
+  "focus": "透过树荫，能看见南北小路尽头的教学楼。",
+  "source": "gate",
+  "tier": 2,
+  "links": [
+   {
+    "id": "gate",
+    "label": "校门",
+    "yaw": 178.3,
+    "pitch": -12
+   },
+   {
+    "id": "willow",
+    "label": "树下",
+    "yaw": 1.81,
+    "pitch": -11
+   },
+   {
+    "id": "reception",
+    "label": "门房",
+    "yaw": 136.62,
+    "pitch": -2.74
+   },
+   {
+    "id": "basketball",
+    "label": "篮球场",
+    "yaw": 86.52,
+    "pitch": -12
+   }
+  ],
+  "campus": "willow"
+ },
+ {
+  "id": "willow",
+  "label": "树下",
+  "title": "球场之间",
+  "p": [
+   0.16,
+   23.74,
+   1.57
+  ],
+  "yaw": -0.02,
+  "pitch": 3.09,
+  "ev": 0.71,
+  "sky": "day",
+  "floor": 0,
+  "room": "",
+  "fov": 84,
+  "focus": "站在绿化带的开口，左右分别通向两片球场。",
+  "source": "gate",
+  "tier": 2,
+  "links": [
+   {
+    "id": "path",
+    "label": "柳荫道",
+    "yaw": -178.19,
+    "pitch": -11
+   },
+   {
+    "id": "yard",
+    "label": "教学楼前",
+    "yaw": -5.63,
+    "pitch": -13
+   },
+   {
+    "id": "football",
+    "label": "足球场",
+    "yaw": -102.73,
+    "pitch": -11
+   },
+   {
+    "id": "basketball",
+    "label": "篮球场",
+    "yaw": 129.93,
+    "pitch": -13
+   }
+  ],
+  "campus": "willow",
+  "alt": [
+   {
+    "id": "willow_morning",
+    "sky": "morning"
+   }
+  ]
+ },
+ {
+  "id": "yard",
+  "label": "教学楼前",
+  "title": "前庭",
+  "p": [
+   -5.41,
+   36.15,
+   1.58
+  ],
+  "yaw": 19.25,
+  "pitch": 11.26,
+  "ev": 0.31,
+  "sky": "day",
+  "floor": 0,
+  "room": "",
+  "fov": 84,
+  "focus": "两侧浅黄色面砖围着中间的白色外廊。",
+  "source": "school",
+  "tier": 2,
+  "links": [
+   {
+    "id": "willow",
+    "label": "树下",
+    "yaw": 155.83,
+    "pitch": -14
+   },
+   {
+    "id": "flag",
+    "label": "升旗台",
+    "yaw": 49.91,
+    "pitch": -15
+   },
+   {
+    "id": "flowers",
+    "label": "花坛",
+    "yaw": 1.72,
+    "pitch": -12
+   },
+   {
+    "id": "sideline",
+    "label": "西翼楼前",
+    "yaw": -84.42,
+    "pitch": -12
+   },
+   {
+    "id": "court",
+    "label": "东翼楼前",
+    "yaw": 96.38,
+    "pitch": -12
+   },
+   {
+    "id": "sky",
+    "label": "俯瞰校园",
+    "yaw": 17.8,
+    "pitch": 28
+   }
+  ],
+  "campus": "court",
+  "alt": [
+   {
+    "id": "yard_overcast",
+    "sky": "overcast"
+   }
+  ]
+ },
+ {
+  "id": "flag",
+  "label": "升旗台",
+  "title": "花坛旁",
+  "p": [
+   2.55,
+   42.85,
+   1.58
+  ],
+  "yaw": -18.31,
+  "pitch": 4.49,
+  "ev": 0.19,
+  "sky": "day",
+  "floor": 0,
+  "room": "",
+  "fov": 84,
+  "focus": "从花坛和旗杆间，近看蓝色墙裙与廊柱。",
+  "source": "school",
+  "tier": 2,
+  "links": [
+   {
+    "id": "yard",
+    "label": "教学楼前",
+    "yaw": -130.09,
+    "pitch": -15
+   },
+   {
+    "id": "h1mid",
+    "label": "中央外廊",
+    "yaw": -16.53,
+    "pitch": -13
+   },
+   {
+    "id": "flowers",
+    "label": "花坛",
+    "yaw": -60.54,
+    "pitch": -13
+   },
+   {
+    "id": "west",
+    "label": "西翼画墙",
+    "yaw": -55.63,
+    "pitch": -23
+   }
+  ],
+  "campus": "flagpole"
+ },
+ {
+  "id": "flowers",
+  "label": "花坛",
+  "title": "西侧花池",
+  "p": [
+   -5.08,
+   47.16,
+   1.58
+  ],
+  "yaw": -24.58,
+  "pitch": -18.88,
+  "ev": 0.53,
+  "sky": "day",
+  "floor": 0,
+  "room": "",
+  "fov": 78,
+  "focus": "俯看教学楼门前的花池和砖沿。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "flag",
+    "label": "升旗台",
+    "yaw": 119.46,
+    "pitch": -13
+   },
+   {
+    "id": "yard",
+    "label": "教学楼前",
+    "yaw": -178.28,
+    "pitch": -12
+   },
+   {
+    "id": "west",
+    "label": "西翼画墙",
+    "yaw": -44.9,
+    "pitch": -14
+   }
+  ],
+  "campus": "flowers"
+ },
+ {
+  "id": "west",
+  "label": "西翼画墙",
+  "title": "教学楼西侧",
+  "p": [
+   -7.92,
+   50.01,
+   1.58
+  ],
+  "yaw": -70.94,
+  "pitch": 5.07,
+  "ev": 0.85,
+  "sky": "day",
+  "floor": 0,
+  "room": "",
+  "fov": 82,
+  "focus": "校舍西翼的墙面画和浅黄色面砖。",
+  "source": "school",
+  "tier": 1,
+  "links": [
+   {
+    "id": "flowers",
+    "label": "花坛",
+    "yaw": 135.1,
+    "pitch": -14
+   },
+   {
+    "id": "h1cw",
+    "label": "西侧外廊",
+    "yaw": 0.26,
+    "pitch": -13
+   },
+   {
+    "id": "flag",
+    "label": "升旗台",
+    "yaw": 124.37,
+    "pitch": -16
+   },
+   {
+    "id": "sideline",
+    "label": "西翼楼前",
+    "yaw": -121.16,
+    "pitch": -13
+   }
+  ],
+  "campus": "west"
+ },
+ {
+  "id": "football",
+  "label": "足球场",
+  "title": "中圈",
+  "p": [
+   -26.79,
+   17.65,
+   1.598
+  ],
+  "yaw": -80.34,
+  "pitch": 6.5,
+  "ev": 0.52,
+  "sky": "day",
+  "floor": 0,
+  "room": "",
+  "fov": 84,
+  "focus": "白色球门前有细网，近处能看到草坪的分色与边线。",
+  "source": "sport",
+  "tier": 2,
+  "links": [
+   {
+    "id": "willow",
+    "label": "树下",
+    "yaw": 77.27,
+    "pitch": -11
+   },
+   {
+    "id": "goal",
+    "label": "球门前",
+    "yaw": -86.87,
+    "pitch": -15
+   },
+   {
+    "id": "sideline",
+    "label": "西翼楼前",
+    "yaw": -1.42,
+    "pitch": -10
+   }
+  ],
+  "campus": "pitch"
+ },
+ {
+  "id": "goal",
+  "label": "球门前",
+  "title": "西侧端线",
+  "p": [
+   -40.14,
+   18.38,
+   1.466
+  ],
+  "yaw": 92.67,
+  "pitch": 0.47,
+  "ev": 0.16,
+  "sky": "day",
+  "floor": 0,
+  "room": "",
+  "fov": 84,
+  "focus": "顺着球场长边，望向围网和柳树。",
+  "source": "sport",
+  "tier": 1,
+  "links": [
+   {
+    "id": "football",
+    "label": "足球场",
+    "yaw": 93.13,
+    "pitch": -15
+   },
+   {
+    "id": "store",
+    "label": "体育器材室",
+    "yaw": -13.32,
+    "pitch": -0.6
+   }
+  ],
+  "campus": "pitch",
+  "alt": [
+   {
+    "id": "goal_sunset",
+    "sky": "sunset"
+   }
+  ]
+ },
+ {
+  "id": "sideline",
+  "label": "西翼楼前",
+  "title": "球场边线",
+  "p": [
+   -27.3,
+   38.29,
+   1.59
+  ],
+  "yaw": 39.75,
+  "pitch": 6.94,
+  "ev": 0.2,
+  "sky": "day",
+  "floor": 0,
+  "room": "",
+  "fov": 84,
+  "focus": "教学楼前的长凳与树池散落在西翼窗下。",
+  "source": "school",
+  "tier": 1,
+  "links": [
+   {
+    "id": "west",
+    "label": "西翼画墙",
+    "yaw": 58.84,
+    "pitch": -13
+   },
+   {
+    "id": "football",
+    "label": "足球场",
+    "yaw": 178.58,
+    "pitch": -10
+   },
+   {
+    "id": "store",
+    "label": "体育器材室",
+    "yaw": -86.37,
+    "pitch": -1.12
+   },
+   {
+    "id": "yard",
+    "label": "教学楼前",
+    "yaw": 95.58,
+    "pitch": -12
+   }
+  ],
+  "campus": "west"
+ },
+ {
+  "id": "basketball",
+  "label": "篮球场",
+  "title": "罚球线旁",
+  "p": [
+   17.76,
+   9.01,
+   1.598
+  ],
+  "yaw": 176.0,
+  "pitch": 15.15,
+  "ev": 1.24,
+  "sky": "day",
+  "floor": 0,
+  "room": "",
+  "fov": 84,
+  "focus": "抬头看篮圈和球网，向东可见球场边的乒乓球台。",
+  "source": "sport",
+  "tier": 2,
+  "links": [
+   {
+    "id": "path",
+    "label": "柳荫道",
+    "yaw": -93.48,
+    "pitch": -12
+   },
+   {
+    "id": "willow",
+    "label": "树下",
+    "yaw": -50.07,
+    "pitch": -13
+   },
+   {
+    "id": "pingpong",
+    "label": "乒乓球区",
+    "yaw": 105.9,
+    "pitch": -14
+   },
+   {
+    "id": "court",
+    "label": "东翼楼前",
+    "yaw": 2.06,
+    "pitch": -11
+   }
+  ],
+  "campus": "ball"
+ },
+ {
+  "id": "court",
+  "label": "东翼楼前",
+  "title": "篮球场北侧",
+  "p": [
+   18.64,
+   33.46,
+   1.59
+  ],
+  "yaw": -9.05,
+  "pitch": 5.54,
+  "ev": 0.24,
+  "sky": "day",
+  "floor": 0,
+  "room": "",
+  "fov": 84,
+  "focus": "从树池外侧看教学楼东翼的两排窗。",
+  "source": "school",
+  "tier": 1,
+  "links": [
+   {
+    "id": "yard",
+    "label": "教学楼前",
+    "yaw": -83.62,
+    "pitch": -12
+   },
+   {
+    "id": "basketball",
+    "label": "篮球场",
+    "yaw": -177.94,
+    "pitch": -11
+   },
+   {
+    "id": "pingpong",
+    "label": "乒乓球区",
+    "yaw": 152.73,
+    "pitch": -10
+   }
+  ],
+  "campus": "court"
+ },
+ {
+  "id": "pingpong",
+  "label": "乒乓球区",
+  "title": "球台之间",
+  "p": [
+   33.56,
+   4.51,
+   1.598
+  ],
+  "yaw": -1.19,
+  "pitch": -27.44,
+  "ev": 0.63,
+  "sky": "clear",
+  "floor": 0,
+  "room": "",
+  "fov": 84,
+  "focus": "球台之间可见白线、球拍和细密的网带。",
+  "source": "sport",
+  "tier": 2,
+  "links": [
+   {
+    "id": "basketball",
+    "label": "篮球场",
+    "yaw": -74.1,
+    "pitch": -14
+   },
+   {
+    "id": "court",
+    "label": "东翼楼前",
+    "yaw": -27.27,
+    "pitch": -10
+   }
+  ],
+  "campus": "pong"
+ },
+ {
+  "id": "reception",
+  "label": "门房",
+  "title": "窗内",
+  "p": [
+   4.48,
+   3.48,
+   1.682
+  ],
+  "yaw": 152.47,
+  "pitch": -12.03,
+  "ev": 1.19,
+  "sky": "day",
+  "floor": 0,
+  "room": "",
+  "fov": 84,
+  "focus": "桌边的水壶和登记簿后面，是临街的几扇窗。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "path",
+    "label": "走出门房",
+    "yaw": -102.99,
+    "pitch": -36.99
+   }
+  ],
+  "campus": "reception"
+ },
+ {
+  "id": "store",
+  "label": "体育器材室",
+  "title": "收纳架旁",
+  "p": [
+   -44.258,
+   39.44,
+   1.675
+  ],
+  "yaw": 69.58,
+  "pitch": -19.94,
+  "ev": 1.97,
+  "sky": "day",
+  "floor": 0,
+  "room": "",
+  "fov": 84,
+  "focus": "小屋里布置了球类与体育课用品。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "sideline",
+    "label": "走出器材室",
+    "yaw": -91.33,
+    "pitch": -26.77
+   }
+  ],
+  "campus": "store"
+ },
+ {
+  "id": "sky",
+  "label": "校园上空",
+  "title": "俯瞰西苑",
+  "p": [
+   -6.45,
+   6.9,
+   37.12
+  ],
+  "yaw": 6.19,
+  "pitch": -48.65,
+  "ev": 0.13,
+  "sky": "day",
+  "floor": 0,
+  "room": "",
+  "fov": 92,
+  "focus": "从上空看球场、小路和围合成凹形的教学楼。",
+  "source": "sky",
+  "tier": 2,
+  "links": [
+   {
+    "id": "yard",
+    "label": "教学楼前",
+    "yaw": 2.04,
+    "pitch": -50.53
+   },
+   {
+    "id": "gate",
+    "label": "校门",
+    "yaw": 155.16,
+    "pitch": -66.28
+   },
+   {
+    "id": "football",
+    "label": "足球场",
+    "yaw": -62.14,
+    "pitch": -57.07
+   },
+   {
+    "id": "basketball",
+    "label": "篮球场",
+    "yaw": 85.02,
+    "pitch": -55.62
+   },
+   {
+    "id": "hall",
+    "label": "中央外廊",
+    "yaw": 9.18,
+    "pitch": -32.06
+   }
+  ],
+  "campus": "court",
+  "alt": [
+   {
+    "id": "sky_evening",
+    "sky": "evening"
+   }
+  ]
+ },
+ {
+  "id": "h1w",
+  "label": "西走廊",
+  "title": "连廊尽头",
+  "p": [
+   -30.4,
+   56.6,
+   1.937
+  ],
+  "yaw": 89.68,
+  "pitch": -0.07,
+  "ev": 1.39,
+  "sky": "day",
+  "floor": 1,
+  "room": "",
+  "fov": 84,
+  "focus": "沿走廊回望，门框、窗扇和壁上的展板次第排开。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1ww",
+    "label": "西翼连廊",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "r101",
+    "label": "午休室",
+    "yaw": -7.73,
+    "pitch": -13.32,
+    "door": "101-1"
+   },
+   {
+    "id": "r102",
+    "label": "一年级一班",
+    "yaw": 51.55,
+    "pitch": -8.45,
+    "door": "102-1"
+   },
+   {
+    "id": "r110b",
+    "label": "配餐与就餐室",
+    "yaw": -102.41,
+    "pitch": -3.6,
+    "door": "110-2"
+   }
+  ],
+  "campus": "ground"
+ },
+ {
+  "id": "h1ww",
+  "label": "西翼连廊",
+  "title": "专用教室门前",
+  "p": [
+   -21.25,
+   56.6,
+   1.937
+  ],
+  "yaw": 97.17,
+  "pitch": -1.01,
+  "ev": 1.12,
+  "sky": "day",
+  "floor": 1,
+  "room": "",
+  "fov": 84,
+  "focus": "沿着窗框和门牌看向楼梯口。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1w",
+    "label": "西走廊",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "h1sw",
+    "label": "西楼梯口",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "r102",
+    "label": "一年级一班",
+    "yaw": -26.0,
+    "pitch": -12.12,
+    "door": "102-2"
+   },
+   {
+    "id": "r103",
+    "label": "一年级二班",
+    "yaw": 38.53,
+    "pitch": -10.59,
+    "door": "103-1"
+   },
+   {
+    "id": "r110",
+    "label": "配餐与就餐室",
+    "yaw": -138.94,
+    "pitch": -12.47,
+    "door": "110-1"
+   },
+   {
+    "id": "r111",
+    "label": "洗手间 111",
+    "yaw": 111.92,
+    "pitch": -6.25,
+    "door": "111-1"
+   }
+  ],
+  "campus": "ground"
+ },
+ {
+  "id": "h1sw",
+  "label": "西楼梯口",
+  "title": "楼梯与走廊交汇处",
+  "p": [
+   -13.76,
+   56.6,
+   1.937
+  ],
+  "yaw": -178.58,
+  "pitch": 6.46,
+  "ev": 1.23,
+  "sky": "day",
+  "floor": 1,
+  "room": "",
+  "fov": 84,
+  "focus": "栏杆把两段楼梯分开，转角处的窗户给台阶采光。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1ww",
+    "label": "西翼连廊",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "h1cw",
+    "label": "西侧外廊",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "stairw",
+    "label": "上楼 · 半层",
+    "yaw": 179.67,
+    "pitch": -7
+   },
+   {
+    "id": "r103",
+    "label": "一年级二班",
+    "yaw": 4.24,
+    "pitch": -13.4,
+    "door": "103-2"
+   },
+   {
+    "id": "r104",
+    "label": "二年级一班",
+    "yaw": 53.63,
+    "pitch": -8.06,
+    "door": "104-1"
+   }
+  ],
+  "campus": "steps"
+ },
+ {
+  "id": "h1cw",
+  "label": "西侧外廊",
+  "title": "教室窗前",
+  "p": [
+   -7.89,
+   56.6,
+   1.937
+  ],
+  "yaw": 90.3,
+  "pitch": 0.1,
+  "ev": 1.12,
+  "sky": "day",
+  "floor": 1,
+  "room": "",
+  "fov": 84,
+  "focus": "从教室外的走廊望向中庭。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "west",
+    "label": "西翼画墙",
+    "yaw": -179.74,
+    "pitch": -13
+   },
+   {
+    "id": "h1sw",
+    "label": "西楼梯口",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "h1mid",
+    "label": "中央外廊",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "r104",
+    "label": "二年级一班",
+    "yaw": 58.56,
+    "pitch": -7.1,
+    "door": "104-2"
+   }
+  ],
+  "campus": "ground"
+ },
+ {
+  "id": "h1mid",
+  "label": "中央外廊",
+  "title": "中庭入口",
+  "p": [
+   -1.53,
+   56.6,
+   1.937
+  ],
+  "yaw": 173.63,
+  "pitch": -2.48,
+  "ev": 0.78,
+  "sky": "day",
+  "floor": 1,
+  "room": "",
+  "fov": 84,
+  "focus": "透过白色廊柱，可以看到两片球场之间的柳荫道。",
+  "source": "school",
+  "tier": 1,
+  "links": [
+   {
+    "id": "flag",
+    "label": "升旗台",
+    "yaw": 163.47,
+    "pitch": -13
+   },
+   {
+    "id": "h1cw",
+    "label": "西侧外廊",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "h1ce",
+    "label": "东侧外廊",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "r105",
+    "label": "教师办公室",
+    "yaw": 70.24,
+    "pitch": -4.62,
+    "door": "105-1"
+   }
+  ],
+  "campus": "ground"
+ },
+ {
+  "id": "h1ce",
+  "label": "东侧外廊",
+  "title": "教室窗前",
+  "p": [
+   7.84,
+   56.6,
+   1.937
+  ],
+  "yaw": -80.57,
+  "pitch": -1.0,
+  "ev": 1.12,
+  "sky": "day",
+  "floor": 1,
+  "room": "",
+  "fov": 84,
+  "focus": "从教室外的走廊望向中庭。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1mid",
+    "label": "中央外廊",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "h1se",
+    "label": "东楼梯口",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "r106",
+    "label": "二年级二班",
+    "yaw": -58.07,
+    "pitch": -7.2,
+    "door": "106-1"
+   }
+  ],
+  "campus": "ground"
+ },
+ {
+  "id": "h1se",
+  "label": "东楼梯口",
+  "title": "楼梯与走廊交汇处",
+  "p": [
+   13.76,
+   56.6,
+   1.937
+  ],
+  "yaw": 178.58,
+  "pitch": 6.46,
+  "ev": 1.23,
+  "sky": "day",
+  "floor": 1,
+  "room": "",
+  "fov": 84,
+  "focus": "栏杆把两段楼梯分开，转角处的窗户给台阶采光。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1ce",
+    "label": "东侧外廊",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "h1ee",
+    "label": "东翼连廊",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "staire",
+    "label": "上楼 · 半层",
+    "yaw": -179.67,
+    "pitch": -7
+   },
+   {
+    "id": "r106",
+    "label": "二年级二班",
+    "yaw": -53.63,
+    "pitch": -8.06,
+    "door": "106-2"
+   },
+   {
+    "id": "r107",
+    "label": "三年级一班",
+    "yaw": -4.24,
+    "pitch": -13.4,
+    "door": "107-1"
+   }
+  ],
+  "campus": "steps"
+ },
+ {
+  "id": "h1ee",
+  "label": "东翼连廊",
+  "title": "饮水处",
+  "p": [
+   21.3,
+   56.6,
+   1.937
+  ],
+  "yaw": -103.0,
+  "pitch": -10.5,
+  "ev": 1.12,
+  "sky": "day",
+  "floor": 1,
+  "room": "",
+  "fov": 77,
+  "focus": "饮水机靠走廊一侧摆放，点自由行走可到机器前接水。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1se",
+    "label": "东楼梯口",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "h1e",
+    "label": "东走廊",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "r107",
+    "label": "三年级一班",
+    "yaw": -39.6,
+    "pitch": -10.43,
+    "door": "107-2"
+   },
+   {
+    "id": "r108",
+    "label": "三年级二班",
+    "yaw": 24.55,
+    "pitch": -12.26,
+    "door": "108-1"
+   },
+   {
+    "id": "r112",
+    "label": "保健室",
+    "yaw": -131.92,
+    "pitch": -11.08,
+    "door": "112-1"
+   },
+   {
+    "id": "r113b",
+    "label": "多媒体电教室",
+    "yaw": 140.19,
+    "pitch": -12.69,
+    "door": "113-2"
+   }
+  ],
+  "campus": "fountain"
+ },
+ {
+  "id": "h1e",
+  "label": "东走廊",
+  "title": "连廊尽头",
+  "p": [
+   30.47,
+   56.6,
+   1.937
+  ],
+  "yaw": -89.68,
+  "pitch": -0.07,
+  "ev": 1.56,
+  "sky": "day",
+  "floor": 1,
+  "room": "",
+  "fov": 84,
+  "focus": "沿走廊回望，门框、窗扇和壁上的展板次第排开。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1ee",
+    "label": "东翼连廊",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "r108",
+    "label": "三年级二班",
+    "yaw": -52.48,
+    "pitch": -8.28,
+    "door": "108-2"
+   },
+   {
+    "id": "r109",
+    "label": "阅览室",
+    "yaw": 75.15,
+    "pitch": -3.5,
+    "door": "109-1"
+   },
+   {
+    "id": "r113",
+    "label": "多媒体电教室",
+    "yaw": 102.55,
+    "pitch": -3.64,
+    "door": "113-1"
+   }
+  ],
+  "campus": "ground"
+ },
+ {
+  "id": "h2w",
+  "label": "西走廊",
+  "title": "连廊尽头",
+  "p": [
+   -30.4,
+   56.6,
+   5.59
+  ],
+  "yaw": 89.68,
+  "pitch": -0.07,
+  "ev": 1.39,
+  "sky": "day",
+  "floor": 2,
+  "room": "",
+  "fov": 84,
+  "focus": "沿走廊回望，门框、窗扇和壁上的展板次第排开。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2ww",
+    "label": "西翼连廊",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "r201",
+    "label": "电脑室",
+    "yaw": -75.71,
+    "pitch": -3.4,
+    "door": "201-1"
+   },
+   {
+    "id": "r201",
+    "label": "电脑室 · 另一扇门",
+    "yaw": -1.41,
+    "pitch": -13.53,
+    "door": "201-2"
+   },
+   {
+    "id": "r202",
+    "label": "四年级一班",
+    "yaw": 51.55,
+    "pitch": -8.51,
+    "door": "202-1"
+   },
+   {
+    "id": "r210b",
+    "label": "科学实验室",
+    "yaw": -102.41,
+    "pitch": -3.63,
+    "door": "210-2"
+   }
+  ],
+  "campus": "balcony"
+ },
+ {
+  "id": "h2ww",
+  "label": "西翼连廊",
+  "title": "专用教室门前",
+  "p": [
+   -21.25,
+   56.6,
+   5.59
+  ],
+  "yaw": 97.17,
+  "pitch": -1.01,
+  "ev": 1.12,
+  "sky": "day",
+  "floor": 2,
+  "room": "",
+  "fov": 84,
+  "focus": "沿着窗框和门牌看向楼梯口。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2w",
+    "label": "西走廊",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "h2sw",
+    "label": "西楼梯口",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "r202",
+    "label": "四年级一班",
+    "yaw": -26.0,
+    "pitch": -12.21,
+    "door": "202-2"
+   },
+   {
+    "id": "r203",
+    "label": "四年级二班",
+    "yaw": 38.53,
+    "pitch": -10.67,
+    "door": "203-1"
+   },
+   {
+    "id": "r210",
+    "label": "科学实验室",
+    "yaw": -138.94,
+    "pitch": -12.56,
+    "door": "210-1"
+   }
+  ],
+  "campus": "balcony"
+ },
+ {
+  "id": "h2sw",
+  "label": "西楼梯口",
+  "title": "楼梯与走廊交汇处",
+  "p": [
+   -15.6,
+   56.6,
+   5.59
+  ],
+  "yaw": 178.68,
+  "pitch": -17.02,
+  "ev": 1.23,
+  "sky": "day",
+  "floor": 2,
+  "room": "",
+  "fov": 84,
+  "focus": "栏杆把两段楼梯分开，转角处的窗户给台阶采光。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2ww",
+    "label": "西翼连廊",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "h2cw",
+    "label": "西侧外廊",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "stairw",
+    "label": "下楼 · 半层",
+    "yaw": -179.01,
+    "pitch": -19
+   },
+   {
+    "id": "r203",
+    "label": "四年级二班",
+    "yaw": 50.43,
+    "pitch": -8.72,
+    "door": "203-2"
+   },
+   {
+    "id": "r211",
+    "label": "洗手间 211",
+    "yaw": -119.12,
+    "pitch": -8.18,
+    "door": "211-1"
+   }
+  ],
+  "campus": "balcony"
+ },
+ {
+  "id": "h2cw",
+  "label": "西侧外廊",
+  "title": "教室窗前",
+  "p": [
+   -7.89,
+   56.6,
+   5.59
+  ],
+  "yaw": 80.57,
+  "pitch": -1.0,
+  "ev": 1.12,
+  "sky": "day",
+  "floor": 2,
+  "room": "",
+  "fov": 84,
+  "focus": "从教室外的走廊望向中庭。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2sw",
+    "label": "西楼梯口",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "hall",
+    "label": "中央外廊",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "r204",
+    "label": "五年级一班",
+    "yaw": -66.18,
+    "pitch": -5.55,
+    "door": "204-1"
+   },
+   {
+    "id": "r204b",
+    "label": "五年级一班 · 另一扇门",
+    "yaw": 58.56,
+    "pitch": -7.16,
+    "door": "204-2"
+   }
+  ],
+  "campus": "balcony"
+ },
+ {
+  "id": "hall",
+  "label": "中央外廊",
+  "title": "栏杆旁",
+  "p": [
+   1.578,
+   56.6,
+   5.59
+  ],
+  "yaw": -175.47,
+  "pitch": 1.42,
+  "ev": 0.72,
+  "sky": "day",
+  "floor": 2,
+  "room": "",
+  "fov": 84,
+  "focus": "透过白色廊柱，可以看到两片球场之间的柳荫道。",
+  "source": "school",
+  "tier": 1,
+  "links": [
+   {
+    "id": "yard",
+    "label": "教学楼前",
+    "yaw": -161.13,
+    "pitch": -15
+   },
+   {
+    "id": "h2cw",
+    "label": "西侧外廊",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "h2ce",
+    "label": "东侧外廊",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "r205",
+    "label": "教研办公室",
+    "yaw": 40.87,
+    "pitch": -10.32,
+    "door": "205-1"
+   }
+  ],
+  "campus": "balcony"
+ },
+ {
+  "id": "h2ce",
+  "label": "东侧外廊",
+  "title": "教室窗前",
+  "p": [
+   7.84,
+   56.6,
+   5.59
+  ],
+  "yaw": -80.57,
+  "pitch": -1.0,
+  "ev": 1.12,
+  "sky": "day",
+  "floor": 2,
+  "room": "",
+  "fov": 84,
+  "focus": "从教室外的走廊望向中庭。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "hall",
+    "label": "中央外廊",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "h2se",
+    "label": "东楼梯口",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "r206",
+    "label": "五年级二班",
+    "yaw": -58.07,
+    "pitch": -7.26,
+    "door": "206-1"
+   },
+   {
+    "id": "r206",
+    "label": "五年级二班 · 另一扇门",
+    "yaw": 66.47,
+    "pitch": -5.49,
+    "door": "206-2"
+   }
+  ],
+  "campus": "balcony"
+ },
+ {
+  "id": "h2se",
+  "label": "东楼梯口",
+  "title": "楼梯与走廊交汇处",
+  "p": [
+   15.6,
+   56.6,
+   5.59
+  ],
+  "yaw": -178.68,
+  "pitch": -17.02,
+  "ev": 1.23,
+  "sky": "day",
+  "floor": 2,
+  "room": "",
+  "fov": 84,
+  "focus": "栏杆把两段楼梯分开，转角处的窗户给台阶采光。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2ce",
+    "label": "东侧外廊",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "h2ee",
+    "label": "东翼连廊",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "staire",
+    "label": "下楼 · 半层",
+    "yaw": 179.01,
+    "pitch": -19
+   },
+   {
+    "id": "r207",
+    "label": "六年级一班",
+    "yaw": -50.43,
+    "pitch": -8.72,
+    "door": "207-1"
+   }
+  ],
+  "campus": "balcony"
+ },
+ {
+  "id": "h2ee",
+  "label": "东翼连廊",
+  "title": "专用教室门前",
+  "p": [
+   21.3,
+   56.6,
+   5.59
+  ],
+  "yaw": 79.0,
+  "pitch": -4.6,
+  "ev": 1.12,
+  "sky": "day",
+  "floor": 2,
+  "room": "",
+  "fov": 62,
+  "focus": "从敞开的门扇之间，望向东端的长凳和窗边绿植。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2se",
+    "label": "东楼梯口",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "h2e",
+    "label": "东走廊",
+    "yaw": 90.0,
+    "pitch": -16
+   },
+   {
+    "id": "r207",
+    "label": "六年级一班",
+    "yaw": -39.6,
+    "pitch": -10.51,
+    "door": "207-2"
+   },
+   {
+    "id": "r208",
+    "label": "六年级二班",
+    "yaw": 24.55,
+    "pitch": -12.35,
+    "door": "208-1"
+   },
+   {
+    "id": "r212",
+    "label": "会议室",
+    "yaw": -131.92,
+    "pitch": -11.17,
+    "door": "212-1"
+   },
+   {
+    "id": "r213b",
+    "label": "音乐舞蹈室",
+    "yaw": 140.19,
+    "pitch": -12.79,
+    "door": "213-2"
+   }
+  ],
+  "campus": "balcony"
+ },
+ {
+  "id": "h2e",
+  "label": "东走廊",
+  "title": "连廊尽头",
+  "p": [
+   30.47,
+   56.6,
+   5.59
+  ],
+  "yaw": -89.68,
+  "pitch": -0.07,
+  "ev": 1.56,
+  "sky": "day",
+  "floor": 2,
+  "room": "",
+  "fov": 84,
+  "focus": "沿走廊回望，门框、窗扇和壁上的展板次第排开。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2ee",
+    "label": "东翼连廊",
+    "yaw": -90.0,
+    "pitch": -16
+   },
+   {
+    "id": "r208",
+    "label": "六年级二班",
+    "yaw": -52.48,
+    "pitch": -8.34,
+    "door": "208-2"
+   },
+   {
+    "id": "r209",
+    "label": "美术室",
+    "yaw": -1.06,
+    "pitch": -13.53,
+    "door": "209-1"
+   },
+   {
+    "id": "r209b",
+    "label": "美术室 · 另一扇门",
+    "yaw": 75.56,
+    "pitch": -3.44,
+    "door": "209-2"
+   },
+   {
+    "id": "r213",
+    "label": "音乐舞蹈室",
+    "yaw": 102.55,
+    "pitch": -3.67,
+    "door": "213-1"
+   }
+  ],
+  "campus": "balcony"
+ },
+ {
+  "id": "stairw",
+  "label": "西楼梯",
+  "title": "半层平台",
+  "p": [
+   -14.7,
+   49.29,
+   3.756
+  ],
+  "yaw": -6.89,
+  "pitch": 4.93,
+  "ev": 1.2,
+  "sky": "day",
+  "floor": 1,
+  "room": "",
+  "fov": 84,
+  "focus": "扶手沿两段反向的台阶连接上下两层。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1sw",
+    "label": "一层走廊",
+    "yaw": 24.67,
+    "pitch": -22
+   },
+   {
+    "id": "h2sw",
+    "label": "二层走廊",
+    "yaw": -24.67,
+    "pitch": 8
+   }
+  ],
+  "campus": "landing"
+ },
+ {
+  "id": "staire",
+  "label": "东楼梯",
+  "title": "半层平台",
+  "p": [
+   14.7,
+   49.29,
+   3.756
+  ],
+  "yaw": 6.89,
+  "pitch": 4.93,
+  "ev": 1.2,
+  "sky": "day",
+  "floor": 1,
+  "room": "",
+  "fov": 84,
+  "focus": "扶手沿两段反向的台阶连接上下两层。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1se",
+    "label": "一层走廊",
+    "yaw": -24.67,
+    "pitch": -22
+   },
+   {
+    "id": "h2se",
+    "label": "二层走廊",
+    "yaw": 24.67,
+    "pitch": 8
+   }
+  ],
+  "campus": "landing"
+ },
+ {
+  "id": "r101",
+  "label": "午休室",
+  "title": "床铺之间",
+  "p": [
+   -34.9675,
+   62.4675,
+   1.92
+  ],
+  "yaw": 99.48,
+  "pitch": -4.28,
+  "ev": 1.49,
+  "sky": "day",
+  "floor": 1,
+  "room": "101",
+  "fov": 84,
+  "focus": "沿两列高低床望向绿板，床栏和床品分列两侧。",
+  "source": "visit",
+  "tier": 2,
+  "links": [
+   {
+    "id": "h1w",
+    "label": "回到走廊",
+    "yaw": 134.33,
+    "pitch": -3.48,
+    "door": "101-1"
+   },
+   {
+    "id": "r101b",
+    "label": "靠走廊一侧",
+    "yaw": 140.11,
+    "pitch": -18
+   }
+  ],
+  "campus": "r101"
+ },
+ {
+  "id": "r101b",
+  "label": "午休室",
+  "title": "靠走廊一侧",
+  "p": [
+   -32.1675,
+   59.1175,
+   1.96
+  ],
+  "yaw": -35.31,
+  "pitch": -2.75,
+  "ev": 1.49,
+  "sky": "day",
+  "floor": 1,
+  "room": "101",
+  "fov": 86,
+  "focus": "从床尾看蓝色和粉色床架、叠好的被子和小枕头。",
+  "source": "visit",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1w",
+    "label": "回到走廊",
+    "yaw": 120.11,
+    "pitch": -12.91,
+    "door": "101-1"
+   },
+   {
+    "id": "r101",
+    "label": "床铺之间",
+    "yaw": -39.89,
+    "pitch": -18
+   }
+  ],
+  "campus": "r101"
+ },
+ {
+  "id": "r102",
+  "label": "一年级一班",
+  "title": "后排左过道",
+  "p": [
+   -27.9925,
+   63.2675,
+   1.84
+  ],
+  "yaw": 98.83,
+  "pitch": -3.8,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 1,
+  "room": "102",
+  "fov": 82,
+  "focus": "从低年级课桌间看向黑板上的田字格和山水画。",
+  "source": "lesson",
+  "tier": 2,
+  "links": [
+   {
+    "id": "h1w",
+    "label": "后门 · 走廊",
+    "yaw": -175.84,
+    "pitch": -3.28,
+    "door": "102-1"
+   },
+   {
+    "id": "h1ww",
+    "label": "前门 · 走廊",
+    "yaw": 130.3,
+    "pitch": -2.13,
+    "door": "102-2"
+   }
+  ],
+  "campus": "r102"
+ },
+ {
+  "id": "r103",
+  "label": "一年级二班",
+  "title": "前门旁",
+  "p": [
+   -13.7425,
+   59.6175,
+   1.964
+  ],
+  "yaw": -64.47,
+  "pitch": -4.96,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 1,
+  "room": "103",
+  "fov": 85,
+  "focus": "从讲台右侧回望课桌和后墙的彩字、大树。",
+  "source": "lesson",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1ww",
+    "label": "后门 · 走廊",
+    "yaw": -102.67,
+    "pitch": -3.72,
+    "door": "103-1"
+   },
+   {
+    "id": "h1sw",
+    "label": "前门 · 走廊",
+    "yaw": 175.81,
+    "pitch": -16.46,
+    "door": "103-2"
+   }
+  ],
+  "campus": "r103"
+ },
+ {
+  "id": "r104",
+  "label": "二年级一班",
+  "title": "后门旁",
+  "p": [
+   -11.2175,
+   59.0675,
+   1.88
+  ],
+  "yaw": 59.76,
+  "pitch": -3.23,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 1,
+  "room": "104",
+  "fov": 84,
+  "focus": "斜看窗边的课桌和黑板上的牡丹盆数乘法题。",
+  "source": "lesson",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1sw",
+    "label": "后门 · 走廊",
+    "yaw": -157.99,
+    "pitch": -19.85,
+    "door": "104-1"
+   },
+   {
+    "id": "h1cw",
+    "label": "前门 · 走廊",
+    "yaw": 98.07,
+    "pitch": -3.13,
+    "door": "104-2"
+   }
+  ],
+  "campus": "r104"
+ },
+ {
+  "id": "r105",
+  "label": "教师办公室",
+  "title": "办公桌旁",
+  "p": [
+   -2.4425,
+   59.6425,
+   1.87
+  ],
+  "yaw": 53.57,
+  "pitch": -5.24,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 1,
+  "room": "105",
+  "fov": 85,
+  "focus": "越过两组办公桌看向文件柜和墙上的工作安排。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1mid",
+    "label": "回到走廊",
+    "yaw": 104.7,
+    "pitch": -3.27,
+    "door": "105-1"
+   }
+  ],
+  "campus": "r105"
+ },
+ {
+  "id": "r106",
+  "label": "二年级二班",
+  "title": "中排左过道",
+  "p": [
+   8.5825,
+   63.2675,
+   1.85
+  ],
+  "yaw": 116.55,
+  "pitch": -3.98,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 1,
+  "room": "106",
+  "fov": 86,
+  "focus": "从中排看黑板上的《小燕过桥》和柳丝拂岸的插图。",
+  "source": "lesson",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1ce",
+    "label": "后门 · 走廊",
+    "yaw": -146.49,
+    "pitch": -2.84,
+    "door": "106-1"
+   },
+   {
+    "id": "h1se",
+    "label": "前门 · 走廊",
+    "yaw": 149.46,
+    "pitch": -2.93,
+    "door": "106-2"
+   }
+  ],
+  "campus": "r106"
+ },
+ {
+  "id": "r107",
+  "label": "三年级一班",
+  "title": "前排窗边",
+  "p": [
+   19.8575,
+   64.2175,
+   1.974
+  ],
+  "yaw": -115.01,
+  "pitch": -4.6,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 1,
+  "room": "107",
+  "fov": 81,
+  "focus": "从前排望向空出的练习场地，两侧的方凳倒扣在桌上。",
+  "source": "lesson",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1se",
+    "label": "后门 · 走廊",
+    "yaw": -133.97,
+    "pitch": -2.81,
+    "door": "107-1"
+   },
+   {
+    "id": "h1ee",
+    "label": "前门 · 走廊",
+    "yaw": 179.02,
+    "pitch": -4.04,
+    "door": "107-2"
+   }
+  ],
+  "campus": "r107"
+ },
+ {
+  "id": "r108",
+  "label": "三年级二班",
+  "title": "中排靠走廊",
+  "p": [
+   24.3575,
+   59.0675,
+   1.86
+  ],
+  "yaw": 48.0,
+  "pitch": -5.0,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 1,
+  "room": "108",
+  "fov": 87,
+  "focus": "横看窗边的课桌，转向讲台可读《望庐山瀑布》。",
+  "source": "lesson",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1ee",
+    "label": "后门 · 走廊",
+    "yaw": -110.09,
+    "pitch": -7.16,
+    "door": "108-1"
+   },
+   {
+    "id": "h1e",
+    "label": "前门 · 走廊",
+    "yaw": 101.96,
+    "pitch": -4.33,
+    "door": "108-2"
+   }
+  ],
+  "campus": "r108"
+ },
+ {
+  "id": "r109",
+  "label": "阅览室",
+  "title": "书车旁",
+  "p": [
+   36.3075,
+   60.9175,
+   1.9
+  ],
+  "yaw": -72.1,
+  "pitch": -5.31,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 1,
+  "room": "109",
+  "fov": 83,
+  "focus": "从借阅书车旁望向绿色台灯和整面书架。",
+  "source": "model",
+  "tier": 2,
+  "links": [
+   {
+    "id": "h1e",
+    "label": "回到走廊",
+    "yaw": 174.23,
+    "pitch": -7.36,
+    "door": "109-1"
+   },
+   {
+    "id": "r109b",
+    "label": "朗读角前",
+    "yaw": -64.47,
+    "pitch": -18
+   }
+  ],
+  "campus": "r109"
+ },
+ {
+  "id": "r109b",
+  "label": "阅览室",
+  "title": "朗读角前",
+  "p": [
+   32.9575,
+   62.5175,
+   1.84
+  ],
+  "yaw": 77.45,
+  "pitch": -6.05,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 1,
+  "room": "109",
+  "fov": 83,
+  "focus": "看窗边的圆地毯、软凳和新书展示架。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1e",
+    "label": "回到走廊",
+    "yaw": 139.87,
+    "pitch": -2.95,
+    "door": "109-1"
+   },
+   {
+    "id": "r109",
+    "label": "书车旁",
+    "yaw": 115.53,
+    "pitch": -18
+   }
+  ],
+  "campus": "r109"
+ },
+ {
+  "id": "r110",
+  "label": "配餐与就餐室",
+  "title": "用餐区",
+  "p": [
+   -22.5075,
+   54.3575,
+   1.89
+  ],
+  "yaw": -112.23,
+  "pitch": -4.28,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 1,
+  "room": "110",
+  "fov": 84,
+  "focus": "沿餐桌望向取餐台，近处可见餐盒和小凳。",
+  "source": "food",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1ww",
+    "label": "东门 · 走廊",
+    "yaw": 6.65,
+    "pitch": -20.11,
+    "door": "110-1"
+   },
+   {
+    "id": "h1w",
+    "label": "西门 · 走廊",
+    "yaw": -86.2,
+    "pitch": -1.4,
+    "door": "110-2"
+   },
+   {
+    "id": "r110b",
+    "label": "取餐台前",
+    "yaw": -116.57,
+    "pitch": -18
+   }
+  ],
+  "campus": "r110"
+ },
+ {
+  "id": "r110b",
+  "label": "配餐与就餐室",
+  "title": "取餐台前",
+  "p": [
+   -30.9575,
+   50.1325,
+   1.91
+  ],
+  "yaw": -54.5,
+  "pitch": -23.0,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 1,
+  "room": "110",
+  "fov": 80,
+  "focus": "从排队一侧看挡板下的米饭和两盘菜。",
+  "source": "food",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1ww",
+    "label": "东门 · 走廊",
+    "yaw": 58.97,
+    "pitch": -2.06,
+    "door": "110-1"
+   },
+   {
+    "id": "h1w",
+    "label": "西门 · 走廊",
+    "yaw": -46.6,
+    "pitch": -2.75,
+    "door": "110-2"
+   },
+   {
+    "id": "r110",
+    "label": "用餐区",
+    "yaw": 63.43,
+    "pitch": -18
+   }
+  ],
+  "campus": "r110"
+ },
+ {
+  "id": "r111",
+  "label": "洗手间",
+  "title": "入口过道",
+  "p": [
+   -18.1575,
+   54.0575,
+   1.9
+  ],
+  "yaw": -174.39,
+  "pitch": -5.83,
+  "ev": 1.52,
+  "sky": "day",
+  "floor": 1,
+  "room": "111",
+  "fov": 82,
+  "focus": "从入口看洗手台与隔间之间的过道。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1ww",
+    "label": "回到走廊",
+    "yaw": 8.72,
+    "pitch": -15.8,
+    "door": "111-1"
+   }
+  ],
+  "campus": "r111"
+ },
+ {
+  "id": "r112",
+  "label": "保健室",
+  "title": "候诊区",
+  "p": [
+   19.6675,
+   53.8575,
+   1.89
+  ],
+  "yaw": -152.88,
+  "pitch": -7.18,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 1,
+  "room": "112",
+  "fov": 86,
+  "focus": "从候诊区看诊桌、绿色隔帘和检查床。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1ee",
+    "label": "回到走廊",
+    "yaw": 6.52,
+    "pitch": -13.36,
+    "door": "112-1"
+   }
+  ],
+  "campus": "r112"
+ },
+ {
+  "id": "r113",
+  "label": "多媒体电教室",
+  "title": "观众席后方",
+  "p": [
+   33.1175,
+   51.5575,
+   1.92
+  ],
+  "yaw": -90.04,
+  "pitch": -2.66,
+  "ev": 1.45,
+  "sky": "day",
+  "floor": 1,
+  "room": "113",
+  "fov": 78,
+  "focus": "沿红色座椅之间的过道看向讲台和大银幕。",
+  "source": "about",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1e",
+    "label": "东门 · 走廊",
+    "yaw": 41.41,
+    "pitch": -4.26,
+    "door": "113-1"
+   },
+   {
+    "id": "h1ee",
+    "label": "西门 · 走廊",
+    "yaw": -70.85,
+    "pitch": -1.87,
+    "door": "113-2"
+   },
+   {
+    "id": "r113b",
+    "label": "控制室",
+    "yaw": 126.87,
+    "pitch": -18
+   }
+  ],
+  "campus": "r113"
+ },
+ {
+  "id": "r113b",
+  "label": "多媒体电教室",
+  "title": "控制室",
+  "p": [
+   36.5175,
+   49.0075,
+   1.86
+  ],
+  "yaw": -49.86,
+  "pitch": -9.13,
+  "ev": 1.45,
+  "sky": "day",
+  "floor": 1,
+  "room": "113",
+  "fov": 83,
+  "focus": "看监看屏和调音台，透过玻璃望向前方银幕。",
+  "source": "about",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h1e",
+    "label": "东门 · 走廊",
+    "yaw": -1.07,
+    "pitch": -2.83,
+    "door": "113-1"
+   },
+   {
+    "id": "h1ee",
+    "label": "西门 · 走廊",
+    "yaw": -66.04,
+    "pitch": -1.15,
+    "door": "113-2"
+   },
+   {
+    "id": "r113",
+    "label": "观众席后方",
+    "yaw": -53.13,
+    "pitch": -18
+   }
+  ],
+  "campus": "r113"
+ },
+ {
+  "id": "r201",
+  "label": "电脑室",
+  "title": "机房后排",
+  "p": [
+   -36.4675,
+   62.2925,
+   5.6
+  ],
+  "yaw": 94.26,
+  "pitch": -5.23,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 2,
+  "room": "201",
+  "fov": 85,
+  "focus": "从中间过道看成排的电脑和屏幕上的像素画。",
+  "source": "about",
+  "tier": 2,
+  "links": [
+   {
+    "id": "h2w",
+    "label": "后门 · 走廊",
+    "yaw": -175.89,
+    "pitch": -5.6,
+    "door": "201-1"
+   },
+   {
+    "id": "h2w",
+    "label": "前门 · 走廊",
+    "yaw": 124.05,
+    "pitch": -3.15,
+    "door": "201-2"
+   }
+  ],
+  "campus": "r201"
+ },
+ {
+  "id": "r202",
+  "label": "四年级一班",
+  "title": "后排右过道",
+  "p": [
+   -28.0175,
+   61.1675,
+   5.51
+  ],
+  "yaw": 75.22,
+  "pitch": -3.12,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 2,
+  "room": "202",
+  "fov": 80,
+  "focus": "沿课桌望向平行四边形的面积推导图。",
+  "source": "lesson",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2w",
+    "label": "后门 · 走廊",
+    "yaw": -173.37,
+    "pitch": -5.96,
+    "door": "202-1"
+   },
+   {
+    "id": "h2ww",
+    "label": "前门 · 走廊",
+    "yaw": 116.25,
+    "pitch": -2.66,
+    "door": "202-2"
+   }
+  ],
+  "campus": "r202"
+ },
+ {
+  "id": "r203",
+  "label": "四年级二班",
+  "title": "英语课堂",
+  "p": [
+   -16.5925,
+   61.1675,
+   5.52
+  ],
+  "yaw": 81.15,
+  "pitch": -2.44,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 2,
+  "room": "203",
+  "fov": 83,
+  "focus": "从中排看左侧的英语投影和右侧绿板上的字母 E、F、G 与动物简笔画。",
+  "source": "lesson",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2ww",
+    "label": "后门 · 走廊",
+    "yaw": -131.19,
+    "pitch": -4.09,
+    "door": "203-1"
+   },
+   {
+    "id": "h2sw",
+    "label": "前门 · 走廊",
+    "yaw": 134.95,
+    "pitch": -4.39,
+    "door": "203-2"
+   }
+  ],
+  "campus": "r203"
+ },
+ {
+  "id": "r204",
+  "label": "五年级一班",
+  "title": "国学课堂",
+  "p": [
+   -10.6425,
+   63.2675,
+   5.55
+  ],
+  "yaw": 99.96,
+  "pitch": -3.5,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 2,
+  "room": "204",
+  "fov": 80,
+  "focus": "从后排看讲台和投影幕上的孔子专题。",
+  "source": "lesson",
+  "tier": 2,
+  "links": [
+   {
+    "id": "h2cw",
+    "label": "后门 · 走廊",
+    "yaw": -169.7,
+    "pitch": -3.9,
+    "door": "204-1"
+   },
+   {
+    "id": "h2cw",
+    "label": "前门 · 走廊",
+    "yaw": 133.05,
+    "pitch": -2.71,
+    "door": "204-2"
+   },
+   {
+    "id": "r204b",
+    "label": "七巧板桌旁",
+    "yaw": 77.61,
+    "pitch": -18
+   }
+  ],
+  "campus": "r204",
+  "alt": [
+   {
+    "id": "r204_evening",
+    "sky": "evening"
+   }
+  ]
+ },
+ {
+  "id": "r204b",
+  "label": "五年级一班",
+  "title": "七巧板桌旁",
+  "p": [
+   -5.2925,
+   64.4425,
+   5.584
+  ],
+  "yaw": -161.64,
+  "pitch": -14.88,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 2,
+  "room": "204",
+  "fov": 85,
+  "focus": "沿前排看摊开的七巧板和旁边的讲台。",
+  "source": "lesson",
+  "tier": 2,
+  "links": [
+   {
+    "id": "h2cw",
+    "label": "后门 · 走廊",
+    "yaw": -134.79,
+    "pitch": -2.49,
+    "door": "204-1"
+   },
+   {
+    "id": "h2cw",
+    "label": "前门 · 走廊",
+    "yaw": 179.52,
+    "pitch": -3.53,
+    "door": "204-2"
+   },
+   {
+    "id": "r204",
+    "label": "国学课堂",
+    "yaw": -102.39,
+    "pitch": -18
+   }
+  ],
+  "campus": "r204"
+ },
+ {
+  "id": "r205",
+  "label": "教研办公室",
+  "title": "讨论桌旁",
+  "p": [
+   2.6075,
+   59.8175,
+   5.53
+  ],
+  "yaw": -48.44,
+  "pitch": -7.07,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 2,
+  "room": "205",
+  "fov": 85,
+  "focus": "从圆桌一侧看向教师的电脑和备课资料。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "hall",
+    "label": "回到走廊",
+    "yaw": 166.87,
+    "pitch": -11.37,
+    "door": "205-1"
+   }
+  ],
+  "campus": "r205"
+ },
+ {
+  "id": "r206",
+  "label": "五年级二班",
+  "title": "前排靠走廊",
+  "p": [
+   10.0075,
+   59.0675,
+   5.54
+  ],
+  "yaw": -45.21,
+  "pitch": -4.07,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 2,
+  "room": "206",
+  "fov": 83,
+  "focus": "从走廊一侧斜看窗下的课桌和后墙下的一排水杯。",
+  "source": "lesson",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2ce",
+    "label": "后门 · 走廊",
+    "yaw": -100.08,
+    "pitch": -4.02,
+    "door": "206-1"
+   },
+   {
+    "id": "h2ce",
+    "label": "前门 · 走廊",
+    "yaw": 118.63,
+    "pitch": -10.88,
+    "door": "206-2"
+   }
+  ],
+  "campus": "r206"
+ },
+ {
+  "id": "r207",
+  "label": "六年级一班",
+  "title": "后排靠走廊",
+  "p": [
+   14.5075,
+   59.1175,
+   5.58
+  ],
+  "yaw": 64.0,
+  "pitch": -3.09,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 2,
+  "room": "207",
+  "fov": 80,
+  "focus": "越过蓝色包边的课桌，斜看讲台、教学屏和两侧的绿板。",
+  "source": "lesson",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2se",
+    "label": "后门 · 走廊",
+    "yaw": -135.97,
+    "pitch": -16.93,
+    "door": "207-1"
+   },
+   {
+    "id": "h2ee",
+    "label": "前门 · 走廊",
+    "yaw": 99.35,
+    "pitch": -3.93,
+    "door": "207-2"
+   }
+  ],
+  "campus": "r207"
+ },
+ {
+  "id": "r208",
+  "label": "六年级二班",
+  "title": "中排右过道",
+  "p": [
+   25.5825,
+   61.1675,
+   5.52
+  ],
+  "yaw": 89.79,
+  "pitch": -5.2,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 2,
+  "room": "208",
+  "fov": 80,
+  "focus": "从过道近看讲台和右侧绿板上的圆周长示意图。",
+  "source": "lesson",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2ee",
+    "label": "后门 · 走廊",
+    "yaw": -129.76,
+    "pitch": -3.97,
+    "door": "208-1"
+   },
+   {
+    "id": "h2e",
+    "label": "前门 · 走廊",
+    "yaw": 136.7,
+    "pitch": -4.52,
+    "door": "208-2"
+   }
+  ],
+  "campus": "r208"
+ },
+ {
+  "id": "r209",
+  "label": "美术室",
+  "title": "画桌后方",
+  "p": [
+   30.6575,
+   59.1175,
+   5.51
+  ],
+  "yaw": 57.05,
+  "pitch": -4.89,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 2,
+  "room": "209",
+  "fov": 84,
+  "focus": "越过颜料和画纸看向画架与静物台。",
+  "source": "model",
+  "tier": 2,
+  "links": [
+   {
+    "id": "h2e",
+    "label": "后门 · 走廊",
+    "yaw": -166.38,
+    "pitch": -18.56,
+    "door": "209-1"
+   },
+   {
+    "id": "h2e",
+    "label": "前门 · 走廊",
+    "yaw": 98.37,
+    "pitch": -2.88,
+    "door": "209-2"
+   },
+   {
+    "id": "r209b",
+    "label": "画架旁",
+    "yaw": 65.96,
+    "pitch": -18
+   }
+  ],
+  "campus": "r209"
+ },
+ {
+  "id": "r209b",
+  "label": "美术室",
+  "title": "画架旁",
+  "p": [
+   35.5325,
+   61.2925,
+   5.57
+  ],
+  "yaw": -82.39,
+  "pitch": -4.67,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 2,
+  "room": "209",
+  "fov": 83,
+  "focus": "从画架之间回望后墙上展出的绘画作品。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2e",
+    "label": "后门 · 走廊",
+    "yaw": -121.1,
+    "pitch": -3.56,
+    "door": "209-1"
+   },
+   {
+    "id": "h2e",
+    "label": "前门 · 走廊",
+    "yaw": 158.22,
+    "pitch": -6.38,
+    "door": "209-2"
+   },
+   {
+    "id": "r209",
+    "label": "画桌后方",
+    "yaw": -114.04,
+    "pitch": -18
+   }
+  ],
+  "campus": "r209"
+ },
+ {
+  "id": "r210",
+  "label": "科学实验室",
+  "title": "实验台间",
+  "p": [
+   -31.1825,
+   49.0325,
+   5.56
+  ],
+  "yaw": -62.67,
+  "pitch": -3.82,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 2,
+  "room": "210",
+  "fov": 84,
+  "focus": "从显微镜和电路实验台旁看向教学屏幕。",
+  "source": "about",
+  "tier": 2,
+  "links": [
+   {
+    "id": "h2ww",
+    "label": "东门 · 走廊",
+    "yaw": 54.57,
+    "pitch": -1.91,
+    "door": "210-1"
+   },
+   {
+    "id": "h2w",
+    "label": "西门 · 走廊",
+    "yaw": -39.87,
+    "pitch": -2.53,
+    "door": "210-2"
+   },
+   {
+    "id": "r210b",
+    "label": "天文展台",
+    "yaw": 65.38,
+    "pitch": -18
+   }
+  ],
+  "campus": "r210"
+ },
+ {
+  "id": "r210b",
+  "label": "科学实验室",
+  "title": "天文展台",
+  "p": [
+   -24.9075,
+   51.9075,
+   5.49
+  ],
+  "yaw": 52.92,
+  "pitch": -11.94,
+  "ev": 1.38,
+  "sky": "day",
+  "floor": 2,
+  "room": "210",
+  "fov": 81,
+  "focus": "近看日地月模型，后墙配有天文图。",
+  "source": "about",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2ww",
+    "label": "东门 · 走廊",
+    "yaw": 36.63,
+    "pitch": -3.95,
+    "door": "210-1"
+   },
+   {
+    "id": "h2w",
+    "label": "西门 · 走廊",
+    "yaw": -73.65,
+    "pitch": -1.39,
+    "door": "210-2"
+   },
+   {
+    "id": "r210",
+    "label": "实验台间",
+    "yaw": -114.62,
+    "pitch": -18
+   }
+  ],
+  "campus": "r210"
+ },
+ {
+  "id": "r211",
+  "label": "洗手间",
+  "title": "洗手台旁",
+  "p": [
+   -18.2325,
+   50.4075,
+   5.54
+  ],
+  "yaw": -2.61,
+  "pitch": -7.74,
+  "ev": 1.52,
+  "sky": "day",
+  "floor": 2,
+  "room": "211",
+  "fov": 82,
+  "focus": "沿洗手台旁的通道望向出口。",
+  "source": "model",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2sw",
+    "label": "回到走廊",
+    "yaw": 3.08,
+    "pitch": -3.99,
+    "door": "211-1"
+   }
+  ],
+  "campus": "r211"
+ },
+ {
+  "id": "r212",
+  "label": "会议室",
+  "title": "会议桌端头",
+  "p": [
+   18.9175,
+   48.8075,
+   5.52
+  ],
+  "yaw": -0.88,
+  "pitch": -5.46,
+  "ev": 1.65,
+  "sky": "day",
+  "floor": 2,
+  "room": "212",
+  "fov": 84,
+  "focus": "沿长桌看摆好的水杯和两侧座椅。",
+  "source": "visit",
+  "tier": 2,
+  "links": [
+   {
+    "id": "h2ee",
+    "label": "回到走廊",
+    "yaw": 8.02,
+    "pitch": -2.8,
+    "door": "212-1"
+   }
+  ],
+  "campus": "r212"
+ },
+ {
+  "id": "r213",
+  "label": "音乐舞蹈室",
+  "title": "舞蹈区",
+  "p": [
+   30.6675,
+   50.8075,
+   5.55
+  ],
+  "yaw": 85.25,
+  "pitch": -3.54,
+  "ev": 1.3,
+  "sky": "day",
+  "floor": 2,
+  "room": "213",
+  "fov": 83,
+  "focus": "从排练场地看向钢琴和绿板。",
+  "source": "lesson",
+  "tier": 2,
+  "links": [
+   {
+    "id": "h2e",
+    "label": "东门 · 走廊",
+    "yaw": 52.04,
+    "pitch": -2.76,
+    "door": "213-1"
+   },
+   {
+    "id": "h2ee",
+    "label": "西门 · 走廊",
+    "yaw": -61.59,
+    "pitch": -2.13,
+    "door": "213-2"
+   },
+   {
+    "id": "r213b",
+    "label": "器乐区",
+    "yaw": -47.51,
+    "pitch": -18
+   }
+  ],
+  "campus": "r213"
+ },
+ {
+  "id": "r213b",
+  "label": "音乐舞蹈室",
+  "title": "器乐区",
+  "p": [
+   27.9925,
+   53.2575,
+   5.59
+  ],
+  "yaw": -111.68,
+  "pitch": -2.82,
+  "ev": 1.3,
+  "sky": "day",
+  "floor": 2,
+  "room": "213",
+  "fov": 82,
+  "focus": "从侧面看排练用的谱架和乐器收纳区。",
+  "source": "lesson",
+  "tier": 1,
+  "links": [
+   {
+    "id": "h2e",
+    "label": "东门 · 走廊",
+    "yaw": 76.47,
+    "pitch": -2.58,
+    "door": "213-1"
+   },
+   {
+    "id": "h2ee",
+    "label": "西门 · 走廊",
+    "yaw": -70.12,
+    "pitch": -3.75,
+    "door": "213-2"
+   },
+   {
+    "id": "r213",
+    "label": "舞蹈区",
+    "yaw": 132.49,
+    "pitch": -18
+   }
+  ],
+  "campus": "r213"
+ }
+]

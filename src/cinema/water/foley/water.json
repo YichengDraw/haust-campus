@@ -1,0 +1,40 @@
+{
+  "input_i": -19.99,
+  "input_tp": -9.69,
+  "input_lra": 1.9,
+  "rate": 48000,
+  "frames": 660000,
+  "channels": 2,
+  "seconds": 13.75,
+  "gain_db": -15.91,
+  "clips": [
+    {
+      "source": "art25",
+      "t": 0.0,
+      "impulse_start": 0.136,
+      "bubbles": 5893,
+      "rms": 0.3853747058494177
+    },
+    {
+      "source": "fill25",
+      "t": 3.5,
+      "impulse_start": 3.5,
+      "bubbles": 9291,
+      "rms": 0.3665741635937439
+    },
+    {
+      "source": "pour25",
+      "t": 7.75,
+      "impulse_start": 8.375,
+      "bubbles": 2078,
+      "rms": 0.3622987148003711
+    },
+    {
+      "source": "lab25",
+      "t": 10.25,
+      "impulse_start": 10.427666666666667,
+      "bubbles": 7647,
+      "rms": 0.4608039535415852
+    }
+  ]
+}

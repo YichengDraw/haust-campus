@@ -1,0 +1,15 @@
+{
+  "views": 70,
+  "rooms": 26,
+  "entrances": 44,
+  "jumps": 212,
+  "pairs": 4830,
+  "maxHops": 13,
+  "minAngularGap": [
+    10.91,
+    "west",
+    "flowers",
+    "flag"
+  ],
+  "campus": 42
+}

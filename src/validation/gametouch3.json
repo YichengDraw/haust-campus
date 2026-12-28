@@ -1,0 +1,574 @@
+{
+  "errors": [],
+  "log": {
+    "spout": {
+      "actualDepth": 0.005841434001922607,
+      "height": [
+        0.28700000047683716,
+        0.585,
+        0.9178414344787598
+      ],
+      "a": "hall/valve_1_1",
+      "hit": 357,
+      "pos": [
+        18.052,
+        56.48,
+        1.339
+      ],
+      "ml": 0,
+      "mass": 0.138,
+      "target": {
+        "basketball": 0,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "fountain",
+      "link": "Panorama.html#h1ee",
+      "fps": 0
+    },
+    "water": {
+      "actualDepth": 0.005741477012634277,
+      "height": [
+        0.28700000047683716,
+        0.585,
+        0.9177414178848267
+      ],
+      "a": "hall/valve_1_1",
+      "hit": 357,
+      "pos": [
+        18.052,
+        56.48,
+        1.339
+      ],
+      "ml": 114,
+      "mass": 0.2517,
+      "target": {
+        "basketball": 0,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "fountain",
+      "link": "Panorama.html#h1ee",
+      "fps": 55
+    },
+    "cupXY": [
+      197.4560804658228,
+      727.8968442725435
+    ],
+    "lift": {
+      "actualDepth": 0.005741477012634277,
+      "height": [
+        0.28700000047683716,
+        0.585,
+        0.9177414178848267
+      ],
+      "a": "-",
+      "hit": 357,
+      "held": "hall/drinking_cup_1",
+      "pos": [
+        18.052,
+        56.48,
+        1.339
+      ],
+      "ml": 100,
+      "mass": 0.2386,
+      "target": {
+        "basketball": 0,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "fountain",
+      "link": "Panorama.html#h1ee",
+      "fps": 60
+    },
+    "spill": {
+      "actualDepth": 0.00605851411819458,
+      "height": [
+        0.28700000047683716,
+        0.585,
+        0.9179968237876892
+      ],
+      "a": "-",
+      "hit": 357,
+      "held": "hall/drinking_cup_1",
+      "pos": [
+        18.054,
+        56.97,
+        1.339
+      ],
+      "ml": 7,
+      "mass": 0.1451,
+      "target": {
+        "basketball": 0,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "fountain",
+      "link": "Panorama.html#h1ee",
+      "fps": 56
+    },
+    "keyboard": {
+      "actualDepth": null,
+      "height": [
+        0.5849999785423279,
+        0.585,
+        4.86868143081665
+      ],
+      "a": "213/arts_piano",
+      "hit": null,
+      "pos": [
+        36.01,
+        48.91,
+        5.59
+      ],
+      "ml": 3,
+      "mass": 0.141,
+      "target": {
+        "basketball": 0,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "piano",
+      "link": "Panorama.html#r213",
+      "fps": 56
+    },
+    "music": [
+      "running",
+      "D♯4　311 Hz"
+    ],
+    "chalk": {
+      "actualDepth": null,
+      "height": [
+        0.5849999785423279,
+        0.585,
+        4.942982196807861
+      ],
+      "a": "204/greenboard1",
+      "hit": null,
+      "pos": [
+        -5.29,
+        59.984,
+        5.664
+      ],
+      "ml": 2,
+      "mass": 0.141,
+      "target": {
+        "basketball": 0,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "chalk",
+      "link": "Panorama.html#r204",
+      "fps": 57
+    },
+    "lab": {
+      "actualDepth": null,
+      "height": [
+        0.5849999785423279,
+        0.585,
+        4.868962287902832
+      ],
+      "a": "210/lab_faucetdemo",
+      "hit": null,
+      "pos": [
+        -35.91,
+        51.87,
+        5.59
+      ],
+      "ml": 2,
+      "mass": 0.141,
+      "target": {
+        "basketball": 0,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "lab",
+      "link": "Panorama.html#r210",
+      "fps": 60
+    },
+    "rotated": {
+      "actualDepth": null,
+      "height": [
+        0.5849999785423279,
+        0.585,
+        4.869062423706055
+      ],
+      "a": "210/lab_faucetdemo",
+      "hit": null,
+      "pos": [
+        -35.91,
+        51.87,
+        5.59
+      ],
+      "ml": 2,
+      "mass": 0.141,
+      "target": {
+        "basketball": 0,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "lab",
+      "link": "Panorama.html#r210",
+      "fps": 60
+    },
+    "art": {
+      "actualDepth": null,
+      "height": [
+        0.5849999785423279,
+        0.585,
+        4.869079113006592
+      ],
+      "a": "209/art_tap",
+      "hit": null,
+      "pos": [
+        36.62,
+        64.762,
+        5.59
+      ],
+      "ml": 2,
+      "mass": 0.141,
+      "target": {
+        "basketball": 0,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "wash",
+      "link": "Panorama.html#r209",
+      "fps": 60
+    },
+    "smart": {
+      "actualDepth": null,
+      "height": [
+        0.5849999785423279,
+        0.585,
+        4.868526458740234
+      ],
+      "a": "207/teaching_screen",
+      "hit": null,
+      "pos": [
+        19.02,
+        61.241,
+        5.59
+      ],
+      "ml": 2,
+      "mass": 0.141,
+      "target": {
+        "basketball": 0,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "smart",
+      "link": "Panorama.html#r207",
+      "fps": 53
+    },
+    "flag": 0.29515087926756634,
+    "chair": [
+      -11.429879,
+      59.804972,
+      0.53
+    ],
+    "stool": {
+      "actualDepth": null,
+      "height": [
+        0.5849999785423279,
+        0.585,
+        1.2190678119659424
+      ],
+      "a": "room_104_seat_1338",
+      "hit": null,
+      "pos": [
+        -11.217,
+        59.068,
+        1.94
+      ],
+      "ml": 2,
+      "mass": 0.141,
+      "target": {
+        "basketball": 0,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "r104",
+      "link": "Panorama.html#r104",
+      "fps": 60
+    },
+    "sit": {
+      "actualDepth": 0.01600024104118347,
+      "height": [
+        0.3179999887943268,
+        0.585,
+        1.1829999685287476
+      ],
+      "a": "-",
+      "hit": 1338,
+      "pos": [
+        -11.486,
+        59.805,
+        1.447
+      ],
+      "seat": "room_104_seat_1338",
+      "ml": 2,
+      "mass": 0.141,
+      "target": {
+        "basketball": 0,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "r104",
+      "link": "Panorama.html#r104",
+      "fps": 60
+    },
+    "stand": {
+      "actualDepth": null,
+      "height": [
+        0.5849999785423279,
+        0.585,
+        1.2190678119659424
+      ],
+      "a": "-",
+      "hit": null,
+      "pos": [
+        -11.218,
+        59.067,
+        1.94
+      ],
+      "ml": 2,
+      "mass": 0.141,
+      "target": {
+        "basketball": 0,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "r104",
+      "link": "Panorama.html#r104",
+      "fps": 60
+    },
+    "ball": {
+      "actualDepth": null,
+      "height": [
+        0.5849999785423279,
+        0.585,
+        0.8770942687988281
+      ],
+      "a": "ball01",
+      "hit": null,
+      "pos": [
+        17.65,
+        11.49,
+        1.598
+      ],
+      "ml": 2,
+      "mass": 0.141,
+      "target": {
+        "basketball": 0,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "ball",
+      "link": "Panorama.html#basketball",
+      "fps": 60
+    },
+    "hand": {
+      "actualDepth": null,
+      "height": [
+        0.5849999785423279,
+        0.585,
+        0.877095639705658
+      ],
+      "a": "-",
+      "hit": null,
+      "held": "ball01",
+      "pos": [
+        17.65,
+        11.49,
+        1.598
+      ],
+      "ml": 2,
+      "mass": 0.141,
+      "target": {
+        "basketball": 0,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "ball",
+      "link": "Panorama.html#basketball",
+      "fps": 60
+    },
+    "ballscore": {
+      "actualDepth": null,
+      "height": [
+        0.5849999785423279,
+        0.585,
+        0.8770942091941833
+      ],
+      "a": "-",
+      "hit": null,
+      "pos": [
+        17.65,
+        11.49,
+        1.598
+      ],
+      "ml": 2,
+      "mass": 0.141,
+      "target": {
+        "basketball": 2,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "ball",
+      "link": "Panorama.html#basketball",
+      "fps": 57
+    },
+    "pitch": {
+      "actualDepth": null,
+      "height": [
+        0.5849999785423279,
+        0.585,
+        0.8770961761474609
+      ],
+      "a": "-",
+      "hit": null,
+      "pos": [
+        -27.36,
+        17.7,
+        1.598
+      ],
+      "ml": 2,
+      "mass": 0.141,
+      "target": {
+        "basketball": 2,
+        "football": 0,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "pitch",
+      "link": "Panorama.html#football",
+      "fps": 57
+    },
+    "pitchscore": {
+      "actualDepth": null,
+      "height": [
+        0.5849999785423279,
+        0.585,
+        0.8770961761474609
+      ],
+      "a": "-",
+      "hit": null,
+      "pos": [
+        -27.36,
+        17.7,
+        1.598
+      ],
+      "ml": 2,
+      "mass": 0.141,
+      "target": {
+        "basketball": 2,
+        "football": 1,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "pitch",
+      "link": "Panorama.html#football",
+      "fps": 60
+    },
+    "pong": {
+      "actualDepth": null,
+      "height": [
+        0.5849999785423279,
+        0.585,
+        0.8769732713699341
+      ],
+      "a": "-",
+      "hit": null,
+      "pos": [
+        33.56,
+        4.51,
+        1.598
+      ],
+      "ml": 2,
+      "mass": 0.141,
+      "target": {
+        "basketball": 2,
+        "football": 1,
+        "pingpong": 0,
+        "rally": 0
+      },
+      "place": "pong",
+      "link": "Panorama.html#pingpong",
+      "fps": 60
+    },
+    "pongscore": {
+      "actualDepth": null,
+      "height": [
+        0.5849999785423279,
+        0.585,
+        0.8770732879638672
+      ],
+      "a": "-",
+      "hit": null,
+      "pos": [
+        33.56,
+        4.51,
+        1.598
+      ],
+      "ml": 2,
+      "mass": 0.141,
+      "target": {
+        "basketball": 2,
+        "football": 1,
+        "pingpong": 1,
+        "rally": 1
+      },
+      "place": "pong",
+      "link": "Panorama.html#pingpong",
+      "fps": 60
+    },
+    "air": [
+      {
+        "id": "storm",
+        "name": "雷雨",
+        "light": "storm",
+        "force": 12,
+        "dir": 167,
+        "temp": 0.5,
+        "precip": 55,
+        "haze": 0.59,
+        "rainMm": 5.2,
+        "snowMm": 0,
+        "rh": 95,
+        "speed": 30,
+        "gust": true,
+        "flash": true,
+        "manual": true,
+        "keep": false,
+        "trace": false,
+        "calendar": false,
+        "dayNumber": 172,
+        "minute": 991,
+        "cloudCover": 0.03,
+        "relight": 1,
+        "kelvin": 5500
+      },
+      39.07828386478971,
+      26.715600000000087,
+      "这里 南风 17.2 m/s　旗面 29.2 m/s\n上游 39.1 m/s　地表已过 26 秒\n此处水深 6.25 mm　积雪 1.6 mm"
+    ],
+    "size": 9470317
+  }
+}

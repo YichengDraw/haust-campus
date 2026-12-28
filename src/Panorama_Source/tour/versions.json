@@ -1,0 +1,274 @@
+[
+ {
+  "id": "gate_evening",
+  "label": "校门",
+  "title": "校名牌前",
+  "p": [
+   0.11,
+   -7.27,
+   1.59
+  ],
+  "yaw": -0.28,
+  "pitch": 0.57,
+  "ev": 0.84,
+  "sky": "evening",
+  "floor": 0,
+  "room": "",
+  "fov": 72,
+  "focus": "白底竖牌在右，进门便是两排垂柳。",
+  "source": "gate",
+  "tier": 2,
+  "links": [
+   {
+    "id": "path",
+    "label": "柳荫道",
+    "yaw": -1.7,
+    "pitch": -12
+   }
+  ],
+  "campus": "gate",
+  "alt": []
+ },
+ {
+  "id": "willow_morning",
+  "label": "树下",
+  "title": "球场之间",
+  "p": [
+   0.16,
+   23.74,
+   1.57
+  ],
+  "yaw": -0.02,
+  "pitch": 3.09,
+  "ev": 0.76,
+  "sky": "morning",
+  "floor": 0,
+  "room": "",
+  "fov": 84,
+  "focus": "站在绿化带的开口，左右分别通向两片球场。",
+  "source": "gate",
+  "tier": 2,
+  "links": [
+   {
+    "id": "path",
+    "label": "柳荫道",
+    "yaw": -178.19,
+    "pitch": -11
+   },
+   {
+    "id": "yard",
+    "label": "教学楼前",
+    "yaw": -5.63,
+    "pitch": -13
+   },
+   {
+    "id": "football",
+    "label": "足球场",
+    "yaw": -102.73,
+    "pitch": -11
+   },
+   {
+    "id": "basketball",
+    "label": "篮球场",
+    "yaw": 129.93,
+    "pitch": -13
+   }
+  ],
+  "campus": "willow",
+  "alt": []
+ },
+ {
+  "id": "yard_overcast",
+  "label": "教学楼前",
+  "title": "前庭",
+  "p": [
+   -5.41,
+   36.15,
+   1.58
+  ],
+  "yaw": 19.25,
+  "pitch": 11.26,
+  "ev": 0.22,
+  "sky": "overcast",
+  "floor": 0,
+  "room": "",
+  "fov": 84,
+  "focus": "两侧浅黄色面砖围着中间的白色外廊。",
+  "source": "school",
+  "tier": 2,
+  "links": [
+   {
+    "id": "willow",
+    "label": "树下",
+    "yaw": 155.83,
+    "pitch": -14
+   },
+   {
+    "id": "flag",
+    "label": "升旗台",
+    "yaw": 49.91,
+    "pitch": -15
+   },
+   {
+    "id": "flowers",
+    "label": "花坛",
+    "yaw": 1.72,
+    "pitch": -12
+   },
+   {
+    "id": "sideline",
+    "label": "西翼楼前",
+    "yaw": -84.42,
+    "pitch": -12
+   },
+   {
+    "id": "court",
+    "label": "东翼楼前",
+    "yaw": 96.38,
+    "pitch": -12
+   },
+   {
+    "id": "sky",
+    "label": "俯瞰校园",
+    "yaw": 17.8,
+    "pitch": 28
+   }
+  ],
+  "campus": "court",
+  "alt": []
+ },
+ {
+  "id": "goal_sunset",
+  "label": "球门前",
+  "title": "西侧端线",
+  "p": [
+   -40.14,
+   18.38,
+   1.466
+  ],
+  "yaw": 92.67,
+  "pitch": 0.47,
+  "ev": 0.46,
+  "sky": "sunset",
+  "floor": 0,
+  "room": "",
+  "fov": 84,
+  "focus": "顺着球场长边，望向围网和柳树。",
+  "source": "sport",
+  "tier": 1,
+  "links": [
+   {
+    "id": "football",
+    "label": "足球场",
+    "yaw": 93.13,
+    "pitch": -15
+   },
+   {
+    "id": "store",
+    "label": "体育器材室",
+    "yaw": -13.32,
+    "pitch": -0.6
+   }
+  ],
+  "campus": "pitch",
+  "alt": []
+ },
+ {
+  "id": "sky_evening",
+  "label": "校园上空",
+  "title": "俯瞰西苑",
+  "p": [
+   -6.45,
+   6.9,
+   37.12
+  ],
+  "yaw": 6.19,
+  "pitch": -48.65,
+  "ev": 0.04,
+  "sky": "evening",
+  "floor": 0,
+  "room": "",
+  "fov": 92,
+  "focus": "从上空看球场、小路和围合成凹形的教学楼。",
+  "source": "sky",
+  "tier": 2,
+  "links": [
+   {
+    "id": "yard",
+    "label": "教学楼前",
+    "yaw": 2.04,
+    "pitch": -50.53
+   },
+   {
+    "id": "gate",
+    "label": "校门",
+    "yaw": 155.16,
+    "pitch": -66.28
+   },
+   {
+    "id": "football",
+    "label": "足球场",
+    "yaw": -62.14,
+    "pitch": -57.07
+   },
+   {
+    "id": "basketball",
+    "label": "篮球场",
+    "yaw": 85.02,
+    "pitch": -55.62
+   },
+   {
+    "id": "hall",
+    "label": "中央外廊",
+    "yaw": 9.18,
+    "pitch": -32.06
+   }
+  ],
+  "campus": "court",
+  "alt": []
+ },
+ {
+  "id": "r204_evening",
+  "label": "五年级一班",
+  "title": "国学课堂",
+  "p": [
+   -10.6425,
+   63.2675,
+   5.55
+  ],
+  "yaw": 99.96,
+  "pitch": -3.5,
+  "ev": 1.23,
+  "sky": "evening",
+  "floor": 2,
+  "room": "204",
+  "fov": 80,
+  "focus": "从后排看讲台和投影幕上的孔子专题。",
+  "source": "lesson",
+  "tier": 2,
+  "links": [
+   {
+    "id": "h2cw",
+    "label": "后门 · 走廊",
+    "yaw": -169.7,
+    "pitch": -3.9,
+    "door": "204-1"
+   },
+   {
+    "id": "h2cw",
+    "label": "前门 · 走廊",
+    "yaw": 133.05,
+    "pitch": -2.71,
+    "door": "204-2"
+   },
+   {
+    "id": "r204b",
+    "label": "七巧板桌旁",
+    "yaw": 77.61,
+    "pitch": -18
+   }
+  ],
+  "campus": "r204",
+  "alt": []
+ }
+]

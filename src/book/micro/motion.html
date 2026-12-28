@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>水流慢镜 · 柳荫深处</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f3ec"><link rel="icon" href="data:,">
+<style>
+:root{--ink:#13372f;--low:#476660;--line:#cad2c7;--serif:"Songti SC","Noto Serif CJK SC",serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#f4f3ec;font:16px/1.7 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+main{width:min(1240px,90%);margin:auto}
+a,button{font:inherit;color:inherit;text-decoration:none;cursor:pointer}
+button{border:0;background:transparent;padding:0}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d78d20;outline-offset:3px}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+nav,header,footer,#tabs,.row,.btns,#player,#metrics header{display:flex;justify-content:space-between;align-items:center;gap:16px}
+nav,footer{border-bottom:1px solid var(--line);height:72px;font-size:14px}
+nav a:first-child,footer a:first-child{font:600 19px/1.3 var(--serif);letter-spacing:.09em}
+h1,h2,p{margin:0}
+header.top{align-items:flex-end;margin:39px 0 26px}
+h1{font:600 clamp(36px,5.4vw,68px)/1.14 var(--serif);letter-spacing:.07em}
+.top p{color:var(--low);max-width:480px;font-size:15px}
+.row{margin:0 0 15px;font-size:14px}
+#tabs{gap:7px}
+#tabs button{border:1px solid #b6c5b9;border-radius:24px;font-size:15px;padding:6px 17px}
+#tabs [aria-pressed=true],#toggle{background:var(--ink);color:#fff;border-color:var(--ink)}
+#surface{position:relative;width:100%;aspect-ratio:2;overflow:hidden;background:#102c27;border-radius:5px;isolation:isolate;user-select:none;--pos:36%}
+canvas{width:100%;height:100%;display:block}
+#shift{opacity:0;appearance:none;position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:ew-resize;touch-action:pan-y}
+#shift::-webkit-slider-thumb{appearance:none;width:2px;height:45px}
+#surface:focus-within{outline:3px solid var(--ink);outline-offset:4px}
+#line{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:white;transform:translateX(-50%);pointer-events:none}
+#line b{background:#f7faf4;border-radius:50%;display:grid;place-items:center;position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);width:42px;height:42px;font-size:23px;box-shadow:0 0 22px #1237;font-weight:400}
+.mark{position:absolute;top:19px;font-size:14px;pointer-events:none;background:#0a241dda;padding:5px 14px;border-radius:22px;color:white;backdrop-filter:blur(12px)}
+.mark.left{left:19px}.mark.right{right:19px}
+#spinner{position:absolute;inset:0;display:grid;place-items:center;background:#102c27;color:#dbe5d2}
+#spinner[hidden]{display:none}
+video{position:absolute;width:1px;height:1px;opacity:.01;pointer-events:none;left:0;bottom:0}
+#player{padding:18px 0 24px;gap:19px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.btns{gap:9px}
+.btns button{border-radius:22px;border:1px solid #9cb3a3;width:37px;height:37px;display:grid;place-items:center}
+.btns svg{width:15px;height:15px;fill:currentColor}
+#toggle{width:auto;min-width:80px;padding:0 14px;font-size:14px}
+#time{min-width:150px;flex:1;margin:0;cursor:pointer;accent-color:#244e41}
+#counter{min-width:144px;font:500 14px/1.3 -apple-system,Arial,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:center}
+select{appearance:auto;color:var(--ink);font:inherit;font-size:14px;padding:6px 4px;border:1px solid var(--line);border-radius:5px;background:#f8f8f3}
+#notes{display:grid;grid-template-columns:1fr 1.12fr;gap:7%;padding:34px 0}
+h2{font:600 28px/1.4 var(--serif);letter-spacing:.03em;margin-bottom:14px}
+#notes p{font-size:15px;margin:0 0 13px;color:var(--low)}
+#notes small{color:var(--low);font-size:13px}
+#metrics header{padding:0 0 5px;font-size:14px}
+#metrics header b{font-weight:550;color:#587261}
+table{width:100%;font-size:14px;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}
+th,td{padding:6px 0;border-bottom:1px solid var(--line)}
+th:first-child{text-align:left}
+th{font-weight:500}
+thead th{border-bottom:1px solid #89a393}
+td:last-child{font-weight:600}
+#metrics a{font-size:13px;text-decoration:underline;text-underline-offset:4px;display:inline-block;margin-top:10px}
+footer{border-top:1px solid var(--line);border-bottom:0;margin-bottom:20px}
+@media(max-width:910px){
+ header.top{display:block}h1{margin:0 0 12px}.top p{max-width:none}
+ #notes{grid-template-columns:1fr;gap:17px;padding:25px 0}#metrics{order:-1}
+ #time{order:-1;flex:0 0 100%;width:100%}#player{gap:13px 8px}
+}
+@media(max-width:610px){
+ main{width:91%}nav{height:59px;font-size:13px}nav a:first-child,footer a:first-child{font-size:16px}
+ header.top{margin:22px 0 16px}.top p{font-size:14px;line-height:1.6}
+ #tabs button{padding:5px 11px;font-size:13px}.row{align-items:center;gap:8px;font-size:12px;margin-bottom:10px;flex-wrap:wrap}
+ .mark{font-size:11px;top:9px;padding:3px 8px}.mark.left{left:10px}.mark.right{right:10px}
+ #line b{width:31px;height:31px;font-size:18px}
+ #surface{margin-left:calc(50% - 50vw);width:100vw;border-radius:0}
+ #player{padding:12px 0 16px;gap:9px 5px}
+ .btns{gap:6px}.btns button{width:32px;height:32px}#toggle{min-width:56px;padding:0 8px;font-size:13px}
+ #counter{font-size:12px;min-width:0}select{font-size:13px;padding:5px 2px}
+ #notes p{font-size:14px}h2{font-size:25px}table,#metrics header{font-size:13px}
+}
+@media(max-width:390px){#counter{font-size:11px}#counter span{display:none}#notes{gap:22px}.row{justify-content:space-between}#tabs{gap:4px}#tabs button{padding:4px 7px;font-size:12px}}
+</style></head><body><main>
+<nav><a href="打开校园.html">←　柳荫深处</a><a href="使用与制作说明.html#phys">水与风的模拟 ↗</a></nav>
+<header class="top"><h1>水流慢镜</h1><p>拖动白线，在同一瞬间比较两种精度。点播放看慢动作，暂停后用左右方向键逐帧看水柱和飞滴。</p></header>
+<div class="row"><div id="tabs" aria-label="选择水槽"></div><a id="go" href="Campus.html#wash">操作水嘴 ↗</a></div>
+<div id="surface">
+<video muted playsinline loop preload="auto" aria-hidden="true" id="movie"></video>
+<canvas id="image" width="1920" height="960" aria-label="两种水流分辨率的同期画面对照"></canvas>
+<div class="mark left">2.5 毫米</div><div class="mark right">1.4 毫米</div>
+<div id="line"><b>↔</b></div>
+<input type="range" min="0" max="1000" value="360" id="shift" aria-label="移动分界线">
+<div id="spinner">正在打开水流镜头</div>
+</div>
+<div id="player">
+<div class="btns"><button id="toggle">播放</button><button id="prev" aria-label="上一帧" title="上一帧"><svg viewBox="0 0 16 16"><path d="M2 2h2v12H2zM14 2L5 8l9 6z"/></svg></button><button id="next" aria-label="下一帧" title="下一帧"><svg viewBox="0 0 16 16"><path d="M12 2h2v12h-2zM2 2l9 6-9 6z"/></svg></button></div>
+<input type="range" min="0" max="83" step="1" value="42" id="time" aria-label="选择帧">
+<div id="counter"></div>
+<select id="speed" aria-label="播放速度"><option value=".25">¼ 倍速</option><option value=".5">½ 倍速</option><option value="1">原速</option></select></div>
+<div id="notes">
+<section><h2 id="name"></h2><p id="text"></p><p>左右两侧共用镜位、流量和 18 °C 水温。左侧网格间距为 2.5 毫米，每秒计算 552 步。右侧间距为 1.4 毫米，每秒计算 1,056 步。两版的水面重建和渲染采样也有差异。</p>
+<small>表中统计了每帧水柱、飞滴与水膜所含的粒子。入水量等于场内、排出和逸出三项之和。因显示时分别四舍五入，末位可能相差 0.01 毫升。校内水压、实际流量和排水速度有待现场测量。</small></section>
+<section id="metrics"><header><b>当前帧</b><span id="flow"></span></header>
+<table><thead><tr><th scope="col">模拟量</th><th scope="col">2.5 毫米</th><th scope="col">1.4 毫米</th></tr></thead><tbody id="numbers"></tbody></table>
+<a id="csv" download>保存逐帧水量表 ↓</a></section>
+</div>
+<footer><a href="打开校园.html">←　返回校园</a><a href="使用与制作说明.html#film">影像制作 ↗</a></footer>
+</main>
+<script>
+const data=%%DATA%%
+const el=id=>document.getElementById(id),mov=el('movie'),c=el('image').getContext('2d',{alpha:false}),seek=el('time'),handle=el('shift')
+const webmOnly=!mov.canPlayType('video/mp4; codecs="avc1.640029"')&&!!mov.canPlayType('video/webm; codecs="av01.0.08M.08"')
+let group=0,pos=42,ready=false,bar=.36
+const names=['场内粒子数','累计入水（毫升）','场内水量（毫升）','累计排出（毫升）','累计逸出（毫升）']
+el('numbers').innerHTML=names.map((t,i)=>'<tr><th scope="row">'+t+'</th><td></td><td></td></tr>').join('')
+const rows=el('numbers').querySelectorAll('tr')
+function stats(j){
+ pos=Math.min(83,Math.max(0,j));seek.value=pos
+ const table=data[group].series
+ for(let k=0;k<5;k++)for(let i=0;i<2;i++){
+  const n=table[i?'14':'25'][pos][k]
+  rows[k].children[i+1].textContent=k===0?n.toLocaleString('en-US'):n.toFixed(2)
+ }
+ el('counter').innerHTML=String(pos+1).padStart(2,'0')+' / 84<span>　'+((pos+1)/24).toFixed(3)+' 秒</span>'
+}
+function draw(t){
+ if(!ready||mov.readyState<2)return
+ const w=Math.round(1920*bar)
+ if(w>0)c.drawImage(mov,0,0,w,960,0,0,w,960)
+ if(w<1920)c.drawImage(mov,w,960,1920-w,960,w,0,1920-w,960)
+ if(t!==undefined)stats(Math.floor(t*24+.02))
+ el('spinner').hidden=true
+}
+function tick(t,m){
+ if(!mov.seeking&&!mov.paused)draw(m.mediaTime)
+ mov.requestVideoFrameCallback(tick)
+}
+if(mov.requestVideoFrameCallback)mov.requestVideoFrameCallback(tick)
+else {function update(){if(!mov.seeking&&!mov.paused)draw(mov.currentTime);requestAnimationFrame(update)}update()}
+function go(n){
+ mov.pause();n=Math.min(83,Math.max(0,n));stats(n)
+ if(mov.readyState>=1)mov.currentTime=(n+.1)/24
+}
+mov.onloadedmetadata=()=>{mov.playbackRate=+el('speed').value;mov.currentTime=(pos+.1)/24}
+mov.onseeked=()=>{ready=true;draw(mov.currentTime)}
+mov.onloadeddata=()=>{if(!mov.seeking){ready=true;draw(mov.currentTime)}}
+mov.onerror=()=>{el('spinner').textContent='请用支持 H.264 的浏览器打开'}
+mov.onplay=()=>el('toggle').textContent='暂停'
+mov.onpause=()=>{el('toggle').textContent='播放';if(!mov.seeking)draw(mov.currentTime)}
+function choose(index){
+ const info=data[index];mov.pause();group=index;ready=false;el('spinner').hidden=false
+ el('go').href=info.link
+ el('name').textContent=info.code+'　'+info.title
+ el('text').textContent=info.description
+ el('csv').href='制作工程/'+info.file
+ el('flow').textContent=info.flow+' 升 / 分钟　·　18 °C'
+ for(let [i,b] of [...el('tabs').children].entries())b.setAttribute('aria-pressed',i===index)
+ stats(pos);mov.src=webmOnly?'制作工程/兼容播放/'+(group===0?'art':'lab')+'.webm':info.movie;mov.load()
+}
+data.forEach((r,i)=>{const b=document.createElement('button');b.innerText=r.title;b.onclick=()=>{if(i!==group)choose(i)};el('tabs').append(b)})
+handle.oninput=()=>{bar=handle.value/1000;document.querySelector('.mark.left').hidden=bar*el('surface').clientWidth<100;document.querySelector('.mark.right').hidden=(1-bar)*el('surface').clientWidth<100;el('surface').style.setProperty('--pos',bar*100+'%');draw()}
+el('prev').onclick=()=>go(pos-1);el('next').onclick=()=>go(pos+1)
+el('toggle').onclick=()=>{if(mov.paused){if(pos>=83)mov.currentTime=0;mov.play().catch(()=>{})}else mov.pause()}
+el('speed').onchange=e=>{mov.playbackRate=+e.target.value}
+seek.oninput=()=>go(+seek.value)
+document.onkeydown=e=>{
+ if(e.target.matches('input,select')||e.ctrlKey||e.shiftKey||e.altKey||e.metaKey)return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(pos+(e.key==='ArrowLeft'?-1:1))}
+ if(e.key===' '&&!e.target.matches('button,a')){e.preventDefault();el('toggle').click()}
+}
+document.onvisibilitychange=()=>{if(document.hidden)mov.pause()}
+window.onpagehide=()=>mov.pause()
+choose(location.hash==='#lab'&&data.length>1?1:0)
+</script></body></html>

@@ -1,0 +1,50 @@
+[
+  {
+    "angle": 230.625,
+    "raw_direction_ids": [
+      40,
+      44
+    ],
+    "metric": "velocity vector RMS / reference speed",
+    "active": 71190,
+    "total": 0.29714,
+    "low": 0.120626,
+    "ground_sample_heights_m": [
+      0.625,
+      1.875,
+      3.125
+    ]
+  },
+  {
+    "angle": 236.25,
+    "raw_direction_ids": [
+      40,
+      44
+    ],
+    "metric": "velocity vector RMS / reference speed",
+    "active": 71244,
+    "total": 0.444387,
+    "low": 0.229484,
+    "ground_sample_heights_m": [
+      0.625,
+      1.875,
+      3.125
+    ]
+  },
+  {
+    "angle": 241.875,
+    "raw_direction_ids": [
+      40,
+      44
+    ],
+    "metric": "velocity vector RMS / reference speed",
+    "active": 71231,
+    "total": 0.428529,
+    "low": 0.302244,
+    "ground_sample_heights_m": [
+      0.625,
+      1.875,
+      3.125
+    ]
+  }
+]

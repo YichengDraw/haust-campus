@@ -1,0 +1,33 @@
+{
+  "input_i": -19.99,
+  "input_tp": -8.61,
+  "input_lra": 3.4,
+  "fps": 24,
+  "frames": 252,
+  "seconds": 10.5,
+  "samplerate": 48000,
+  "samples": 504000,
+  "channels": 2,
+  "frame_ranges_inclusive": [
+    [
+      "gate",
+      25,
+      96
+    ],
+    [
+      "willow",
+      97,
+      204
+    ],
+    [
+      "impact",
+      205,
+      276
+    ]
+  ],
+  "source": "tmp/cinema/weather/sequence/%06d.jpg",
+  "final_transition": [
+    9.54,
+    10.48
+  ]
+}

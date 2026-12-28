@@ -1,0 +1,128 @@
+[
+ {
+  "id": "gate_evening",
+  "p": [
+   0.11,
+   -7.27,
+   1.59
+  ],
+  "look": [
+   0.11,
+   -6.27,
+   1.59
+  ],
+  "aspect": 2,
+  "lens": 21,
+  "ev": 0.84,
+  "sky": "evening",
+  "pano": true,
+  "pixels": 8192,
+  "samples": 64,
+  "threshold": 0.02
+ },
+ {
+  "id": "willow_morning",
+  "p": [
+   0.16,
+   23.74,
+   1.57
+  ],
+  "look": [
+   0.16,
+   24.74,
+   1.57
+  ],
+  "aspect": 2,
+  "lens": 21,
+  "ev": 0.76,
+  "sky": "morning",
+  "pano": true,
+  "pixels": 8192,
+  "samples": 64,
+  "threshold": 0.02
+ },
+ {
+  "id": "yard_overcast",
+  "p": [
+   -5.41,
+   36.15,
+   1.58
+  ],
+  "look": [
+   -5.41,
+   37.15,
+   1.58
+  ],
+  "aspect": 2,
+  "lens": 21,
+  "ev": 0.22,
+  "sky": "overcast",
+  "pano": true,
+  "pixels": 8192,
+  "samples": 64,
+  "threshold": 0.02
+ },
+ {
+  "id": "goal_sunset",
+  "p": [
+   -40.14,
+   18.38,
+   1.466
+  ],
+  "look": [
+   -40.14,
+   19.38,
+   1.466
+  ],
+  "aspect": 2,
+  "lens": 21,
+  "ev": 0.46,
+  "sky": "sunset",
+  "pano": true,
+  "pixels": 8192,
+  "samples": 64,
+  "threshold": 0.02
+ },
+ {
+  "id": "sky_evening",
+  "p": [
+   -6.45,
+   6.9,
+   37.12
+  ],
+  "look": [
+   -6.45,
+   7.9,
+   37.12
+  ],
+  "aspect": 2,
+  "lens": 21,
+  "ev": 0.04,
+  "sky": "evening",
+  "pano": true,
+  "pixels": 8192,
+  "samples": 64,
+  "threshold": 0.02
+ },
+ {
+  "id": "r204_evening",
+  "p": [
+   -10.6425,
+   63.2675,
+   5.55
+  ],
+  "look": [
+   -10.6425,
+   64.2675,
+   5.55
+  ],
+  "aspect": 2,
+  "lens": 21,
+  "ev": 1.23,
+  "sky": "evening",
+  "pano": true,
+  "pixels": 8192,
+  "samples": 64,
+  "threshold": 0.02
+ }
+]

@@ -1,0 +1,185 @@
+{
+  "file": "campus_bed_48k.wav",
+  "seconds": 170.5,
+  "rate": 48000,
+  "format": "pcm_s24le",
+  "channels": 2,
+  "frames": 8184000,
+  "pre": {
+    "LUFS": -36.4,
+    "LRA_LU": 13.8,
+    "dBTP": -18.5
+  },
+  "static_gain_db": 4.4,
+  "master": {
+    "LUFS": -32.0,
+    "LRA_LU": 13.8,
+    "dBTP": -14.1
+  },
+  "rms_dbfs": -34.64,
+  "sample_peak_dbfs": -14.1,
+  "LR": 0.53,
+  "dc_dbfs": -144.58,
+  "sections": [
+    {
+      "start": 0,
+      "end": 18,
+      "rms_dbfs": -31.09,
+      "sample_peak_dbfs": -14.97,
+      "LR": 0.563
+    },
+    {
+      "start": 18,
+      "end": 24,
+      "rms_dbfs": -28.93,
+      "sample_peak_dbfs": -14.1,
+      "LR": 0.47
+    },
+    {
+      "start": 24,
+      "end": 33,
+      "rms_dbfs": -30.8,
+      "sample_peak_dbfs": -16.68,
+      "LR": 0.417
+    },
+    {
+      "start": 33,
+      "end": 36.25,
+      "rms_dbfs": -41.7,
+      "sample_peak_dbfs": -26.5,
+      "LR": 0.68
+    },
+    {
+      "start": 36.25,
+      "end": 60.5,
+      "rms_dbfs": -33.04,
+      "sample_peak_dbfs": -18.2,
+      "LR": 0.556
+    },
+    {
+      "start": 60.5,
+      "end": 70.25,
+      "rms_dbfs": -36.11,
+      "sample_peak_dbfs": -22.79,
+      "LR": 0.527
+    },
+    {
+      "start": 70.25,
+      "end": 87,
+      "rms_dbfs": -37.01,
+      "sample_peak_dbfs": -22.18,
+      "LR": 0.551
+    },
+    {
+      "start": 87,
+      "end": 90.75,
+      "rms_dbfs": -45.6,
+      "sample_peak_dbfs": -30.71,
+      "LR": 0.638
+    },
+    {
+      "start": 90.75,
+      "end": 118.25,
+      "rms_dbfs": -39.07,
+      "sample_peak_dbfs": -23.93,
+      "LR": 0.577
+    },
+    {
+      "start": 118.25,
+      "end": 136.25,
+      "rms_dbfs": -43.52,
+      "sample_peak_dbfs": -26.46,
+      "LR": 0.594
+    },
+    {
+      "start": 136.25,
+      "end": 146.75,
+      "rms_dbfs": -43.15,
+      "sample_peak_dbfs": -27.93,
+      "LR": 0.595
+    },
+    {
+      "start": 146.75,
+      "end": 158.75,
+      "rms_dbfs": -40.79,
+      "sample_peak_dbfs": -24.14,
+      "LR": 0.502
+    },
+    {
+      "start": 158.75,
+      "end": 170.5,
+      "rms_dbfs": -33.2,
+      "sample_peak_dbfs": -19.3,
+      "LR": 0.565
+    }
+  ],
+  "qa_only": {
+    "windows": [
+      [
+        2,
+        4.2
+      ],
+      [
+        12.9,
+        16.3
+      ],
+      [
+        18.1,
+        23.65
+      ],
+      [
+        26.47,
+        32.0
+      ],
+      [
+        36.36,
+        38.9
+      ],
+      [
+        54,
+        55.8
+      ],
+      [
+        70.3,
+        71.8
+      ],
+      [
+        75.42,
+        77.0
+      ],
+      [
+        79.3,
+        80.7
+      ],
+      [
+        88,
+        89.1
+      ],
+      [
+        104.1,
+        105.4
+      ],
+      [
+        116.05,
+        117
+      ],
+      [
+        138,
+        139
+      ],
+      [
+        155.7,
+        156.9
+      ],
+      [
+        160.6,
+        162.5
+      ],
+      [
+        165.9,
+        169.7
+      ]
+    ],
+    "boost_db": 13.12
+  }
+}

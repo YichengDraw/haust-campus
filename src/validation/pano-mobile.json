@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "key": "启用正确的绘制模式",
+      "passed": true,
+      "note": {
+        "name": "五年级一班 · 西苑附小全景漫游",
+        "count": 70,
+        "renderer": "webgl2",
+        "ext": true
+      }
+    },
+    {
+      "key": "首屏加载",
+      "passed": true,
+      "note": 4543
+    },
+    {
+      "key": "直接定位",
+      "passed": true,
+      "note": "#r204"
+    },
+    {
+      "key": "按名称筛选",
+      "passed": true,
+      "note": 2
+    },
+    {
+      "key": "显示证据链接",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "key": "地点跳转",
+      "passed": true,
+      "note": "前往花坛"
+    },
+    {
+      "key": "日照切换和角度保持",
+      "passed": true,
+      "note": 6
+    },
+    {
+      "key": "触摸拖动",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "key": "按钮留在窗口内",
+      "passed": true,
+      "note": []
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "frames": [],
+  "rss": [
+    [
+      "first",
+      510
+    ],
+    [
+      "last",
+      529
+    ]
+  ],
+  "edges": [],
+  "ms": 30051
+}
