@@ -15,7 +15,7 @@ def conform(rows,folder,proof=False):
  total,dur=lengths(rows)
  folder.mkdir(parents=True,exist_ok=True)
  m=folder/'chapters.ffmeta'
- txt=[';FFMETADATA1','title=柳荫深处','album=河南科技大学附属小学','artist=洛阳 · 三维校园影像','comment=取材于公开影像，部分空间按照片推演。']
+ txt=[';FFMETADATA1','title=河南科技大学附属小学','album=河南科技大学附属小学','artist=洛阳 · 三维校园影像','comment=取材于公开影像，部分空间按照片推演。']
  for (start,c),(stop,_) in zip(chapters,chapters[1:]+[(dur,'')]):
   if start>=dur:break
   txt+=['[CHAPTER]','TIMEBASE=1/24000',f'START={int(start*24000)}',f'END={int(min(dur,stop)*24000)}','title='+c]

@@ -51,17 +51,13 @@ def titles(id):
  latin='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
  if id=='approach':
   def alpha(start,opacity):return f'{opacity}*min(clip((t-{start})/1.34,0,1),clip((7.54-t)/1.22,0,1))'
-  dark=serif.replace('Regular','Bold')
-  for j,word in enumerate('柳荫深处'):
-   v.append(textline(word,brush,236,str(1920+(j-2)*271+15),'786-8*clip(t/7.5,0,1)',alpha(.37+j*.135,1),'fffdf5',4))
-  v.append(textline('洛 阳    ·    河 南 科 技 大 学 附 属 小 学',dark,49,centre,'1100-8*clip(t/7.5,0,1)',alpha(1.15,.98),'fffae8',2))
-  v.append(textline('B E N E A T H     T H E     W I L L O W S',latin,29,centre,'700-8*clip(t/7.5,0,1)',alpha(1.32,.94),'fff7d6',1))
+  v.append(textline('河南科技大学附属小学',brush,188,centre,'814-8*clip(t/7.5,0,1)',alpha(.37,1),'fffdf5',4))
+  v.append(textline('洛 阳    ·    西 苑',serif,58,centre,'1092-8*clip(t/7.5,0,1)',alpha(1.15,.98),'fffae8',2))
  if id=='return':
   v+=['fade=t=out:st=2.95:d=3.06:color=0x070e0c']
   a='min(clip((t-3.45)/1.15,0,1),clip((6.96-t)/.80,0,1))'
-  v.append(textline('柳 荫 深 处',brush,119,centre,790,a,'fff5df',1))
-  v.append(textline('河南科技大学附属小学   ·   三维复原影像',serif,46,centre,988,a,'f0ecd9',1))
-  v.append(textline('取材于公开影像，部分空间按照片推演',serif,34,centre,1087,a,'c4cebf',1))
+  v.append(textline('河南科技大学附属小学',brush,138,centre,820,a,'fff5df',2))
+  v.append(textline('洛 阳    ·    西 苑',serif,52,centre,1040,a,'f0ecd9',1))
  return v
 def filters(r):
  s=r['src']

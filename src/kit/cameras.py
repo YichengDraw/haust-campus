@@ -90,7 +90,7 @@ def make():
  sc2=bpy.data.scenes.new('02　影片剪辑');base(sc2)
  sc2.view_settings.view_transform='Standard';sc2.render.use_sequencer=True
  edit=sc2.sequence_editor_create()
- film=folder.parent/'柳荫深处·4K.mp4'
+ film=folder.parent/'河南科技大学附属小学·4K.mp4'
  snd=folder/'原声/电影混音.wav'
  assert film.is_file() and snd.is_file()
  for n,(title,start,seq) in enumerate(roster()):
@@ -109,7 +109,7 @@ def make():
  sc2['使用方法']='切换到视频序列编辑器可调整剪辑。第 2 轨为同一部 4K 影片分切出的 33 段，第 1 轨为独立混音。'
  for d in bpy.data.libraries:d.filepath='//Campus.blend'
  t=bpy.data.texts.new('先读我')
- t.write('柳荫深处  /  24 帧每秒  /  4092 帧\n\n场景 01 可沿时间标记逐镜修改摄影机。校园本体链接同级 Campus.blend，请在原文件中改建筑和家具。此处保留基础光线。开门、幕布和水面等动态效果见场景 02 的影片。场景 02 在视频序列编辑器内提供 33 段可重排的画面与电影混音。请保留相对路径。\n')
+ t.write('河南科技大学附属小学  /  24 帧每秒  /  4092 帧\n\n场景 01 可沿时间标记逐镜修改摄影机。校园本体链接同级 Campus.blend，请在原文件中改建筑和家具。此处保留基础光线。开门、幕布和水面等动态效果见场景 02 的影片。场景 02 在视频序列编辑器内提供 33 段可重排的画面与电影混音。请保留相对路径。\n')
  bpy.ops.wm.save_as_mainfile(filepath=str(location),relative_remap=False,compress=True)
  print('saved',len(sc.objects),len(sc.timeline_markers),len(edit.strips))
 def audit():

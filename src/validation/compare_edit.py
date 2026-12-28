@@ -1,7 +1,7 @@
 import cv2,numpy as np,sys
 from pathlib import Path
 p=Path('render/vse')
-cap=cv2.VideoCapture('previewsite/柳荫深处·4K.mp4')
+cap=cv2.VideoCapture('previewsite/河南科技大学附属小学·4K.mp4')
 proof=[]
 for f in sorted(p.glob('*.png')):
  t=int(f.stem)

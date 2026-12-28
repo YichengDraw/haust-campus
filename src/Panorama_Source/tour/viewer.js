@@ -137,7 +137,7 @@ function updateText(n){
   $('light').setAttribute('aria-label',$('light').title);
  }
  $('campus').hidden=!game;
- document.title=n.label+' · 西苑附小全景漫游';
+ document.title=n.label+' · 河南科技大学附属小学 · 全景漫游';
 }
 function nextLight(){
  const alts=[item,...(item.alt||[])];

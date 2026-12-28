@@ -1,8 +1,8 @@
-# 柳荫深处
+# 河南科技大学附属小学
 
 [在线试玩](https://yichengdraw.github.io/haust-campus/) · [进入三维校园](https://yichengdraw.github.io/haust-campus/Campus.html?v=look3) · [全景漫游](https://yichengdraw.github.io/haust-campus/Panorama.html) · [制作素材](https://github.com/YichengDraw/haust-campus/releases/tag/v1.0.0)
 
-走进洛阳科大附小西苑校区，沿柳荫道穿过操场，看看教室里的晨光。
+洛阳 · 西苑校区
 
 ![柳荫道](docs/影集/02-柳荫道.jpg)
 
@@ -23,7 +23,7 @@ npm run build
 cp dist/Campus.html ../docs/
 ```
 
-[工程指南](src/README.md)介绍场景生成、光照、风场和影片制作。[全景源码](src/Panorama_Source/)保留离线版打包流程。网页版将全景拆成单独的 WebP 文件。Release 中 scene.zip 为场景生成数据，Campus.blend 为可编辑模型，film-4k.mp4 为高分辨率成片。工程指南里的中文文件名对应下载项标签。
+[工程指南](src/README.md)介绍场景生成、光照、风场和影片制作。[全景源码](src/Panorama_Source/)保留离线版打包流程。网页版将全景拆成单独的 WebP 文件。Release 中 scene.zip 为场景生成数据，Campus.blend 为可编辑模型，campus-4k.mp4 为高分辨率成片。工程指南里的中文文件名对应下载项标签。
 
 ## 许可
 

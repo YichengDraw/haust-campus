@@ -19,7 +19,7 @@ if preview:
   if not b.exists() or b.stat().st_mtime!=a.stat().st_mtime or a.stat().st_size!=b.stat().st_size:shutil.copy2(a,b)
  (to/'影集').mkdir(exist_ok=True)
  for item in rows:copy(out/'影集'/item['name'],to/'影集'/item['name'])
- copy(p/'campus-preview.mp4',to/'柳荫深处.mp4')
+ copy(p/'campus-preview.mp4',to/'campus.mp4')
  for src in ['复原依据.html','使用与制作说明.html']:
   if (out/src).exists():copy(out/src,to/src)
 (to/'打开校园.html').write_text(s)
