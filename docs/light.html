@@ -92,7 +92,7 @@ footer{font-size:14px;padding:28px 0 55px;margin-top:64px;border-top:1px solid v
 <body><nav id="top"><a href="index.html"><b><span>←</span>柳荫深处</b></a><p><a href="Panorama.html">全景漫游</a><a href="水流慢镜.html">水流慢镜</a></p></nav>
 <main>
 <header><label class="mini">洛阳 · 河南科技大学附属小学</label><div class="lead"><h1>看光线走过校园</h1><p>拖动白线，看看同一地点在不同光照下的样子。</p></div></header>
-<div class="bar"><div class="tabs" id="tabs" aria-label="地点"></div><a id="goto" href="Campus.html#willow">去这里漫游 ↗</a></div>
+<div class="bar"><div class="tabs" id="tabs" aria-label="地点"></div><a id="goto" href="Campus.html?v=look3#willow">去这里漫游 ↗</a></div>
 <div id="stage">
 <img id="b" alt=""><img class="half" id="a" alt="">
 <div class="chip left" id="la"></div><div class="chip right" id="lb"></div>
@@ -112,7 +112,7 @@ function picture(){
   get('l'+name).textContent=item.label
  }
  get('capt').innerHTML=(split?[a,b]:[a]).map(o=>'<p><b>'+o.label+'</b>'+o.caption+'</p>').join('')
- get('goto').href='Campus.html#'+s.play
+ get('goto').href='Campus.html?v=look3#'+s.play
 }
 function move(){get('stage').style.setProperty('--v',get('slide').value+'%')}
 function choose(i){

@@ -51,11 +51,11 @@ export function controls(env){
   aimed.set(Math.sin(yaw)*c,Math.cos(yaw)*c,Math.sin(pitch)).add(camera.position)
   camera.lookAt(aimed);camera.updateMatrixWorld(true);viewDirty=false
  }
- function rotate(x,y,locked=false,mouse=false){
+ function rotate(x,y,locked=false){
   align=null
   const factor=2*Math.tan(camera.fov*Math.PI/360)/innerHeight*s.sensitivity*(locked?1:1.16)
-  yaw+=(locked||mouse?1:-1)*x*factor
-  pitch+=(locked?-1:1)*factor*y
+  yaw+=x*factor
+  pitch-=factor*y
   viewDirty=true;panTime=now
  }
  function setCrouch(v){holdC=v;el('kneel').textContent=p.free?'降':holdC?'起':'蹲';el('kneel').classList.toggle('selected',v)}
@@ -208,7 +208,7 @@ export function controls(env){
    const current=gap()
    if(zoom>4&&current>4)actions.lens(camera.fov*zoom/current)
    zoom=current
-  }else if(b.drag>3)rotate(x,y,false,e.pointerType==="mouse")
+  }else if(b.drag>3)rotate(x,y)
  }
  function up(e){
   if(e.button===2){endCharge();return}

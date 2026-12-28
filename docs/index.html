@@ -195,7 +195,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #9ecfe9;outline-offset:5p
 <div class="overline">河南洛阳 · 科大附小</div>
 <div class="titleRow"><h1>柳荫深处</h1><span class="plate">西苑</span></div>
 <div class="en">BENEATH THE WILLOWS</div>
-<div class="actions"><a class="solid" href="Campus.html"><svg><use href="#arrow"/></svg>自由漫游</a>
+<div class="actions"><a class="solid" href="Campus.html?v=look3"><svg><use href="#arrow"/></svg>自由漫游</a>
 <a class="line" href="Panorama.html#path"><svg><use href="#pano"/></svg>8K 全景</a>
 <button class="direct" data-watch><svg><use href="#play"/></svg>播放影片 · 02:50</button></div></div>
 <div class="wrap bottom"><a class="down" href="#visit" aria-label="向下查看漫游地点"><svg style="transform:rotate(90deg)"><use href="#arrow"/></svg><span>探索校园</span></a>
@@ -208,13 +208,13 @@ a:focus-visible,button:focus-visible{outline:3px solid #9ecfe9;outline-offset:5p
 <p>想看清桌角的磨痕、墙上的小画，可以打开全景慢慢看。想坐到课桌前，听风穿过窗户，或是亲手接一杯水，就从自由漫游开始。</p></div>
 <div class="feature">
 <a href="Panorama.html#sky"><img data-img="05" alt="俯瞰西苑附小校园"><div class="label"><div><strong>从上空俯瞰</strong><span>8K 全景 · 70 个视点与 6 组光照对照</span></div><div class="round"><svg><use href="#out"/></svg></div></div></a>
-<a href="Campus.html#r104"><img data-img="06" alt="阳光下的教室"><div class="label"><div><strong>到教室里坐坐</strong><span>自由漫游 · 两层教学楼与 26 间室内空间</span></div><div class="round"><svg><use href="#out"/></svg></div></div></a>
+<a href="Campus.html?v=look3#r104"><img data-img="06" alt="阳光下的教室"><div class="label"><div><strong>到教室里坐坐</strong><span>自由漫游 · 两层教学楼与 26 间室内空间</span></div><div class="round"><svg><use href="#out"/></svg></div></div></a>
 </div>
 <div class="activity">
-<a href="Campus.html#fountain"><strong>接一杯水<svg><use href="#out"/></svg></strong><p>点水嘴和杯身。往后走几步，按住 Q 倾倒，按 Z 扶正。</p></a>
-<a href="Campus.html#chalk"><strong>在黑板上写字<svg><use href="#out"/></svg></strong><p>点幕布收起投影。再点黑板，选一支喜欢的粉笔。</p></a>
-<a href="Campus.html#piano"><strong>试试琴键<svg><use href="#out"/></svg></strong><p>按 N 开启声音，点击琴键。用滚轮放大可以看清黑键。</p></a>
-<a href="Campus.html#pitch"><strong>去球场等一场雨<svg><use href="#out"/></svg></strong><p>按 B 选雷雨，调节风向与风级。按住 F 蓄力，松开踢球。</p></a>
+<a href="Campus.html?v=look3#fountain"><strong>接一杯水<svg><use href="#out"/></svg></strong><p>点水嘴和杯身。往后走几步，按住 Q 倾倒，按 Z 扶正。</p></a>
+<a href="Campus.html?v=look3#chalk"><strong>在黑板上写字<svg><use href="#out"/></svg></strong><p>点幕布收起投影。再点黑板，选一支喜欢的粉笔。</p></a>
+<a href="Campus.html?v=look3#piano"><strong>试试琴键<svg><use href="#out"/></svg></strong><p>按 N 开启声音，点击琴键。用滚轮放大可以看清黑键。</p></a>
+<a href="Campus.html?v=look3#pitch"><strong>去球场等一场雨<svg><use href="#out"/></svg></strong><p>按 B 选雷雨，调节风向与风级。按住 F 蓄力，松开踢球。</p></a>
 </div>
 <div id="seeMore"><a class="timewarp" href="light.html"><strong>同一扇窗，不同的光</strong><span>拖动分界线，对比校园晴雨、教室投影和琴房的窗光。</span><i class="round"><svg><use href="#out"/></svg></i></a>
 <a class="timewarp flowmovie" href="水流慢镜.html"><strong>一滴水落下时</strong><span>慢放两座水槽的水流，看水珠溅起、水膜铺开。</span><i class="round"><svg><use href="#out"/></svg></i></a></div>
@@ -263,7 +263,7 @@ function show(pos){
  at=(pos+set.length)%set.length;const a=set[at]
  el('photoBox').classList.remove('zoomed')
  el('photoname').textContent=a.title; el('detail').alt=a.title;el('detail').src=img(a)
- el('original').href=img(a);el('go').href='Campus.html#'+a.play;el('see').href='Panorama.html#'+a.pano
+ el('original').href=img(a);el('go').href='Campus.html?v=look3#'+a.play;el('see').href='Panorama.html#'+a.pano
  if(!el('viewer').open)el('viewer').showModal()
 }
 el('detail').onclick=()=>{const f=el('photoBox');if(f.classList.toggle('zoomed')){f.scrollLeft=(f.scrollWidth-f.clientWidth)/2;f.scrollTop=(f.scrollHeight-f.clientHeight)/2}}
@@ -297,7 +297,7 @@ function pinpoint(i,go=false){
  el('placeName').textContent=k.name
  el('placeInfo').textContent=k.hint
  el('placeSee').href='Panorama.html#'+k.pano
- el('placeGo').href='Campus.html#'+k.play
+ el('placeGo').href='Campus.html?v=look3#'+k.play
  for(const [j,b] of [...places.children].entries())b.setAttribute('aria-current',String(i===j))
  if(go)film.currentTime=(k.at+(i===0?43:4))/24
 }

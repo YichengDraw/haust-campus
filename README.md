@@ -1,6 +1,6 @@
 # 柳荫深处
 
-[在线试玩](https://yichengdraw.github.io/haust-campus/) · [进入三维校园](https://yichengdraw.github.io/haust-campus/Campus.html) · [全景漫游](https://yichengdraw.github.io/haust-campus/Panorama.html) · [制作素材](https://github.com/YichengDraw/haust-campus/releases/tag/v1.0.0)
+[在线试玩](https://yichengdraw.github.io/haust-campus/) · [进入三维校园](https://yichengdraw.github.io/haust-campus/Campus.html?v=look3) · [全景漫游](https://yichengdraw.github.io/haust-campus/Panorama.html) · [制作素材](https://github.com/YichengDraw/haust-campus/releases/tag/v1.0.0)
 
 走进洛阳科大附小西苑校区，沿柳荫道穿过操场，看看教室里的晨光。
 
