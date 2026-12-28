@@ -165,6 +165,18 @@ footer{padding:46px 0 28px}.pnav{gap:10px;height:64px}.pnav b{font-size:16px;let
 @media(max-height:570px){#trail[open]{display:grid;grid-template-columns:minmax(230px,1.25fr) minmax(200px,1fr);grid-template-rows:auto minmax(0,1fr) auto;width:min(680px,100vw)}#trail .caprow{grid-area:1/1/2/2;padding:8px 15px}#place{grid-area:2/1/3/2;padding:12px 15px;overflow:auto}#place h3{font-size:23px;margin:4px 0}#place p{margin-bottom:8px;font-size:12px}#place a{font-size:12px;padding:7px 2px}#resume{grid-area:3/1/4/2;height:46px}#trail .routehdr{grid-area:1/2/2/3}#places{grid-area:2/2/4/3}}
 @media(max-height:570px) and (max-width:449px){#trail[open]{display:flex;overflow:auto}#places{min-height:100px}#place{flex-shrink:0}#place p{min-height:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style><meta name="description" content="走进洛阳科大附小西苑的柳荫道，探索教室与操场，体验 8K 全景与交互式三维校园。非官方重建。">
+<style>
+.titleRow{display:flex;align-items:center;gap:clamp(9px,1.35vw,22px)}
+.plate{writing-mode:vertical-rl;letter-spacing:.16em;background:#faf8ed;color:#173646;font:600 clamp(14px,1.5vw,24px)/1.45 var(--font);padding:.35em .08em .2em;border:2px solid #f5f4e9;box-shadow:inset 0 0 0 1px #356378;border-bottom:5px solid #3275a0;margin-top:1em;border-radius:2px}
+.actions .line{background:#112f36a8;backdrop-filter:none}
+.actions .direct{min-height:42px}
+.actions .direct svg{fill:currentColor}
+.actions .solid svg{fill:none;stroke:currentColor}
+.overline,.actions .direct{text-shadow:0 1px 5px #0a251d}
+a:focus-visible,button:focus-visible{outline:3px solid #9ecfe9;outline-offset:5px}
+@media(max-width:680px){.titleRow h1{font-size:min(18vw,104px)}.overline{letter-spacing:.12em}.actions{row-gap:9px}.actions .direct{padding-left:3px}}
+@media(max-width:378px){.actions .solid,.actions .line{padding:0 12px}.actions{column-gap:10px}.overline{font-size:11px}}
 </style></head>
 <body>
 <svg aria-hidden="true" style="display:none"><defs>
@@ -180,11 +192,12 @@ footer{padding:46px 0 28px}.pnav{gap:10px;height:64px}.pnav b{font-size:16px;let
 <div class="wrap"><nav><a href="#top" class="brand"><svg><use href="#leaf"/></svg>河南科技大学附属小学</a>
 <div class="links"><button class="desk" data-watch>影片</button><a href="#visit">漫游</a><a href="#album">影集</a><a class="desk" href="使用与制作说明.html">光影对照</a><a class="desk" href="复原依据.html">复原依据<svg><use href="#out"/></svg></a></div></nav></div>
 <div class="wrap intro">
-<div class="overline">洛阳 · 西苑 · 非官方重建</div>
-<h1>柳荫深处</h1><div class="en">BENEATH THE WILLOWS</div>
-<div class="actions"><button class="solid" data-watch><svg><use href="#play"/></svg>播放影片<span>02:50</span></button>
-<a class="line" href="Campus.html"><svg><use href="#out"/></svg>自由漫游</a>
-<a class="direct" href="Panorama.html#path"><svg><use href="#pano"/></svg>8K 全景</a></div></div>
+<div class="overline">河南洛阳 · 科大附小 · 非官方重建</div>
+<div class="titleRow"><h1>柳荫深处</h1><span class="plate">西苑</span></div>
+<div class="en">BENEATH THE WILLOWS</div>
+<div class="actions"><a class="solid" href="Campus.html"><svg><use href="#arrow"/></svg>自由漫游</a>
+<a class="line" href="Panorama.html#path"><svg><use href="#pano"/></svg>8K 全景</a>
+<button class="direct" data-watch><svg><use href="#play"/></svg>播放影片 · 02:50</button></div></div>
 <div class="wrap bottom"><a class="down" href="#visit" aria-label="向下查看漫游地点"><svg style="transform:rotate(90deg)"><use href="#arrow"/></svg><span>探索校园</span></a>
 <div class="scene"><div aria-live="polite"><small id="pageNo">01 / 05</small><span id="caption">柳荫道</span></div>
 <div class="arrows"><button class="round" id="back" aria-label="上一景"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button><button class="round" id="forward" aria-label="下一景"><svg><use href="#arrow"/></svg></button></div>
@@ -215,7 +228,7 @@ footer{padding:46px 0 28px}.pnav{gap:10px;height:64px}.pnav b{font-size:16px;let
 <button id="more"></button>
 </section></main>
 <footer><div class="wrap"><div class="foot"><div><h3>关于这座数字校园</h3><p>模型取材于校方资料、公开活动照片和卫星影像。校门、白柱外廊和蓝色墙裙依照照片制作。房号、部分开间与陈设按比例推演。影片、影集和全景均为三维渲染。</p></div>
-<div class="ref"><a href="https://github.com/YichengDraw/haust-campus/releases/download/v1.0.0/film-4k.mp4">4K 影片</a><a href="水流慢镜.html">水流慢镜</a><a href="制作工程/原声/柳荫深处.mp3">原创配乐</a><a href="复原依据.html">复原依据</a><a href="使用与制作说明.html">操作与技术说明</a><a href="https://github.com/YichengDraw/haust-campus/releases/download/v1.0.0/Campus.blend">Blender 工程</a></div></div>
+<div class="ref"><a href="https://github.com/YichengDraw/haust-campus">开源代码</a><a href="https://github.com/YichengDraw/haust-campus/releases/download/v1.0.0/film-4k.mp4">4K 影片</a><a href="水流慢镜.html">水流慢镜</a><a href="制作工程/原声/柳荫深处.mp3">原创配乐</a><a href="复原依据.html">复原依据</a><a href="使用与制作说明.html">操作与技术说明</a><a href="https://github.com/YichengDraw/haust-campus/releases/download/v1.0.0/Campus.blend">Blender 工程</a></div></div>
 <div class="end"><span>洛阳 · 西苑 · 非官方重建校区　&ensp; 三维复原影像</span><a href="#top">回到顶部 ↑</a></div></div></footer>
 <dialog id="screen" aria-label="播放影片"><div class="pnav"><b>柳荫深处</b><button id="trailOpen" aria-haspopup="dialog" aria-controls="trail"><svg viewBox="0 0 24 24"><path d="M12 22C9 18 4 14 4 9a8 8 0 1 1 16 0c0 5-5 9-8 13Z"/><circle cx="12" cy="9" r="2.7"/></svg>走进镜头</button><a class="direct" href="https://github.com/YichengDraw/haust-campus/releases/download/v1.0.0/film-4k.mp4">打开 4K 版 <svg><use href="#out"/></svg></a><button class="round" data-dismiss aria-label="关闭影片"><svg><use href="#exit"/></svg></button></div>
 <div style="min-height:0"><video id="film" preload="none" controls playsinline poster="影集/02-柳荫道.jpg" src="柳荫深处.mp4"></video></div><div class="chapter" id="chapters"></div></dialog>
