@@ -2,11 +2,11 @@
 
 [在线试玩](https://yichengdraw.github.io/haust-campus/) · [进入三维校园](https://yichengdraw.github.io/haust-campus/Campus.html) · [全景漫游](https://yichengdraw.github.io/haust-campus/Panorama.html) · [制作素材](https://github.com/YichengDraw/haust-campus/releases/tag/v1.0.0)
 
-洛阳河南科技大学附属小学（西苑）的非官方三维重建。建筑比例依据公开影像估算，室内布局按教学用途推演。所有场景均为渲染画面。参见[复原依据](https://yichengdraw.github.io/haust-campus/复原依据.html)。
+走进洛阳科大附小西苑校区，沿柳荫道穿过操场，看看教室里的晨光。
 
 ![柳荫道](docs/影集/02-柳荫道.jpg)
 
-沿柳荫道进入教学楼，可探索 26 个房间，试弹钢琴、开关水龙头、切换天气。实时物理采用近似计算。桌面浏览器建议开启硬件加速，移动设备可优先选择按需加载的全景。
+沿柳荫道进入教学楼，可探索 26 个房间，试弹钢琴、开关水龙头、切换天气。桌面浏览器建议开启硬件加速，移动设备可优先选择按需加载的全景。
 
 ## 本地预览
 
