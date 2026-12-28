@@ -332,7 +332,7 @@ stage.addEventListener('pointermove',e=>{
  }else{
   if(!dragged&&Math.hypot(e.clientX-origin[0],e.clientY-origin[1])<3)return;
   dragged=true;const factor=2*Math.tan(fov*rad*.5)/Math.max(width,height);
-  yaw-=deg*Math.atan((e.clientX-p[0])*factor);
+  yaw+=(e.pointerType==="mouse"?1:-1)*deg*Math.atan((e.clientX-p[0])*factor);
   pitch=clamp(pitch+deg*Math.atan((e.clientY-p[1])*factor),-89.96,89.96);
   track(e);
  }
